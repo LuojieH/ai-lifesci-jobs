@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T15:08Z",
- "count": 698,
+ "updated": "2026-11-29T15:08Z",
+ "count": 697,
  "companies": [
   "Abbott",
   "Abridge",
@@ -126,6 +126,19 @@
  ],
  "errors": {},
  "jobs": [
+  {
+   "id": "wd-roche-202602-103618",
+   "title": "Senior / Principal Machine Learning Scientist, Scientific Reasoning Models, AI for Drug Discovery",
+   "company": "Genentech",
+   "domain": "Pharma",
+   "location": "South San Francisco · New York City",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior---Principal-Machine-Learning-Scientist--Scientific-Reasoning-Models_202602-103618",
+   "posted": "2026-11-28",
+   "tags": [],
+   "exp_years": 0,
+   "exp_text": "…nce: For Senior (SE6): 0 – 2+ years of industry or post-doc experience with a focus on deep learning",
+   "first_seen": "2026-11-29"
+  },
   {
    "id": "gh-4477299009",
    "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
@@ -485,17 +498,17 @@
    "first_seen": "2026-10-23"
   },
   {
-   "id": "gh-6270547004",
-   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
+   "id": "ph-94253",
+   "title": "Global Medical Lead - Regenerative Neural Cell Therapy",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94253",
    "posted": "2026-11-24",
    "tags": [],
-   "exp_years": 3,
-   "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
-   "first_seen": "2026-11-25"
+   "exp_years": 5,
+   "exp_text": "…scientific qualification. 5+ years of pharmaceutical Medical Affairs experience in regional or global rol",
+   "first_seen": "2026-11-29"
   },
   {
    "id": "gh-6268558004",
@@ -508,6 +521,19 @@
    "tags": [
     "Remote"
    ],
+   "exp_years": 3,
+   "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "gh-6270547004",
+   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
+   "posted": "2026-11-24",
+   "tags": [],
    "exp_years": 3,
    "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
    "first_seen": "2026-11-25"
@@ -541,19 +567,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "gh-6268817004",
-   "title": "Senior Bioinformatics Scientist (Oncology Product Development)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6268817004",
-   "posted": "2026-11-24",
-   "tags": [],
-   "exp_years": 1,
-   "exp_text": "…ience will be considered. 1-3 years of post-graduate experience in a data science and/or bioinformatics ro",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "gh-6256156004",
    "title": "Senior Bioinformatics Scientist (Oncology Product Development)",
    "company": "Natera",
@@ -564,6 +577,19 @@
    "tags": [
     "Remote"
    ],
+   "exp_years": 1,
+   "exp_text": "…ience will be considered. 1-3 years of post-graduate experience in a data science and/or bioinformatics ro",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "gh-6268817004",
+   "title": "Senior Bioinformatics Scientist (Oncology Product Development)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6268817004",
+   "posted": "2026-11-24",
+   "tags": [],
    "exp_years": 1,
    "exp_text": "…ience will be considered. 1-3 years of post-graduate experience in a data science and/or bioinformatics ro",
    "first_seen": "2026-11-25"
@@ -1894,32 +1920,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "wd-gsk-449855",
-   "title": "Senior Forward Deployed Engineer - ML & Optimization (2-year fixed term contract)",
-   "company": "GSK",
-   "domain": "Pharma",
-   "location": "UK – London – New Oxford Street · USA - Massachusetts - Waltham · India - Karnataka - Bengaluru · Tel Aviv Derech Menachem Begin · USA - Pennsylvania - Upper Providence · Durham Blackwell Street",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Senior-Forward-Deployed-Engineer---ML---Optimization--2-year-fixed-contract-_449855",
-   "posted": "2026-11-19",
-   "tags": [],
-   "exp_years": 10,
-   "exp_text": "…eployment experience (minimum 10 years for G7 roles)",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "wd-gsk-449773",
-   "title": "Senior, Full Stack Engineer - Twins & Physical AI (2-year fixed term contract)",
-   "company": "GSK",
-   "domain": "Pharma",
-   "location": "UK – London – New Oxford Street · USA - Massachusetts - Waltham · India - Karnataka - Bengaluru · Tel Aviv Derech Menachem Begin · USA - Pennsylvania - Upper Providence · UK - Durham (County Durham)",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Senior--Full-Stack-Engineer---Twins---Physical-AI--2-year-fixed-contract-_449773",
-   "posted": "2026-11-19",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "gg-81681952498688710",
    "title": "Forward Deployed Engineer III, Generative AI, Google Cloud, Healthcare",
    "company": "Google / DeepMind (Health & Bio)",
@@ -2147,21 +2147,6 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-13"
-  },
-  {
-   "id": "ph-R18522",
-   "title": "Omnichannel AI Portfolio Management Intern",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R18522",
-   "posted": "2026-11-17",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": 25,
-   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "sf-1451609900",
@@ -2974,6 +2959,19 @@
    "first_seen": "2026-11-12"
   },
   {
+   "id": "ph-R18077",
+   "title": "Senior Manager, Databricks & Enterprise AI/BI Platform",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18077",
+   "posted": "2026-11-11",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…or related technical roles. 3+ years of experience administering or operating enterprise-scale analytics or",
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "wd-modernatx-R19438",
    "title": "Associate Director, Intelligent Automation & AI",
    "company": "Moderna",
@@ -3722,6 +3720,19 @@
    "first_seen": "2026-11-15"
   },
   {
+   "id": "gh-6236212004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
+   "posted": "2026-11-05",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
+   "first_seen": "2026-11-06"
+  },
+  {
    "id": "gh-6233380004",
    "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
@@ -3732,19 +3743,6 @@
    "tags": [
     "Remote"
    ],
-   "exp_years": 4,
-   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "gh-6236212004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
-   "posted": "2026-11-05",
-   "tags": [],
    "exp_years": 4,
    "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
    "first_seen": "2026-11-06"
@@ -4467,19 +4465,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "gh-6237859004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
-   "posted": "2026-10-28",
-   "tags": [],
-   "exp_years": 2,
-   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "gh-6230402004",
    "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
@@ -4490,6 +4475,19 @@
    "tags": [
     "Remote"
    ],
+   "exp_years": 2,
+   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "gh-6237859004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
+   "posted": "2026-10-28",
+   "tags": [],
    "exp_years": 2,
    "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
    "first_seen": "2026-11-17"
@@ -4508,6 +4506,19 @@
    "first_seen": "2026-11-15"
   },
   {
+   "id": "gh-6233175004",
+   "title": "Manager of Bioinformatics (Oncology Product Development)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6233175004",
+   "posted": "2026-10-28",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
+   "first_seen": "2026-10-29"
+  },
+  {
    "id": "gh-6229298004",
    "title": "Manager of Bioinformatics (Oncology Product Development)",
    "company": "Natera",
@@ -4518,19 +4529,6 @@
    "tags": [
     "Remote"
    ],
-   "exp_years": 1,
-   "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "gh-6233175004",
-   "title": "Manager of Bioinformatics (Oncology Product Development)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6233175004",
-   "posted": "2026-10-28",
-   "tags": [],
    "exp_years": 1,
    "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
    "first_seen": "2026-10-29"
@@ -4752,17 +4750,17 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "ph-94188",
-   "title": "AI and Data Literacy Lead (US)",
+   "id": "ph-94499",
+   "title": "Senior Manager, Go-to-Market Data Science",
    "company": "UCB",
    "domain": "Pharma",
    "location": "Atlanta, Georgia, United States",
-   "url": "https://careers.ucb.com/global/en/job/94188",
+   "url": "https://careers.ucb.com/global/en/job/94499",
    "posted": "2026-10-26",
    "tags": [],
    "exp_years": 6,
-   "exp_text": "…qualification is preferred. 6+ years of experience in data, analytics, digital transformation, learning, ch",
-   "first_seen": "2026-11-23"
+   "exp_text": "…ntitative area Minimum of 6-8+ years experience applying predictive modeling techniques such as ML, decisio",
+   "first_seen": "2026-11-29"
   },
   {
    "id": "wd-bristolmyerssquibb-R1606641",
@@ -5289,21 +5287,6 @@
    "exp_years": 10,
    "exp_text": "…understanding of biology 10+ year experience applying advanced computational and AI approaches to biomed",
    "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ph-R18165",
-   "title": "Clinical Development Data Science Intern",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R18165",
-   "posted": "2026-10-19",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": 25,
-   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
-   "first_seen": "2026-11-24"
   },
   {
    "id": "wd-gilead-R0055232",
@@ -9015,19 +8998,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "gh-7747517",
-   "title": "Research Engineer, AI",
-   "company": "CZ Biohub",
-   "domain": "Research Institute",
-   "location": "New York, NY (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
-   "posted": "2026-04-08",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "gh-7793665",
    "title": "Research Engineer, AI",
    "company": "CZ Biohub",
@@ -9041,12 +9011,12 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "gh-7793644",
-   "title": "Research Scientist, AI",
+   "id": "gh-7747517",
+   "title": "Research Engineer, AI",
    "company": "CZ Biohub",
    "domain": "Research Institute",
-   "location": "Redwood City, CA (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
+   "location": "New York, NY (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
    "posted": "2026-04-08",
    "tags": [],
    "exp_years": null,
@@ -9060,6 +9030,19 @@
    "domain": "Research Institute",
    "location": "New York, NY (Hybrid)",
    "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+   "posted": "2026-04-08",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-10-21"
+  },
+  {
+   "id": "gh-7793644",
+   "title": "Research Scientist, AI",
+   "company": "CZ Biohub",
+   "domain": "Research Institute",
+   "location": "Redwood City, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
    "posted": "2026-04-08",
    "tags": [],
    "exp_years": null,
