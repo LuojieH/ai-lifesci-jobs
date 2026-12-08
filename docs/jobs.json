@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:05Z",
- "count": 466,
+ "updated": "2026-12-08T22:31Z",
+ "count": 550,
  "companies": [
   "Abbott",
   "Abridge",
@@ -137,72 +137,70 @@
   "insitro"
  ],
  "errors": {
-  "Pfizer": "partial: 25 of 28 Workday requests failed (run deadline reached x23, HTTP 429 x2)",
-  "Genentech": "partial: 36 of 42 Workday requests failed (run deadline reached x35, HTTP 429 x1)",
-  "Roche": "partial: 22 of 24 Workday requests failed (run deadline reached x19, HTTP 429 x3)",
-  "AstraZeneca": "partial: 44 of 49 Workday requests failed (run deadline reached x42, HTTP 429 x2)",
-  "GSK": "partial: 30 of 33 Workday requests failed (run deadline reached x27, HTTP 429 x3)",
-  "Novartis": "partial: 34 of 38 Workday requests failed (run deadline reached x33, HTTP 429 x1)",
-  "Amgen": "partial: 66 of 76 Workday requests failed (run deadline reached x65, HTTP 429 x1)",
-  "Johnson & Johnson": "partial: 29 of 32 Workday requests failed (run deadline reached x27, HTTP 429 x2)",
-  "Regeneron": "partial: 20 of 22 Workday requests failed (run deadline reached x18, HTTP 429 x2)",
-  "Sanofi": "partial: 28 of 32 Workday requests failed (run deadline reached x26, HTTP 429 x2)",
-  "Gilead": "partial: 19 of 20 Workday requests failed (run deadline reached x16, HTTP 429 x3)",
-  "Illumina": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Thermo Fisher": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Danaher": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "GE HealthCare": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Philips": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Medtronic": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Stryker": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Edwards Lifesciences": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Dexcom": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Insulet": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "IQVIA": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "HHMI Janelia": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "argenx": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Qiagen": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Eli Lilly": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Merck (MSD)": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Bristol Myers Squibb": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Biogen": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Moderna": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Vertex": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "CSL": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Zoetis": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "PacBio": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Labcorp": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Agilent": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Verily": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Siemens Healthineers": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Abbott": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "BD": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Elekta": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "ZEISS": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Globus Medical": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "St. Jude Children's Research Hospital": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Mass General Brigham": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Beth Israel Lahey Health": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Memorial Sloan Kettering": "RuntimeError: all 11 Workday searches failed (run deadline reached x11)",
-  "Bunkerhill Health": "TimeoutError: run deadline reached",
-  "Overjet": "TimeoutError: run deadline reached",
-  "Prenuvo": "TimeoutError: run deadline reached",
-  "Exo": "TimeoutError: run deadline reached",
-  "SandboxAQ (Bio & Medical)": "TimeoutError: run deadline reached",
-  "Anthropic (Life Sciences & Health)": "TimeoutError: run deadline reached",
-  "OpenAI (Health & Life Sciences)": "TimeoutError: run deadline reached",
-  "Abridge": "TimeoutError: run deadline reached",
-  "OpenEvidence": "TimeoutError: run deadline reached",
-  "Ambience Healthcare": "TimeoutError: run deadline reached",
-  "Suki": "TimeoutError: run deadline reached",
-  "Tennr": "TimeoutError: run deadline reached",
-  "Infinitus": "TimeoutError: run deadline reached",
-  "Notable": "TimeoutError: run deadline reached",
-  "Commure": "TimeoutError: run deadline reached",
-  "Qventus": "TimeoutError: run deadline reached",
-  "NVIDIA (Healthcare)": "RuntimeError: all 6 Workday searches failed (run deadline reached x6)"
+  "Pfizer": "ran out of time after 0 jobs",
+  "Genentech": "ran out of time after 0 jobs",
+  "Roche": "ran out of time after 0 jobs",
+  "AstraZeneca": "ran out of time after 0 jobs",
+  "GSK": "ran out of time after 0 jobs",
+  "Novartis": "ran out of time after 0 jobs",
+  "Amgen": "ran out of time after 0 jobs",
+  "Johnson & Johnson": "ran out of time after 0 jobs",
+  "Regeneron": "ran out of time after 0 jobs",
+  "Sanofi": "ran out of time after 0 jobs",
+  "Gilead": "ran out of time after 0 jobs",
+  "Illumina": "ran out of time after 0 jobs",
+  "Thermo Fisher": "ran out of time after 0 jobs",
+  "Danaher": "ran out of time after 0 jobs",
+  "GE HealthCare": "ran out of time after 0 jobs",
+  "Philips": "ran out of time after 0 jobs",
+  "Medtronic": "ran out of time after 0 jobs",
+  "Stryker": "ran out of time after 0 jobs",
+  "Edwards Lifesciences": "ran out of time after 0 jobs",
+  "Dexcom": "ran out of time after 0 jobs",
+  "Insulet": "ran out of time after 0 jobs",
+  "IQVIA": "ran out of time after 0 jobs",
+  "HHMI Janelia": "ran out of time after 0 jobs",
+  "argenx": "ran out of time after 0 jobs",
+  "Qiagen": "partial: 1 of 13 Workday requests failed (HTTP 429 x1)",
+  "Eli Lilly": "partial: 3 of 14 Workday requests failed (HTTP 429 x3)",
+  "Merck (MSD)": "ran out of time after 0 jobs",
+  "Bristol Myers Squibb": "ran out of time after 0 jobs",
+  "Biogen": "ran out of time after 0 jobs",
+  "Moderna": "ran out of time after 0 jobs",
+  "Vertex": "partial: 3 of 23 Workday requests failed (HTTP 429 x3)",
+  "CSL": "ran out of time after 0 jobs",
+  "Zoetis": "ran out of time after 1 jobs",
+  "Labcorp": "ran out of time after 1 jobs",
+  "Agilent": "ran out of time after 0 jobs",
+  "Verily": "ran out of time after 0 jobs",
+  "Siemens Healthineers": "ran out of time after 0 jobs",
+  "Abbott": "ran out of time after 0 jobs",
+  "BD": "ran out of time after 0 jobs",
+  "Elekta": "ran out of time after 0 jobs",
+  "ZEISS": "ran out of time after 0 jobs",
+  "Globus Medical": "partial: 5 of 12 Workday requests failed (HTTP 429 x5)",
+  "St. Jude Children's Research Hospital": "ran out of time after 0 jobs",
+  "Mass General Brigham": "ran out of time after 0 jobs",
+  "Beth Israel Lahey Health": "ran out of time after 0 jobs",
+  "NVIDIA (Healthcare)": "partial: 4 of 7 Workday requests failed (HTTP 429 x4)"
  },
  "jobs": [
+  {
+   "id": "wd-lilly-R-115761",
+   "title": "AI PhD Discovery Data Science Intern",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761",
+   "posted": "2026-12-08",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 3,
+   "exp_text": "…ol. PhD student with at least three years of completed graduate work in Chemistry, Chemical Engineering, Computa",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
   {
    "id": "wd-roche-202612-131502",
    "title": "Principal Scientist, Computational Structural Biology (Dynamics)",
@@ -330,6 +328,132 @@
    "url": "https://jobs.ashbyhq.com/achira/9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f",
    "posted": "2026-12-07",
    "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-104324769184",
+   "title": "2027 Summer Internship Program: R&D Quality Data Science Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Lexington, MA · Lexington, Massachusetts",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-r-and-d-quality-data-science-intern/1113/104324769184",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-104324769264",
+   "title": "2027 Summer Internship Program: Scientific Training Innovation & AI Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Cambridge, MA · Cambridge, Massachusetts",
+   "url": "https://jobs.takeda.com/job/cambridge/2027-summer-internship-program-scientific-training-innovation-and-ai-intern/1113/104324769264",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-104324770304",
+   "title": "2027 Summer Internship Program: Process Data Engineer Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Lexington, MA · Lexington, Massachusetts",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-process-data-engineer-intern/1113/104324770304",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+   "title": "Member of Technical Staff, Developer Experience",
+   "company": "Abridge",
+   "domain": "Clinical AI",
+   "location": "SF Office",
+   "url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+   "posted": "2026-12-07",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-110847",
+   "title": "AI PhD Causal Machine Learning and Digital Twins Internship",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Causal-Machine-Learning-and-Digital-Twins-Internship_R-110847",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-110863",
+   "title": "AI PhD ML Engineering Intern",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-116772",
+   "title": "Advanced Intelligence PhD Agentic AI for Manufacturing Internship",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-116771",
+   "title": "Advanced Intelligence PhD Embodied AI for Real-World Manufacturing Internship",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771",
+   "posted": "2026-12-07",
+   "tags": [
+    "Intern"
+   ],
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
@@ -493,20 +617,6 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "ab-5b686c75-410b-4a3d-be8a-a3772ea70ca5",
-   "title": "Member of Technical Staff, Developer Experience",
-   "company": "Abridge",
-   "domain": "Clinical AI",
-   "location": "SF Office",
-   "url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
-   "posted": "2026-12-07",
-   "tags": [],
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
@@ -684,6 +794,54 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "wd-vrtx-REQ-29589",
+   "title": "Executive Director, Computational Sciences & AI for Research",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Executive-Director--Data---Methods_REQ-29589",
+   "posted": null,
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-110849",
+   "title": "AI PhD Foundation Model for Clinical Imaging Internship",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849",
+   "posted": "2026-12-04",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-lilly-R-115758",
+   "title": "AI PhD Visual Analytics PhD Intern",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "US, Indianapolis IN",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758",
+   "posted": "2026-12-04",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-roche-202611-129666",
    "title": "2027 Summer Intern - Roche Diagnostic Solution (RDS), Computational Science and Informatics (CSI), Pathology Lab Solution",
    "company": "Roche",
@@ -743,6 +901,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "wd-vrtx-REQ-30787",
+   "title": "Senior Principal AI Integrations Engineer",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-AI-Integrations-Engineer_REQ-30787",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…el, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-lilly-R-113768",
    "title": "Advisor / Sr. Advisor – Computational Imaging Specialist",
    "company": "Eli Lilly",
@@ -787,34 +959,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-vrtx-REQ-30787",
-   "title": "Senior Principal AI Integrations Engineer",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-AI-Integrations-Engineer_REQ-30787",
-   "posted": "2026-12-04",
-   "tags": [],
-   "exp_years": 8,
-   "exp_text": "…el, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-vrtx-REQ-29589",
-   "title": "Executive Director, Computational Sciences & AI for Research",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Executive-Director--Data---Methods_REQ-29589",
-   "posted": "2026-12-04",
-   "tags": [],
-   "exp_years": 15,
-   "exp_text": "…d. Required Experience 15+ years of experience applying computational, ML, or AI approaches to scientif",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "gh-6280663004",
    "title": "Staff Software Engineer (Agentic Platform), Cambridge, MA",
    "company": "Isomorphic Labs",
@@ -840,6 +984,51 @@
    "exp_years": 4,
    "exp_text": "…date will bring: Ph.D. with 4+ years of academic or industry experience, Master’s degree with 6+ years of e",
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-104154241568",
+   "title": "Data Scientist",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Cambridge, MA · Cambridge, Massachusetts",
+   "url": "https://jobs.takeda.com/job/cambridge/data-scientist/1113/104154241568",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…titative field, with at least 5 years of relevant experience after the degree",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "sf-1447870000",
+   "title": "Enterprise AI Standards Program Lead",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "Marlborough, MA, US, 01752",
+   "url": "https://jobs.bostonscientific.com/job/Marlborough-Enterprise-AI-Standards-Program-Lead-MA-01752/1447870000/",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…al experience. Minimum of 5 years' experience in AI governance, technology governance, program management",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-labcorp-2638415",
+   "title": "Intern - Bioinformatics Scientist",
+   "company": "Labcorp",
+   "domain": "Genomics / Diagnostics",
+   "location": "Westborough MA · Remote_United States",
+   "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1",
+   "posted": "2026-12-03",
+   "tags": [
+    "Intern",
+    "Remote"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -880,23 +1069,6 @@
    "posted": "2026-12-03",
    "tags": [
     "Imaging"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-labcorp-2638415",
-   "title": "Intern - Bioinformatics Scientist",
-   "company": "Labcorp",
-   "domain": "Genomics / Diagnostics",
-   "location": "Westborough MA · Remote_United States",
-   "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1",
-   "posted": "2026-12-03",
-   "tags": [
-    "Intern",
-    "Remote"
    ],
    "exp_years": null,
    "exp_text": "",
@@ -976,6 +1148,50 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "rd-104108977296",
+   "title": "Director, Foundational AI for Drug Discovery",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/director-foundational-ai-for-drug-discovery/1113/104108977296",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…research programs. Minimum 3 years of experience leading and developing research scientists and technical",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-zoetis-JR00022012",
+   "title": "AI Assistant Development Intern",
+   "company": "Zoetis",
+   "domain": "Pharma",
+   "location": "Parsippany",
+   "url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1",
+   "posted": "2026-12-02",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-globusmedical-JR108251",
+   "title": "Associate Research Engineer",
+   "company": "Globus Medical",
+   "domain": "MedTech",
+   "location": "Audubon, PA",
+   "url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Research-Engineer_JR108251",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…Qualifications: 1-3 years’ experience in a research environment in biomechanical and musculoskele",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-pfizer-4968823",
    "title": "Associate Director—Machine Learning Research",
    "company": "Pfizer",
@@ -1048,6 +1264,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "wd-vrtx-REQ-30770",
+   "title": "Director, AI Product Delivery Owner",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…gn, or related discipline. 10 years of experience in product management, product ownership, digital transf",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-msd-R426697",
    "title": "Senior Specialist, AI Delivery Management",
    "company": "Merck (MSD)",
@@ -1093,20 +1323,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-vrtx-REQ-30770",
-   "title": "Director, AI Product Delivery Owner",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1",
-   "posted": "2026-12-02",
-   "tags": [],
-   "exp_years": 10,
-   "exp_text": "…gn, or related discipline. 10 years of experience in product management, product ownership, digital transf",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "wd-agilent-4039019",
    "title": "Algorithm Engineer",
    "company": "Agilent",
@@ -1132,6 +1348,38 @@
    "exp_years": 6,
    "exp_text": "…good fit if you have: 6+ years of experience in Customer Success, Technical Account Management, or So",
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-104061187984",
+   "title": "2027 Summer Internship Program: Quantitative DMPK & Machine Learning Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-quantitative-dmpk-and-machine-learning-intern/1113/104061187984",
+   "posted": "2026-12-01",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ph-94799",
+   "title": "Scientist I/II - Cryogenic Electron Microscopy",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://careers.ucb.com/global/en/job/94799",
+   "posted": "2026-12-01",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 2,
+   "exp_text": "…ant scientific discipline. 2+ years hands-on academic/industry experience operating cryogenic electron mic",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -1442,6 +1690,22 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "rd-103808544336",
+   "title": "2027 Summer Internship Program: Statistical Machine Learning and Precision Medicine Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistical-machine-learning-and-precision-medicine-intern/1113/103808544336",
+   "posted": "2026-11-25",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-roche-202611-129355",
    "title": "Computational & Applied AI - Scientist",
    "company": "Genentech",
@@ -1467,6 +1731,34 @@
    "exp_years": 5,
    "exp_text": "…genomic methods is a plus. 5+ years of management experience, including developing individual contributors",
    "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-nvidia-JR2025378",
+   "title": "Senior Developer Relations Lead, AI-Enabled Drug Discovery Science",
+   "company": "NVIDIA (Healthcare)",
+   "domain": "Big Tech / AI Lab",
+   "location": "US, CA, Santa Clara",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Developer-Relations-Lead--AI-Enabled-Drug-Discovery-Science_JR2025378-1",
+   "posted": "2026-11-25",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-nvidia-JR2016068",
+   "title": "Senior Robotics Research Engineer, Robotics and AI for Drug Discovery",
+   "company": "NVIDIA (Healthcare)",
+   "domain": "Big Tech / AI Lab",
+   "location": "US, CA, Santa Clara",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068",
+   "posted": "2026-11-25",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…nt experience). At least 3 years of research and engineering experience after completing the PhD",
+   "first_seen": "2026-12-07",
    "last_seen": "2026-12-08"
   },
   {
@@ -1546,34 +1838,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-nvidia-JR2025378",
-   "title": "Senior Developer Relations Lead, AI-Enabled Drug Discovery Science",
-   "company": "NVIDIA (Healthcare)",
-   "domain": "Big Tech / AI Lab",
-   "location": "US, CA, Santa Clara",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Developer-Relations-Lead--AI-Enabled-Drug-Discovery-Science_JR2025378-1",
-   "posted": "2026-11-25",
-   "tags": [],
-   "exp_years": 12,
-   "exp_text": "…or equivalent experience. 12+ years of research or drug-discovery experience in therapeutic discovery, pla",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-nvidia-JR2016068",
-   "title": "Senior Robotics Research Engineer, Robotics and AI for Drug Discovery",
-   "company": "NVIDIA (Healthcare)",
-   "domain": "Big Tech / AI Lab",
-   "location": "US, CA, Santa Clara",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068",
-   "posted": "2026-11-25",
-   "tags": [],
-   "exp_years": 3,
-   "exp_text": "…nt experience). At least 3 years of research and engineering experience after completing the PhD",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "gh-4477299009",
    "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
    "company": "Lila Sciences",
@@ -1629,6 +1893,34 @@
    "exp_years": 5,
    "exp_text": "…f AI. What You'll Bring: - 5+ years of experience in Revenue Operations, GTM/Business Systems, Sales or Cu",
    "first_seen": "2026-11-25",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ph-94253",
+   "title": "Global Medical Lead - Regenerative Neural Cell Therapy",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94253",
+   "posted": "2026-11-24",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…scientific qualification. 5+ years of pharmaceutical Medical Affairs experience in regional or global rol",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10612997",
+   "title": "Principal Solutions Architect, Healthcare & Life Sciences AI/ML & Data Strategy Specialists",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Irvine, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10612997/principal-solutions-architect-healthcare-life-sciences-ai-ml-data-strategy-specialists",
+   "posted": "2026-11-24",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -1690,20 +1982,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "gh-6270547004",
-   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
-   "posted": "2026-11-24",
-   "tags": [],
-   "exp_years": 3,
-   "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "gh-6268558004",
    "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
    "company": "Natera",
@@ -1714,6 +1992,20 @@
    "tags": [
     "Remote"
    ],
+   "exp_years": 3,
+   "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "gh-6270547004",
+   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
+   "posted": "2026-11-24",
+   "tags": [],
    "exp_years": 3,
    "exp_text": "…in bioinformatics, including 3+ years leading scientists and working across functions",
    "first_seen": "2026-11-25",
@@ -1777,6 +2069,161 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103702592592",
+   "title": "2027 Summer Internship Program: AI/ML for Drug Discovery Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-ai-ml-for-drug-discovery-intern/1113/103702592592",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103702612528",
+   "title": "2027 Summer Internship Program: AI/ML for Drug Discovery Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Cambridge, MA · Cambridge, Massachusetts",
+   "url": "https://jobs.takeda.com/job/cambridge/2027-summer-internship-program-ai-ml-for-drug-discovery-intern/1113/103702612528",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103712643600",
+   "title": "2027 Summer Internship Program: AI/ML in Quantitative Clinical Pharmacology Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-ai-ml-in-quantitative-clinical-pharmacology-intern/1113/103712643600",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103712649376",
+   "title": "2027 Summer Internship Program: AI/ML Digital Pathology Imaging Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-ai-ml-digital-pathology-imaging-intern/1113/103712649376",
+   "posted": "2026-11-23",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103702614000",
+   "title": "2027 Summer Internship Program: Agentic AI for Drug Discovery Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-agentic-ai-for-drug-discovery-intern/1113/103702614000",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103712653024",
+   "title": "2027 Summer Internship Program: Statistics Summer Intern in Clinical Data Science",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistics-summer-intern-in-clinical-data-science/1113/103712653024",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 2,
+   "exp_text": "…Preferably completed at least two years of doctoral-level coursework or research",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103720307632",
+   "title": "Business Lead, AI-Native Discovery Program Intelligence",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/business-lead-ai-native-discovery-program-intelligence/1113/103720307632",
+   "posted": "2026-11-23",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…ience, or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-103712653232",
+   "title": "2027 Summer Internship Program: Statistics Clinical Data Science Intern",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistics-clinical-data-science-intern/1113/103712653232",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 2,
+   "exp_text": "…Preferably completed at least two years of doctoral-level coursework or research",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "gg-132412173463757510",
+   "title": "Staff Software Engineer (TL), AI/ML, Pod Health",
+   "company": "Google / DeepMind (Health & Bio)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Sunnyvale, CA, USA",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/132412173463757510-staff-software-engineer-tl-ai-ml-pod-health",
+   "posted": "2026-11-23",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…a related technical field. 3 years of experience in a technical leadership role leading project teams and",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10611598",
+   "title": "Principal Technical Product Manager - Amazon Bio Discovery, AWS Life Sciences Applied AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10611598/principal-technical-product-manager-amazon-bio-discovery-aws-life-sciences-applied-ai",
+   "posted": "2026-11-23",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…duct Manager experience<br/>- 5+ years of technical (software development, network development, IT, other rel",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -2008,6 +2455,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "az-10609976",
+   "title": "Sr. Applied Scientist, AWS Applied AI Solutions - Life Sciences",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10609976/sr-applied-scientist-aws-applied-ai-solutions-life-sciences",
+   "posted": "2026-11-20",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "- PhD, or Master's degree and 6+ years of applied research experience<br/>- Experience programming in Java, C",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-illumina-43905-JOB",
    "title": "Sr. Staff Software Technical Product Manager - Genomic AI",
    "company": "Illumina",
@@ -2148,6 +2609,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "gg-81681952498688710",
+   "title": "Forward Deployed Engineer III, Generative AI, Google Cloud, Healthcare",
+   "company": "Google / DeepMind (Health & Bio)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Chicago, IL, USA · New York, NY, USA · Raleigh, NC, USA · Durham, NC, USA",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/81681952498688710-forward-deployed-engineer-iii-generative-ai-google-cloud-healthcare",
+   "posted": "2026-11-19",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…lent practical experience. 5 years of experience with software development using Python or similar coding",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-roche-202611-129727",
    "title": "Senior/Principal AI Engineer, Agentic Systems, AI for Drug Discovery",
    "company": "Genentech",
@@ -2249,6 +2724,52 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ph-R18522",
+   "title": "Omnichannel AI Portfolio Management Intern",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18522",
+   "posted": "2026-11-17",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 25,
+   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "sf-1451625600",
+   "title": "Principal AI Engineer - Agentic Solutions & Delivery",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "Marlborough, MA, US, 01752",
+   "url": "https://jobs.bostonscientific.com/job/Marlborough-Principal-AI-Engineer-Agentic-Solutions-&amp;-Delivery-MA-01752/1451625600/",
+   "posted": "2026-11-17",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…chnical field. Minimum of 10 years' experience in professional software engineering, including significant",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "sf-1451609900",
+   "title": "R&D Research Data Science Intern",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "St. Paul, MN, US",
+   "url": "https://jobs.bostonscientific.com/job/St_-Paul-R&amp;D-Research-Data-Science-Intern-MN-55101/1451609900/",
+   "posted": "2026-11-17",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-sanofi-R2877232",
    "title": "Data Scientist / Biostatistician II",
    "company": "Sanofi",
@@ -2316,6 +2837,48 @@
    "exp_years": 1,
    "exp_text": "…oday?” What You’ll Bring - 1–2+ years of experience managing or leading engineers, with a track record of bu",
    "first_seen": "2026-11-18",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "sf-1450988900",
+   "title": "Senior Program Director, Digital Transformation & AI Strategy",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "Maple Grove, MN, US, 55311",
+   "url": "https://jobs.bostonscientific.com/job/Maple-Grove-Senior-Program-Director%2C-Digital-Transformation-&amp;-AI-Strategy-MN-55311/1450988900/",
+   "posted": "2026-11-16",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…elevant experience, including 10 years in supply chain planning and manufacturing",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "sf-1417644200",
+   "title": "Senior AI Solution Architect",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "Marlborough, MA, US, 01752",
+   "url": "https://jobs.bostonscientific.com/job/Marlborough-Senior-AI-Solution-Architect-MA-01752/1417644200/",
+   "posted": "2026-11-16",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…chnical field. Minimum of 5 years' experience in solution architecture, software architecture or AI/ML en",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-cc29fd7e-b3e5-4f74-af31-076cbb2d5093",
+   "title": "Staff Machine Learning Engineer - Medical Devices",
+   "company": "SandboxAQ (Bio & Medical)",
+   "domain": "AI for Science",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/sandboxaq/cc29fd7e-b3e5-4f74-af31-076cbb2d5093",
+   "posted": "2026-11-16",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…rning, or a related field - 5+ years industry experience with biomedical signal processing and machine lear",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -2435,6 +2998,38 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ab-d863f326-49c9-41fb-84bb-bb1ddb72ef12",
+   "title": "Forward Deployed Engineer",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/d863f326-49c9-41fb-84bb-bb1ddb72ef12",
+   "posted": "2026-11-14",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-b4e5aa10-058a-4f3f-8163-897abc5b31b2",
+   "title": "Forward Deployed Engineering Manager",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/b4e5aa10-058a-4f3f-8163-897abc5b31b2",
+   "posted": "2026-11-14",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-lilly-R-114733",
    "title": "Physical AI Engineer - Lilly Medicine Foundry",
    "company": "Eli Lilly",
@@ -2446,6 +3041,22 @@
    "exp_years": 5,
    "exp_text": "…echnical field. Minimum of 5 years of experience in robotics, automation, or AI-driven systems deployment",
    "first_seen": "2026-11-15",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-aad8bd69-ade0-4b87-a5bd-a36d3dee936f",
+   "title": "Lead Product Manager, Agentic",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/aad8bd69-ade0-4b87-a5bd-a36d3dee936f",
+   "posted": "2026-11-13",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 5,
+   "exp_text": "…rpreting data - Experience: 5+ years of product management in B2B SaaS or data-heavy products, ideally at a",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -2652,6 +3263,22 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ab-bfaa5763-233c-46a8-87bf-0df3cb462f58",
+   "title": "Agent Researcher",
+   "company": "Bunkerhill Health",
+   "domain": "Medical Imaging AI",
+   "location": "SF + NYC",
+   "url": "https://jobs.ashbyhq.com/bunkerhillhealth/bfaa5763-233c-46a8-87bf-0df3cb462f58",
+   "posted": "2026-11-11",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-amgen-R-260526",
    "title": "Director, AI and Machine Learning",
    "company": "Amgen",
@@ -2796,6 +3423,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "gh-6254068004",
+   "title": "Staff Scientist, Machine Learning (Genomics)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6254068004",
+   "posted": "2026-11-10",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-6250768004",
    "title": "Staff Scientist, Machine Learning (Genomics)",
    "company": "Natera",
@@ -2806,20 +3447,6 @@
    "tags": [
     "Remote"
    ],
-   "exp_years": 6,
-   "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "gh-6254068004",
-   "title": "Staff Scientist, Machine Learning (Genomics)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6254068004",
-   "posted": "2026-11-10",
-   "tags": [],
    "exp_years": 6,
    "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
    "first_seen": "2026-11-11",
@@ -2926,17 +3553,31 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-vrtx-REQ-30540",
-   "title": "Associate Director, AI UX Designer",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Associate-Director--AI-UX-Designer_REQ-30540",
-   "posted": null,
+   "id": "az-10600516",
+   "title": "Sr SDE, Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10600516/sr-sde-healthcare-ai",
+   "posted": "2026-11-09",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "- 5+ years of non-internship professional software development experience<br/>- 5",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ap-200694134",
+   "title": "Health Research Data Engineer",
+   "company": "Apple (Health)",
+   "domain": "Big Tech / AI Lab",
+   "location": "United States of America",
+   "url": "https://jobs.apple.com/en-us/details/200694134/health-research-data-engineer",
+   "posted": "2026-11-09",
    "tags": [],
    "exp_years": null,
    "exp_text": "",
-   "first_seen": "2026-11-10",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -3012,6 +3653,20 @@
    ],
    "exp_years": 2,
    "exp_text": "…Doctorate (Ph.D.) degree and two (2) years of experience",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-vrtx-REQ-30540",
+   "title": "Associate Director, AI UX Designer",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Associate-Director--AI-UX-Designer_REQ-30540",
+   "posted": "2026-11-09",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…scipline. Typically requires 8 years of experience in UX, product design, service design, user research, in",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-08"
   },
@@ -3745,6 +4400,34 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ap-200662966",
+   "title": "Machine Learning Engineer - Health AIML",
+   "company": "Apple (Health)",
+   "domain": "Big Tech / AI Lab",
+   "location": "United States of America",
+   "url": "https://jobs.apple.com/en-us/details/200662966/machine-learning-engineer-health-aiml",
+   "posted": "2026-11-05",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ap-200659977",
+   "title": "Machine Learning Engineer - Health AIML",
+   "company": "Apple (Health)",
+   "domain": "Big Tech / AI Lab",
+   "location": "United States of America",
+   "url": "https://jobs.apple.com/en-us/details/200659977/machine-learning-engineer-health-aiml",
+   "posted": "2026-11-05",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-gsk-450832",
    "title": "Senior Commercial Data Science Manager",
    "company": "GSK",
@@ -3759,6 +4442,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "gh-6236212004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
+   "posted": "2026-11-05",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-6233380004",
    "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
@@ -3769,20 +4466,6 @@
    "tags": [
     "Remote"
    ],
-   "exp_years": 4,
-   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "gh-6236212004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
-   "posted": "2026-11-05",
-   "tags": [],
    "exp_years": 4,
    "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
    "first_seen": "2026-11-06",
@@ -3982,6 +4665,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ap-200691732",
+   "title": "Applied AI Engineer - Health",
+   "company": "Apple (Health)",
+   "domain": "Big Tech / AI Lab",
+   "location": "United States of America",
+   "url": "https://jobs.apple.com/en-us/details/200691732/applied-ai-engineer-health",
+   "posted": "2026-10-30",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-4469152009",
    "title": "Co-Op, AI-Driven Equation Discovery",
    "company": "Lila Sciences",
@@ -4098,6 +4795,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "gh-6237859004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
+   "posted": "2026-10-28",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-6230402004",
    "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
@@ -4108,20 +4819,6 @@
    "tags": [
     "Remote"
    ],
-   "exp_years": 2,
-   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "gh-6237859004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
-   "posted": "2026-10-28",
-   "tags": [],
    "exp_years": 2,
    "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
    "first_seen": "2026-11-17",
@@ -4260,6 +4957,90 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ph-94188",
+   "title": "AI and Data Literacy Lead (US)",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94188",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…qualification is preferred. 6+ years of experience in data, analytics, digital transformation, learning, ch",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ph-94499",
+   "title": "Senior Manager, Go-to-Market Data Science",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94499",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…ntitative area Minimum of 6-8+ years experience applying predictive modeling techniques such as ML, decisio",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-f6d8bdb1-75e5-4abe-94ea-285a7c2aa359",
+   "title": "Machine Learning Scientist – Generative Molecular Design",
+   "company": "SandboxAQ (Bio & Medical)",
+   "domain": "AI for Science",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/sandboxaq/f6d8bdb1-75e5-4abe-94ea-285a7c2aa359",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-8579117b-a05a-4b64-9595-58fb5e83c685",
+   "title": "Machine Learning Scientist, Generative Molecular Design (Material Discovery)",
+   "company": "SandboxAQ (Bio & Medical)",
+   "domain": "AI for Science",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-b33383d4-18c9-4eea-acab-6fdd713f5174",
+   "title": "Computational Chemist - Machine Learned Force Fields, Material Discovery",
+   "company": "SandboxAQ (Bio & Medical)",
+   "domain": "AI for Science",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-2ecf82f8-6bab-48d5-b34a-e1c745b7fc60",
+   "title": "Machine Learning Scientist - Molecular Force Fields",
+   "company": "SandboxAQ (Bio & Medical)",
+   "domain": "AI for Science",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-4465059009",
    "title": "Co-Op, Agentic Simulations for Materials Science",
    "company": "Lila Sciences",
@@ -4322,17 +5103,33 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-vrtx-REQ-29714",
-   "title": "Director, AI Governance & Policy",
+   "id": "wd-vrtx-REQ-29758",
+   "title": "Senior Principal AI Engineer",
    "company": "Vertex",
    "domain": "Pharma",
    "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Governance---Policy_REQ-29714",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-Engineer--Agentic-AI-Platform--BYO-Capability_REQ-29758",
    "posted": null,
    "tags": [],
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ph-R18226",
+   "title": "DD&AI Intern - AI and Process Automation",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18226",
+   "posted": "2026-10-21",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 25,
+   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -4433,6 +5230,38 @@
    "exp_years": 3,
    "exp_text": "…ng discipline, with at least three years of industry experience following completion of the PhD, and a demonstr",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-msk-97543",
+   "title": "Postdoctoral Fellow, Computational Biology in Cancer – Chan Lab at Memorial Sloan Kettering Cancer Center",
+   "company": "Memorial Sloan Kettering",
+   "domain": "Hospital / Academic Medical Center",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow--Computational-Biology-in-Cancer---Chan-Lab-at-Memorial-Sloan-Kettering-Cancer-Center_97543",
+   "posted": "2026-10-20",
+   "tags": [
+    "Postdoc"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ph-R18165",
+   "title": "Clinical Development Data Science Intern",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18165",
+   "posted": "2026-10-19",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 25,
+   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -4574,6 +5403,48 @@
    "tags": [],
    "exp_years": 3,
    "exp_text": "…neering experience, including 3+ years building LLM-based or agentic systems in production",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "gg-73965804575433414",
+   "title": "Research Engineer, Chemical, Biological and Nuclear AI Safety, DeepMind",
+   "company": "Google / DeepMind (Health & Bio)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Mountain View, CA, USA",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/73965804575433414-research-engineer-chemical-biological-and-nuclear-ai-safety-deepmind",
+   "posted": "2026-10-13",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…include research software. 3 years of experience training, fine-tuning, or evaluating machine learning mo",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10577588",
+   "title": "Applied Scientist, AWS Applied AI Solutions - Life Sciences",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10577588/applied-scientist-aws-applied-ai-solutions-life-sciences",
+   "posted": "2026-10-13",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10576576",
+   "title": "Senior Healthcare Solutions Architect, AI Solutions",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco, California, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10576576/senior-healthcare-solutions-architect-ai-solutions",
+   "posted": "2026-10-13",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…rastructures experience<br/>- 4+ years of specific technology domain areas (e",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -4721,6 +5592,36 @@
    "posted": "2026-10-06",
    "tags": [
     "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-101624971168",
+   "title": "Head of AI and Data Science Foundation",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Cambridge, MA · Cambridge, Massachusetts",
+   "url": "https://jobs.takeda.com/job/cambridge/head-of-ai-and-data-science-foundation/1113/101624971168",
+   "posted": "2026-10-06",
+   "tags": [],
+   "exp_years": 15,
+   "exp_text": "…ducation and Competencies 15+ years of experience in technology strategy, data analytics, or intelligent a",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-msk-102557",
+   "title": "Postdoctoral Fellow in Computational Immuno-Oncology and Immune-Related Adverse Events",
+   "company": "Memorial Sloan Kettering",
+   "domain": "Hospital / Academic Medical Center",
+   "location": "New York, NY",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow-in-Computational-Immuno-Oncology-and-Immune-Related-Adverse-Events_102557-1",
+   "posted": "2026-10-06",
+   "tags": [
+    "Postdoc"
    ],
    "exp_years": null,
    "exp_text": "",
@@ -4882,6 +5783,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "rd-101335793760",
+   "title": "Associate Director, AI/ML (Biologics)",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/associate-director-ai-ml-biologics/1113/101335793760",
+   "posted": "2026-09-29",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…scipline (or equivalent) with 6+ years relevant experience, or MS with 12+ years relevant experience, or BS w",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "ab-ef59b5ca-8c20-47c0-b44a-2bea5eb5017a",
    "title": "Senior Backend Engineer (ML)",
    "company": "Tennr",
@@ -4893,6 +5808,34 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-101300358672",
+   "title": "Technical Product Owner, AI-native Large molecule Discovery",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/technical-product-owner-ai-native-large-molecule-discovery/1113/101300358672",
+   "posted": "2026-09-28",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-101292861024",
+   "title": "Lead Technical Product Owner, AI-native End Point Generation",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/lead-technical-product-owner-ai-native-end-point-generation/1113/101292861024",
+   "posted": "2026-09-28",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -4934,6 +5877,22 @@
    "tags": [],
    "exp_years": 5,
    "exp_text": "…of related work experience. 5+ years experience in commercial or market analytics desired, preferably in th",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ab-c884092b-e3f5-469d-b21a-7705567e9f12",
+   "title": "Forward Deployed Product Lead",
+   "company": "Bunkerhill Health",
+   "domain": "Medical Imaging AI",
+   "location": "SF · NYC",
+   "url": "https://jobs.ashbyhq.com/bunkerhillhealth/c884092b-e3f5-469d-b21a-7705567e9f12",
+   "posted": "2026-09-24",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -5041,6 +6000,20 @@
    "exp_years": 5,
    "exp_text": "…tative field. Experience: 5+ years (or 3+ with a PhD) of industry experience in Data Science, Machine Lea",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10553626",
+   "title": "Senior Applied Scientist, AWS Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10553626/senior-applied-scientist-aws-healthcare-ai",
+   "posted": "2026-09-18",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…ied research experience<br/>- 3+ years of building machine learning models for business application experienc",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -5177,6 +6150,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "az-10538102",
+   "title": "Principal Applied Scientist - AI for Life Sciences, AWS Applied AI Solutions - Life Sciences",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10538102/principal-applied-scientist-ai-for-life-sciences-aws-applied-ai-solutions-life-sciences",
+   "posted": "2026-09-11",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-8769653002",
    "title": "Senior/Staff Software Engineer, ML Ops",
    "company": "PathAI",
@@ -5194,6 +6181,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "wd-globusmedical-JR102177",
+   "title": "Senior Algorithm Engineer",
+   "company": "Globus Medical",
+   "domain": "MedTech",
+   "location": "San Diego, CA",
+   "url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/San-Diego-CA/Sr-Software-Engineer_JR102177",
+   "posted": "2026-09-10",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…aster’s degree, or a PhD with 3 years’ experience, or equivalent experience",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-8188707",
    "title": "Senior AI Researcher",
    "company": "Recursion",
@@ -5207,6 +6208,50 @@
    "exp_years": 3,
    "exp_text": "…riting communication skills 3+ years of frontier AI research experience",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-100377630720",
+   "title": "Business Lead, AI-native Large Molecule / Biologics Discovery",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/business-lead-ai-native-large-molecule-biologics-discovery/1113/100377630720",
+   "posted": "2026-09-08",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…covery or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-100377630704",
+   "title": "Business Lead, AI-native Small Molecule Discovery",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/business-lead-ai-native-small-molecule-discovery/1113/100377630704",
+   "posted": "2026-09-08",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…emistry or related field with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-vrtx-REQ-29988",
+   "title": "Optics / Microscopy Principal Scientist",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "San Diego, CA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Optics---Microscopy-Principal-Scientist_REQ-29988",
+   "posted": "2026-09-08",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 8,
+   "exp_text": "…, or a related discipline and 8+ years of relevant experience",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -5241,20 +6286,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-vrtx-REQ-29758",
-   "title": "Senior Principal AI Engineer",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-Engineer--Agentic-AI-Platform--BYO-Capability_REQ-29758",
-   "posted": "2026-09-08",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-10-23",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "wd-vrtx-REQ-29996",
    "title": "Scientific Fellow, Agentic AI (AI Co-Scientist Lead)",
    "company": "Vertex",
@@ -5280,6 +6311,34 @@
    "exp_years": 3,
    "exp_text": "…ing, or a related field, with 3+ years of relevant post-doctoral or industry experience",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "wd-vrtx-REQ-29714",
+   "title": "Director, AI Governance & Policy",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, MA",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Governance---Policy_REQ-29714",
+   "posted": "2026-09-08",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…AI, or related disciplines. 5+ years of experience leading enterprise governance, risk management, complian",
+   "first_seen": "2026-10-23",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10529051",
+   "title": "Revenue Cycle Analyst, AI & Process Innovation, Healthcare Finance Operations",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Arlington, Virginia, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10529051/revenue-cycle-analyst-ai-process-innovation-healthcare-finance-operations",
+   "posted": "2026-09-03",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "- 3+ years of tax, finance or a related analytical field experience<br/>- 3+ year",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -5469,6 +6528,34 @@
    "exp_years": 4,
    "exp_text": "…nical partners. - Typically 4+ years of relevant applied ML research or engineering experience, or equivale",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-99383973056",
+   "title": "Research Senior Scientist, Cheminformatics AI/ML",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Boston, MA · Boston, Massachusetts",
+   "url": "https://jobs.takeda.com/job/boston/research-senior-scientist-cheminformatics-ai-ml/1113/99383973056",
+   "posted": "2026-08-26",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…or related disciplines, with 2+ years of experience in pharmaceutical or biotech setting",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "rd-97161652544",
+   "title": "Lead, Search & Evaluation, AI and Automation Drug Discovery",
+   "company": "Takeda",
+   "domain": "Pharma",
+   "location": "Cambridge, MA · Cambridge, Massachusetts",
+   "url": "https://jobs.takeda.com/job/cambridge/lead-search-and-evaluation-ai-and-automation-drug-discovery/1113/97161652544",
+   "posted": "2026-08-26",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -5688,6 +6775,22 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ab-548ba6a6-b90f-462b-9f89-0f50de4557fe",
+   "title": "Forward Deployed Engineer",
+   "company": "Bunkerhill Health",
+   "domain": "Medical Imaging AI",
+   "location": "SF",
+   "url": "https://jobs.ashbyhq.com/bunkerhillhealth/548ba6a6-b90f-462b-9f89-0f50de4557fe",
+   "posted": "2026-08-11",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-8696752002",
    "title": "Machine Learning Engineer II (Applied Research & Model Development)",
    "company": "PathAI",
@@ -5702,6 +6805,20 @@
    "exp_years": 0,
    "exp_text": "…sely related discipline) with 0–2 years of experience",
    "first_seen": "2026-11-30",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10497769",
+   "title": "Sr. Software Dev Engineer, Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10497769/sr-software-dev-engineer-healthcare-ai",
+   "posted": "2026-08-10",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "- 5+ years of non-internship professional software development experience<br/>- 5",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -5761,6 +6878,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "az-10493145",
+   "title": "Senior Healthcare & Life Sciences Solutions Architect, AI Solutions, HCLS",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "New York, New York, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10493145/senior-healthcare-life-sciences-solutions-architect-ai-solutions-hcls",
+   "posted": "2026-08-05",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "wd-regeneron-R49699",
    "title": "Executive Director, Responsible AI & Enterprise Governance",
    "company": "Regeneron",
@@ -5807,6 +6938,34 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "az-10491056",
+   "title": "Sr. PMT - ES, Healthcare AI, AWS Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10491056/sr-pmt-es-healthcare-ai-aws-healthcare-ai",
+   "posted": "2026-08-03",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10490705",
+   "title": "Software Development Engineer II, AWS Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10490705/software-development-engineer-ii-aws-healthcare-ai",
+   "posted": "2026-08-03",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…ting systems experience<br/>- 1+ years of software development engineer or related occupational experience<br",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-6128396004",
    "title": "Staff Scientist, Bioinformatics/RWD",
    "company": "Natera",
@@ -5848,6 +7007,34 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10485451",
+   "title": "Sr. PMT - ES, Healthcare AI, AWS Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10485451/sr-pmt-es-healthcare-ai-aws-healthcare-ai",
+   "posted": "2026-07-28",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10485452",
+   "title": "Sr. PMT - ES, Healthcare AI, AWS Healthcare AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10485452/sr-pmt-es-healthcare-ai-aws-healthcare-ai",
+   "posted": "2026-07-28",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -6025,6 +7212,20 @@
    "exp_years": 8,
    "exp_text": "…Preferred Qualifications 8+ years of machine learning experience",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "az-10463836",
+   "title": "SDE II, Life Sciences Applied AI",
+   "company": "Amazon / AWS (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10463836/sde-ii-life-sciences-applied-ai",
+   "posted": "2026-07-01",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…development experience<br/>- 2+ years of non-internship design or architecture (design patterns, reliability",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -6768,6 +7969,22 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "ab-8e4b579f-374a-4983-abd2-57b3d68d2ce2",
+   "title": "AI Product Engineer",
+   "company": "Bunkerhill Health",
+   "domain": "Medical Imaging AI",
+   "location": "SF",
+   "url": "https://jobs.ashbyhq.com/bunkerhillhealth/8e4b579f-374a-4983-abd2-57b3d68d2ce2",
+   "posted": "2025-10-31",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 2,
+   "exp_text": "…solutions. REQUIREMENTS - 2+ years of full-time software engineering experience",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "id": "gh-4961579007",
    "title": "Foundation and generative models for biomolecules",
    "company": "Inceptive",
@@ -6942,6 +8159,20 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "id": "ap-200602168",
+   "title": "Data Engineer - Health Sensing",
+   "company": "Apple (Health)",
+   "domain": "Big Tech / AI Lab",
+   "location": "United States of America",
+   "url": "https://jobs.apple.com/en-us/details/200602168/data-engineer-health-sensing",
+   "posted": "2025-04-30",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {

@@ -1,4 +1,167 @@
 {
+"globusmedical/GMED_Careers/job/Audubon-PA/Associate-Research-Engineer_JR108251": {
+"id": "wd-globusmedical-JR108251",
+"title": "Associate Research Engineer",
+"locations": [
+"Audubon, PA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Associate-Research-Engineer_JR108251",
+"posted": "2026-12-02",
+"exp": [
+1,
+"…Qualifications: 1-3 years’ experience in a research environment in biomechanical and musculoskele"
+],
+"ai_hits": 0,
+"seen": "2026-12-08"
+},
+"globusmedical/GMED_Careers/job/San-Diego-CA/Sr-Software-Engineer_JR102177": {
+"id": "wd-globusmedical-JR102177",
+"title": "Senior Algorithm Engineer",
+"locations": [
+"San Diego, CA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/San-Diego-CA/Sr-Software-Engineer_JR102177",
+"posted": "2026-09-10",
+"exp": [
+3,
+"…aster’s degree, or a PhD with 3 years’ experience, or equivalent experience"
+],
+"ai_hits": 3,
+"seen": "2026-12-08"
+},
+"labcorp/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1": {
+"id": "wd-labcorp-2638415",
+"title": "Intern - Bioinformatics Scientist",
+"locations": [
+"Westborough MA",
+"Remote_United States"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1",
+"posted": "2026-12-03",
+"exp": [
+null,
+""
+],
+"ai_hits": 9,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/AI-PhD-Causal-Machine-Learning-and-Digital-Twins-Internship_R-110847": {
+"id": "wd-lilly-R-110847",
+"title": "AI PhD Causal Machine Learning and Digital Twins Internship",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Causal-Machine-Learning-and-Digital-Twins-Internship_R-110847",
+"posted": "2026-12-07",
+"exp": [
+null,
+""
+],
+"ai_hits": 11,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761": {
+"id": "wd-lilly-R-115761",
+"title": "AI PhD Discovery Data Science Intern ",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761",
+"posted": "2026-12-08",
+"exp": [
+3,
+"…ol. PhD student with at least three years of completed graduate work in Chemistry, Chemical Engineering, Computa"
+],
+"ai_hits": 11,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863": {
+"id": "wd-lilly-R-110863",
+"title": "AI PhD ML Engineering Intern",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863",
+"posted": "2026-12-07",
+"exp": [
+null,
+""
+],
+"ai_hits": 23,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758": {
+"id": "wd-lilly-R-115758",
+"title": "AI PhD Visual Analytics PhD Intern",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758",
+"posted": "2026-12-04",
+"exp": [
+null,
+""
+],
+"ai_hits": 21,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772": {
+"id": "wd-lilly-R-116772",
+"title": "Advanced Intelligence PhD Agentic AI for Manufacturing Internship",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772",
+"posted": "2026-12-07",
+"exp": [
+null,
+""
+],
+"ai_hits": 13,
+"seen": "2026-12-08"
+},
+"lilly/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771": {
+"id": "wd-lilly-R-116771",
+"title": "Advanced Intelligence PhD Embodied AI for Real-World Manufacturing Internship",
+"locations": [
+"US, Indianapolis IN"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771",
+"posted": "2026-12-07",
+"exp": [
+null,
+""
+],
+"ai_hits": 15,
+"seen": "2026-12-08"
+},
 "msk/MSKCC_Careers_Primary/job/New-York-NY/Postdoctoral-Fellow--Computational-Biology-in-Cancer---Chan-Lab-at-Memorial-Sloan-Kettering-Cancer-Center_97543": {
 "id": "wd-msk-97543",
 "title": "Postdoctoral Fellow, Computational Biology in Cancer – Chan Lab at Memorial Sloan Kettering Cancer Center",
@@ -33,6 +196,349 @@ null,
 ""
 ],
 "ai_hits": 3,
+"seen": "2026-12-08"
+},
+"nvidia/NVIDIAExternalCareerSite/job/Switzerland-Remote/Senior-Developer-Relations-Manager---Agentic-Healthcare-AI_JR2025056": {
+"id": "wd-nvidia-JR2025056",
+"title": "Senior Developer Relations Manager – Agentic Healthcare AI",
+"locations": [
+"Switzerland, Remote",
+"UK, Remote"
+],
+"countries": [
+"Switzerland"
+],
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Remote/Senior-Developer-Relations-Manager---Agentic-Healthcare-AI_JR2025056",
+"posted": "2026-09-17",
+"exp": [
+5,
+"…nical partnerships, including 5+ years of direct hands-on experience in your designated ecosystem"
+],
+"ai_hits": 6,
+"seen": "2026-12-08"
+},
+"nvidia/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068": {
+"id": "wd-nvidia-JR2016068",
+"title": "Senior Robotics Research Engineer, Robotics and AI for Drug Discovery",
+"locations": [
+"US, CA, Santa Clara"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Robotics-Research-Engineer--Robotics-and-AI-for-Drug-Discovery_JR2016068",
+"posted": "2026-11-25",
+"exp": [
+3,
+"…nt experience). At least 3 years of research and engineering experience after completing the PhD"
+],
+"ai_hits": 18,
+"seen": "2026-12-08"
+},
+"pacbio/PacBio-/job/US---California---Menlo-Park/Scientist-II--Bioinformatics--Applications-Lab-_JR100900": {
+"id": "wd-pacbio-JR100900",
+"title": "Scientist II, Bioinformatics (Applications Lab)",
+"locations": [
+"US - California - Menlo Park"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://pacbio.wd12.myworkdayjobs.com/PacBio-/job/US---California---Menlo-Park/Scientist-II--Bioinformatics--Applications-Lab-_JR100900",
+"posted": "2026-11-04",
+"exp": [
+0,
+"…red PhD and a minimum of 0-2 years related experience"
+],
+"ai_hits": 2,
+"seen": "2026-12-08"
+},
+"qiagen/qiagen/job/Cluj-Napoca/Senior-Data-Scientist---Genomics_JR00001260": {
+"id": "wd-qiagen-JR00001260",
+"title": "Senior Data Scientist – Genomics",
+"locations": [
+"Cluj-Napoca"
+],
+"countries": [
+"Romania"
+],
+"url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Cluj-Napoca/Senior-Data-Scientist---Genomics_JR00001260",
+"posted": "2026-10-29",
+"exp": [
+5,
+"…eholders. Your profile 5+ years of professional experience in data science, machine learning or applie"
+],
+"ai_hits": 5,
+"seen": "2026-12-08"
+},
+"qiagen/qiagen/job/Cluj-Napoca/Senior-Data-Scientist_JR00001282": {
+"id": "wd-qiagen-JR00001282",
+"title": "Senior Data Engineer – Biomedical Knowledge Graphs",
+"locations": [
+"Cluj-Napoca"
+],
+"countries": [
+"Romania"
+],
+"url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Cluj-Napoca/Senior-Data-Scientist_JR00001282",
+"posted": "2026-11-10",
+"exp": [
+5,
+"…nal experience, combined with 5+ years of experience developing production data pipelines, scientific data pr"
+],
+"ai_hits": 3,
+"seen": "2026-12-08"
+},
+"qiagen/qiagen/job/Redwood-City/Bioinformatics-Engineer--QDI_JR00000852": {
+"id": "wd-qiagen-JR00000852",
+"title": "Bioinformatics Engineer, QDI",
+"locations": [
+"Redwood City"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Redwood-City/Bioinformatics-Engineer--QDI_JR00000852",
+"posted": "2026-08-13",
+"exp": [
+3,
+"…Graduate degree preferred. 3+ years of industry experience in bioinformatics, including experience writing"
+],
+"ai_hits": 0,
+"seen": "2026-12-08"
+},
+"qiagen/qiagen/job/Remote-United-States-of-America/Senior-Bioinformatics-Scientist--QDI--Contract-_JR00001469": {
+"id": "wd-qiagen-JR00001469",
+"title": "Senior Bioinformatics Scientist, QDI (Contract)",
+"locations": [
+"Remote United States of America"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Remote-United-States-of-America/Senior-Bioinformatics-Scientist--QDI--Contract-_JR00001469",
+"posted": "2026-11-20",
+"exp": [
+3,
+"…or a related discipline, plus 3-5 years of post-graduate experience in biomedical field, or MS degree with 5+"
+],
+"ai_hits": 0,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Associate-Director--AI-UX-Designer_REQ-30540": {
+"id": "wd-vrtx-REQ-30540",
+"title": "Associate Director, AI UX Designer",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Associate-Director--AI-UX-Designer_REQ-30540",
+"posted": "2026-11-09",
+"exp": [
+8,
+"…scipline. Typically requires 8 years of experience in UX, product design, service design, user research, in"
+],
+"ai_hits": 12,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Associate-Director--Digital-Discoverability---AI-Optimization_REQ-29890": {
+"id": "wd-vrtx-REQ-29890",
+"title": "Principal Analyst, Digital Discoverability & AI Optimization",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Associate-Director--Digital-Discoverability---AI-Optimization_REQ-29890",
+"posted": "2026-09-08",
+"exp": [
+8,
+"…advanced degree preferred. 8+ years of experience in digital strategy, digital marketing, search optimizat"
+],
+"ai_hits": 16,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Director--AI-Governance---Policy_REQ-29714": {
+"id": "wd-vrtx-REQ-29714",
+"title": "Director, AI Governance & Policy",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Governance---Policy_REQ-29714",
+"posted": "2026-09-08",
+"exp": [
+5,
+"…AI, or related disciplines. 5+ years of experience leading enterprise governance, risk management, complian"
+],
+"ai_hits": 49,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1": {
+"id": "wd-vrtx-REQ-30770",
+"title": "Director, AI Product Delivery Owner",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1",
+"posted": "2026-12-02",
+"exp": [
+10,
+"…gn, or related discipline. 10 years of experience in product management, product ownership, digital transf"
+],
+"ai_hits": 14,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Scientific-Fellow--Agentic-AI--AI-Co-Scientist-Lead-_REQ-29996": {
+"id": "wd-vrtx-REQ-29996",
+"title": "Scientific Fellow, Agentic AI (AI Co-Scientist Lead)",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Scientific-Fellow--Agentic-AI--AI-Co-Scientist-Lead-_REQ-29996",
+"posted": "2026-09-08",
+"exp": [
+10,
+"…ng, Applied Mathematics, with 10+ years of relevant experience in scientific drug discovery and research, or c"
+],
+"ai_hits": 21,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Senior-Director--Quality-AI--Data---Technology-Engineering_REQ-30531": {
+"id": "wd-vrtx-REQ-30531",
+"title": "Senior Director, Quality AI, Data & Technology Engineering",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Director--Quality-AI--Data---Technology-Engineering_REQ-30531",
+"posted": "2026-11-06",
+"exp": [
+2,
+"…ars of management experience 2+ year’s experience setting agentic AI vision and governance framework develo"
+],
+"ai_hits": 17,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Senior-Principal-AI-Integrations-Engineer_REQ-30787": {
+"id": "wd-vrtx-REQ-30787",
+"title": "Senior Principal AI Integrations Engineer",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-AI-Integrations-Engineer_REQ-30787",
+"posted": "2026-12-04",
+"exp": [
+8,
+"…el, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges"
+],
+"ai_hits": 14,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Spring-2027-Co-op--Human-AI-Work-and-Organization-Design_REQ-31108-1": {
+"id": "wd-vrtx-REQ-31108",
+"title": "Spring 2027 Co-op, Human-AI Work and Organization Design",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-2027-Co-op--Human-AI-Work-and-Organization-Design_REQ-31108-1",
+"posted": "2026-11-24",
+"exp": [
+null,
+""
+],
+"ai_hits": 39,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/Boston-MA/Sr-Director--ICX-Data--Analytics---AI_REQ-30323": {
+"id": "wd-vrtx-REQ-30323",
+"title": "Senior Director, ICX Data, Analytics & AI",
+"locations": [
+"Boston, MA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Sr-Director--ICX-Data--Analytics---AI_REQ-30323",
+"posted": "2026-10-19",
+"exp": [
+null,
+""
+],
+"ai_hits": 21,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/San-Diego-CA/Computational-Genomics-Senior-Research-Scientist_REQ-29960": {
+"id": "wd-vrtx-REQ-29960",
+"title": "Computational Genomics Senior Research Scientist",
+"locations": [
+"San Diego, CA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Computational-Genomics-Senior-Research-Scientist_REQ-29960",
+"posted": "2026-09-08",
+"exp": [
+3,
+"…ing, or a related field, with 3+ years of relevant post-doctoral or industry experience"
+],
+"ai_hits": 6,
+"seen": "2026-12-08"
+},
+"vrtx/Vertex_Careers/job/San-Diego-CA/Optics---Microscopy-Principal-Scientist_REQ-29988": {
+"id": "wd-vrtx-REQ-29988",
+"title": "Optics / Microscopy Principal Scientist",
+"locations": [
+"San Diego, CA"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Optics---Microscopy-Principal-Scientist_REQ-29988",
+"posted": "2026-09-08",
+"exp": [
+8,
+"…, or a related discipline and 8+ years of relevant experience"
+],
+"ai_hits": 1,
+"seen": "2026-12-08"
+},
+"zoetis/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1": {
+"id": "wd-zoetis-JR00022012",
+"title": "AI Assistant Development Intern",
+"locations": [
+"Parsippany"
+],
+"countries": [
+"United States of America"
+],
+"url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1",
+"posted": "2026-12-02",
+"exp": [
+null,
+""
+],
+"ai_hits": 14,
 "seen": "2026-12-08"
 }
 }
