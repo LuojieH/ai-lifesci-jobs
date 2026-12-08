@@ -148,10 +148,18 @@ def is_us(locations, countries, us_default):
 
 
 # --- HTTP --------------------------------------------------------------------
-# Workday puts every company's board behind one rate limit per client IP, so firing 12 companies' searches
-# at once got most of them 429'd (and silently dropped). All Workday traffic now goes through one gate that
-# spaces requests out and slows down further whenever Workday pushes back.
+# Each career site gets its own gate that spaces requests out and slows down whenever the site answers 429.
+# (One shared gate for all of Workday was tried and starved everything: one throttled tenant slowed every
+# company.) Each company also gets a time budget, so a site that keeps throttling can't eat the whole run;
+# when a budget or the run deadline runs out, the company keeps its recently seen jobs instead.
 RUN_DEADLINE = time.monotonic() + float(os.environ.get("SCRAPE_MINUTES", "40")) * 60
+COMPANY_MINUTES = 6
+_local = threading.local()
+
+
+class Deadline(BaseException):
+    """Out of time. A BaseException so the adapters' broad `except Exception` can't swallow it and report
+    0 jobs as success; scrape_company catches it and marks the company as failed."""
 
 
 class Gate:
@@ -174,28 +182,28 @@ class Gate:
 
     def ok(self):
         with self.lock:
-            self.gap = max(self.base, self.gap * 0.95)
+            self.gap = max(self.base, self.gap * 0.9)
 
 
-WORKDAY_GATE = Gate(0.5)
 _gates, _gates_lock = {}, threading.Lock()
 
 
 def gate_for(url):
     host = urllib.parse.urlsplit(url).hostname or ""
-    if host.endswith("myworkdayjobs.com"):
-        return WORKDAY_GATE
     with _gates_lock:
-        return _gates.setdefault(host, Gate(0.1))
+        return _gates.setdefault(host, Gate(1.0 if host.endswith("myworkdayjobs.com") else 0.1))
 
 
-def _open(req, timeout, tries=6):
-    """urlopen with polite pacing and retries. On 429/503, honor Retry-After or back off 5s, 10s, 20s, ...;
-    stop retrying once the run deadline passes so the run still finishes and writes its results."""
+def _check_deadline():
+    if time.monotonic() > min(RUN_DEADLINE, getattr(_local, "deadline", RUN_DEADLINE)):
+        raise Deadline("time budget used up")
+
+
+def _open(req, timeout, tries=4):
+    """urlopen with polite pacing and retries. On 429/503, honor Retry-After or back off 5s, 10s, 20s."""
     gate = gate_for(req.full_url)
     for attempt in range(tries):
-        if time.monotonic() > RUN_DEADLINE:
-            raise TimeoutError("run deadline reached")
+        _check_deadline()
         gate.wait()
         wait = 2 * 2 ** attempt
         try:
@@ -208,7 +216,7 @@ def _open(req, timeout, tries=6):
             if e.code in (429, 503):
                 gate.throttled()
                 ra = e.headers.get("Retry-After", "")
-                wait = min(60, int(ra)) if ra.isdigit() else min(60, 5 * 2 ** attempt)
+                wait = min(30, int(ra)) if ra.isdigit() else 5 * 2 ** attempt
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == tries - 1:
                 raise
@@ -649,6 +657,7 @@ def keep_title(title, c):
 
 def scrape_company(c):
     out = []
+    _local.deadline = time.monotonic() + COMPANY_MINUTES * 60
     try:
         for j in ADAPTERS[c["ats"]](c):
             title = re.sub(r"^Job Posting Title\s*", "", " ".join(j["title"].split()))  # Workday template leak
@@ -678,6 +687,8 @@ def scrape_company(c):
                             url=j["url"], posted=j["posted"], tags=tags,
                             exp_years=exp_years, exp_text=exp_text))
         return c["name"], out, c.get("_partial")
+    except Deadline:
+        return c["name"], out, f"ran out of time after {len(out)} jobs"
     except Exception as e:
         return c["name"], out, f"{type(e).__name__}: {e}"
 
@@ -709,8 +720,9 @@ def main():
             pass
 
     jobs, errors = [], {}
-    with cf.ThreadPoolExecutor(12) as ex:
-        for name, found, err in ex.map(scrape_company, companies):
+    order = sorted(companies, key=lambda c: c["ats"] == "workday")  # quick APIs first, Workday after
+    with cf.ThreadPoolExecutor(16) as ex:
+        for name, found, err in ex.map(scrape_company, order):
             print(f"{name:32s} {len(found):4d}" + (f"  ERROR {err}" if err else ""), file=sys.stderr)
             if err:
                 errors[name] = err
