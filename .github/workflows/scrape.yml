@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add docs/jobs.json data/workday_cache.json
+          git add docs/jobs.json data/workday_cache.json data/scrape_state.json
           git diff --cached --quiet && exit 0
           git commit -m "Update jobs $(date -u +%Y-%m-%d)"
           # Someone may have pushed while we were scraping; rebase onto it (our fresh jobs.json wins).

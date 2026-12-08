@@ -56,8 +56,11 @@ Options:
 - `queries: [...]` replaces the default Workday search terms.
 - `title_require: "regex"` keeps only titles matching the regex. Hospitals use it to skip generic IT "AI" roles.
 
-Workday rate-limits each IP across all companies, so the scraper sends Workday requests one at a time
-(slowing down on HTTP 429) and caches each posting's details in `data/workday_cache.json`. If a company
-can't be reached, its jobs seen in the last 14 days stay on the site.
+Workday rate-limits each IP across all of its companies and keeps refusing for a while once tripped, so
+the scraper sends Workday requests at a gentle shared pace (pausing 30s on HTTP 429) and caches each
+posting's details in `data/workday_cache.json`. That pace can't cover every Workday company in one run,
+so they're scraped least-recently-scraped first (`data/scrape_state.json`) until the run's 40 minutes are
+up; the rest go first next run. Any company not scraped or not reachable keeps its jobs seen in the last
+14 days.
 
 Title and location filters are regexes at the top of `scrape.py`.

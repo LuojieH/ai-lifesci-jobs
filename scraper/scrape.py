@@ -148,12 +148,14 @@ def is_us(locations, countries, us_default):
 
 
 # --- HTTP --------------------------------------------------------------------
-# Each career site gets its own gate that spaces requests out and slows down whenever the site answers 429.
-# (One shared gate for all of Workday was tried and starved everything: one throttled tenant slowed every
-# company.) Each company also gets a time budget, so a site that keeps throttling can't eat the whole run;
-# when a budget or the run deadline runs out, the company keeps its recently seen jobs instead.
+# Workday rate-limits per client IP across all of its tenants, and once tripped keeps answering 429 for a
+# while. Parallel bursts across companies tripped it on every run, so all Workday traffic goes through one
+# gate at a gentle pace that pauses whenever Workday pushes back. That is too slow to cover every Workday
+# company daily, so they are scraped stalest-first until the run's time is up; the rest keep their recent
+# jobs and go first next run. Other sites get their own light per-host gate.
 RUN_DEADLINE = time.monotonic() + float(os.environ.get("SCRAPE_MINUTES", "40")) * 60
-COMPANY_MINUTES = 6
+COMPANY_MINUTES = 12  # so one stubborn company can't hold the Workday queue for the whole run
+STATE = ROOT / "data" / "scrape_state.json"  # when each Workday company was last fully scraped
 _local = threading.local()
 
 
@@ -176,22 +178,26 @@ class Gate:
             self.next = at + self.gap
         time.sleep(at - now)
 
-    def throttled(self):
+    def throttled(self, pause=0):
         with self.lock:
-            self.gap = min(self.max_gap, self.gap * 2)
+            self.gap = min(self.max_gap, self.gap * 1.5)
+            self.next = max(self.next, time.monotonic() + pause)
 
     def ok(self):
         with self.lock:
-            self.gap = max(self.base, self.gap * 0.9)
+            self.gap = max(self.base, self.gap * 0.97)
 
 
+WORKDAY_GATE = Gate(2.0, max_gap=10.0)
 _gates, _gates_lock = {}, threading.Lock()
 
 
 def gate_for(url):
     host = urllib.parse.urlsplit(url).hostname or ""
+    if host.endswith("myworkdayjobs.com"):
+        return WORKDAY_GATE
     with _gates_lock:
-        return _gates.setdefault(host, Gate(1.0 if host.endswith("myworkdayjobs.com") else 0.1))
+        return _gates.setdefault(host, Gate(0.1))
 
 
 def _check_deadline():
@@ -209,14 +215,16 @@ def _open(req, timeout, tries=4):
         try:
             r = urllib.request.urlopen(req, timeout=timeout)
             gate.ok()
+            _local.requests = getattr(_local, "requests", 0) + 1
             return r
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
             if e.code in (429, 503):
-                gate.throttled()
                 ra = e.headers.get("Retry-After", "")
-                wait = min(30, int(ra)) if ra.isdigit() else 5 * 2 ** attempt
+                wait = min(60, int(ra)) if ra.isdigit() else 30
+                gate.throttled(pause=wait)  # everyone on this gate waits, not just this request
+                wait = 0
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == tries - 1:
                 raise
@@ -655,9 +663,17 @@ def keep_title(title, c):
     return True
 
 
+DEFERRED = "deferred"
+
+
+def company_key(c):
+    return f"{c['name']}|{c['slug']}"
+
+
 def scrape_company(c):
     out = []
     _local.deadline = time.monotonic() + COMPANY_MINUTES * 60
+    _local.requests = 0
     try:
         for j in ADAPTERS[c["ats"]](c):
             title = re.sub(r"^Job Posting Title\s*", "", " ".join(j["title"].split()))  # Workday template leak
@@ -688,6 +704,8 @@ def scrape_company(c):
                             exp_years=exp_years, exp_text=exp_text))
         return c["name"], out, c.get("_partial")
     except Deadline:
+        if not _local.requests:
+            return c["name"], out, DEFERRED  # no request got through: not an error, it goes first next run
         return c["name"], out, f"ran out of time after {len(out)} jobs"
     except Exception as e:
         return c["name"], out, f"{type(e).__name__}: {e}"
@@ -719,14 +737,37 @@ def main():
         except Exception:
             pass
 
-    jobs, errors = [], {}
-    order = sorted(companies, key=lambda c: c["ats"] == "workday")  # quick APIs first, Workday after
-    with cf.ThreadPoolExecutor(16) as ex:
-        for name, found, err in ex.map(scrape_company, order):
-            print(f"{name:32s} {len(found):4d}" + (f"  ERROR {err}" if err else ""), file=sys.stderr)
+    state = {}
+    if STATE.exists():
+        try:
+            state = json.loads(STATE.read_text())
+        except Exception:
+            pass
+
+    jobs, errors, deferred = [], {}, set()
+
+    def collect(c, result):
+        name, found, err = result
+        print(f"{name:32s} {len(found):4d}" + (f"  {err.upper() if err == DEFERRED else 'ERROR ' + err}" if err else ""),
+              file=sys.stderr)
+        if err == DEFERRED:
+            deferred.add(name)
+        elif err and not err.startswith("partial"):
+            errors[name] = err
+        else:
             if err:
                 errors[name] = err
-            jobs += found
+            state[company_key(c)] = today
+        jobs.extend(found)
+
+    # Workday companies share one slow gate, so run them two at a time, least recently scraped first,
+    # alongside the other sites.
+    wd = sorted((c for c in companies if c["ats"] == "workday"), key=lambda c: state.get(company_key(c), ""))
+    rest = [c for c in companies if c["ats"] != "workday"]
+    with cf.ThreadPoolExecutor(12) as ex_rest, cf.ThreadPoolExecutor(2) as ex_wd:
+        futs = [(c, ex_rest.submit(scrape_company, c)) for c in rest] + [(c, ex_wd.submit(scrape_company, c)) for c in wd]
+        for c, f in futs:
+            collect(c, f.result())
 
     uniq = {}
     for j in jobs:
@@ -738,7 +779,7 @@ def main():
     cutoff = datetime.fromtimestamp(time.time() - CARRY_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
     carried = 0
     for j in prev_jobs:
-        if j["company"] in errors and j["id"] not in uniq and j["last_seen"] >= cutoff:
+        if (j["company"] in errors or j["company"] in deferred) and j["id"] not in uniq and j["last_seen"] >= cutoff:
             uniq[j["id"]] = j
             carried += 1
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
@@ -751,8 +792,11 @@ def main():
         "errors": errors,
         "jobs": jobs,
     }, indent=1, ensure_ascii=False))
-    print(f"\nWrote {len(jobs)} jobs ({carried} carried over from unreachable companies) to {args.out}",
-          file=sys.stderr)
+    print(f"\nWrote {len(jobs)} jobs ({carried} carried over from unreachable or deferred companies) to {args.out}; "
+          f"{len(deferred)} Workday companies deferred to the next run", file=sys.stderr)
+    if not args.only:
+        STATE.parent.mkdir(parents=True, exist_ok=True)
+        STATE.write_text(json.dumps(dict(sorted(state.items())), indent=0))
 
     # Forget cached Workday postings that haven't shown up in a month (closed or renamed).
     month_ago = datetime.fromtimestamp(time.time() - 30 * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
