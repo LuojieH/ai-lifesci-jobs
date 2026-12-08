@@ -218,8 +218,12 @@ function init(data) {
     <span><b>${uniq("company").length}</b> companies hiring</span>
     <span><b>${week}</b> posted in the last 7 days</span>
     <span>Updated <b>${esc(new Date(data.updated.replace("Z", ":00Z")).toLocaleString())}</b></span>`;
-  const errs = Object.keys(data.errors || {});
-  if (errs.length) $("#errs").textContent = `Could not reach on last run: ${errs.join(", ")}.`;
+  const errs = Object.entries(data.errors || {});
+  const down = errs.filter(([, e]) => !String(e).startsWith("partial")).map(([n]) => n);
+  const part = errs.filter(([, e]) => String(e).startsWith("partial")).map(([n]) => n);
+  $("#errs").textContent = [
+    down.length ? `Could not reach on last run (showing their recent jobs): ${down.join(", ")}.` : "",
+    part.length ? `Some searches were rate-limited for: ${part.join(", ")}.` : ""].filter(Boolean).join(" ");
   readHash(); syncControls(); render();
 }
 

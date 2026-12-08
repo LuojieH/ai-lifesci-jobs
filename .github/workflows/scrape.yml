@@ -22,7 +22,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     steps:
       - name: Gate on 10am New York time
         id: gate
@@ -40,13 +40,15 @@ jobs:
           python-version: "3.12"
       - name: Scrape
         if: steps.gate.outputs.run == 'true'
+        env:
+          SCRAPE_MINUTES: "40"   # stop making requests after this, so results still get saved
         run: python scraper/scrape.py
       - name: Commit updated jobs.json
         if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add docs/jobs.json
+          git add docs/jobs.json data/workday_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "Update jobs $(date -u +%Y-%m-%d)"
           # Someone may have pushed while we were scraping; rebase onto it (our fresh jobs.json wins).

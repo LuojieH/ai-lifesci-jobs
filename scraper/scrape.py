@@ -5,10 +5,13 @@ Pulls from public ATS JSON endpoints (Greenhouse, Lever, Ashby, Workday), keeps
 AI/ML-flavored titles located in the US, and writes docs/jobs.json for the site.
 Standard library only, so it runs anywhere (including GitHub Actions) with no installs.
 """
+import argparse
 import html
 import json
+import os
 import re
 import sys
+import threading
 import time
 import concurrent.futures as cf
 import urllib.parse
@@ -19,12 +22,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES = ROOT / "scraper" / "companies.json"
 OUT = ROOT / "docs" / "jobs.json"
+# Workday job details (location, date, required experience) keyed by posting URL, so each posting is
+# fetched once instead of every day. Kept outside scraper/ so the bot's commit doesn't look like a code change.
+WD_CACHE = ROOT / "data" / "workday_cache.json"
 UA = "Mozilla/5.0 (ai-lifesci-jobs scraper; +https://github.com)"
+CARRY_DAYS = 14  # when a company can't be reached, keep its jobs that were last seen within this many days
 
 WORKDAY_QUERIES = ["machine learning", "artificial intelligence", "deep learning",
-                   "computer vision", "data scientist", "computational biology", "postdoctoral", "postdoc"]
+                   "computer vision", "data scientist", "computational biology", "postdoctoral", "postdoc",
+                   "imaging", "image analysis", "computational pathology"]
 WORKDAY_MAX_PAGES = 25  # 20 results per page per query
-WORKDAY_DRY_PAGES = 5   # Workday search is fuzzy and relevance-ranked: stop after this many pages with no AI titles
+WORKDAY_DRY_PAGES = 3   # Workday search is fuzzy and relevance-ranked: stop after this many pages with no AI titles
 
 # --- Title filters -----------------------------------------------------------
 AI_TITLE = re.compile(
@@ -35,6 +43,13 @@ AI_TITLE = re.compile(
     r"imaging scien\w*|digital pathology|statistical genetic\w*|"
     r"ML ?Ops|data engineer\w*|multimodal|representation learning|in[- ]silico|protein design|agentic)\b", re.I)
 AI_TITLE_CS = re.compile(r"\b(AI|ML|GenAI|AI/ML|ML/AI)\b")  # case-sensitive acronyms
+# Imaging roles often skip the AI buzzwords ("Image Processing Scientist", "MRI Reconstruction Engineer",
+# "Microscopy Image Analysis"), so an imaging word plus a computational word also counts. Technologist,
+# service and sales roles have neither computational word, so they stay out.
+IMAGING_WORD = re.compile(r"(\bimag(e|es|ing)\b|microscop|tomograph|ultrasound|radiomic|whole[- ]slide|"
+                          r"\bMRI\b|\bCT\b|x-ray|\bPET\b)", re.I)
+IMAGING_COMPUTE = re.compile(r"(scien|algorithm|processing|reconstruction|analy[st]|quantitative|computational|"
+                             r"modeling|modelling|segmentation|research engineer|software engineer)", re.I)
 EXCLUDE_TITLE = re.compile(
     r"\b(recruit\w*|sales|account executive|account manager|marketing|counsel|paralegal|"
     r"talent pool|executive assistant|business partner|account director|business development|"
@@ -133,18 +148,71 @@ def is_us(locations, countries, us_default):
 
 
 # --- HTTP --------------------------------------------------------------------
-def _open(req, timeout, tries=3):
-    """urlopen with retries: career sites throttle cloud runners (429/5xx) far more than home IPs."""
+# Workday puts every company's board behind one rate limit per client IP, so firing 12 companies' searches
+# at once got most of them 429'd (and silently dropped). All Workday traffic now goes through one gate that
+# spaces requests out and slows down further whenever Workday pushes back.
+RUN_DEADLINE = time.monotonic() + float(os.environ.get("SCRAPE_MINUTES", "40")) * 60
+
+
+class Gate:
+    def __init__(self, gap, max_gap=8.0):
+        self.base = self.gap = gap
+        self.max_gap = max_gap
+        self.next = 0.0
+        self.lock = threading.Lock()
+
+    def wait(self):
+        with self.lock:
+            now = time.monotonic()
+            at = max(now, self.next)
+            self.next = at + self.gap
+        time.sleep(at - now)
+
+    def throttled(self):
+        with self.lock:
+            self.gap = min(self.max_gap, self.gap * 2)
+
+    def ok(self):
+        with self.lock:
+            self.gap = max(self.base, self.gap * 0.95)
+
+
+WORKDAY_GATE = Gate(0.5)
+_gates, _gates_lock = {}, threading.Lock()
+
+
+def gate_for(url):
+    host = urllib.parse.urlsplit(url).hostname or ""
+    if host.endswith("myworkdayjobs.com"):
+        return WORKDAY_GATE
+    with _gates_lock:
+        return _gates.setdefault(host, Gate(0.1))
+
+
+def _open(req, timeout, tries=6):
+    """urlopen with polite pacing and retries. On 429/503, honor Retry-After or back off 5s, 10s, 20s, ...;
+    stop retrying once the run deadline passes so the run still finishes and writes its results."""
+    gate = gate_for(req.full_url)
     for attempt in range(tries):
+        if time.monotonic() > RUN_DEADLINE:
+            raise TimeoutError("run deadline reached")
+        gate.wait()
+        wait = 2 * 2 ** attempt
         try:
-            return urllib.request.urlopen(req, timeout=timeout)
+            r = urllib.request.urlopen(req, timeout=timeout)
+            gate.ok()
+            return r
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:
                 raise
+            if e.code in (429, 503):
+                gate.throttled()
+                ra = e.headers.get("Retry-After", "")
+                wait = min(60, int(ra)) if ra.isdigit() else min(60, 5 * 2 ** attempt)
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == tries - 1:
                 raise
-        time.sleep(2 * 2 ** attempt)
+        time.sleep(wait)
 
 
 def fetch(url, body=None, timeout=30):
@@ -271,17 +339,32 @@ def ashby(c):
                    url=j["jobUrl"], posted=iso(j.get("publishedAt")), desc=j.get("descriptionPlain") or "")
 
 
+WD_DETAILS = {}  # loaded from WD_CACHE in main()
+
+
+def _reason(e):
+    return f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else str(e) if isinstance(e, TimeoutError) else type(e).__name__
+
+
+def _why(why):
+    return ", ".join(f"{k} x{v}" for k, v in sorted(why.items(), key=lambda kv: -kv[1]))
+
+
 def workday(c):
     tenant, dc, site = c["slug"].split("/")
     base = f"https://{tenant}.{dc}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}"
-    seen = {}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    seen, ok, failed, why = {}, 0, 0, {}
     for q in c.get("queries", WORKDAY_QUERIES):
         dry = 0
         for page in range(WORKDAY_MAX_PAGES):
             try:
                 d = fetch(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": q})
-            except Exception:
+                ok += 1
+            except Exception as e:
+                failed += 1
+                why[_reason(e)] = why.get(_reason(e), 0) + 1
                 break
             posts = d.get("jobPostings") or []
             hits = 0
@@ -292,24 +375,38 @@ def workday(c):
             dry = 0 if hits else dry + 1
             if len(posts) < 20 or dry >= WORKDAY_DRY_PAGES:
                 break
-    # Only fetch details for titles that pass the filter (details give country + exact date).
+    if not ok:
+        raise RuntimeError(f"all {failed} Workday searches failed ({_why(why)})")
+    # Only fetch details for titles that pass the filter (details give country + exact date), and only once
+    # per posting: later runs reuse the cached details.
     for path, p in seen.items():
         if not keep_title(p.get("title", ""), c):
             continue
-        try:
-            info = fetch(api + path)["jobPostingInfo"]
-        except Exception:
-            # Keep the job with listing-page data rather than silently dropping it.
-            req = (p.get("bulletFields") or [path])[0]
-            yield dict(id=f"wd-{tenant}-{req}", title=p["title"], locations=[p.get("locationsText", "")],
-                       countries=[], url=f"{base}/{site}{path}", posted=workday_posted(p.get("postedOn")), desc="")
-            continue
-        locs = [info.get("location", "")] + list(info.get("additionalLocations") or [])
-        countries = [(info.get("country") or {}).get("descriptor")]  # primary only; is_us also checks loc text
-        yield dict(id=f"wd-{tenant}-{info.get('jobReqId') or path}", title=info.get("title", p["title"]),
-                   locations=locs, countries=countries,
-                   url=info.get("externalUrl") or f"{base}/{site}{path}", posted=info.get("startDate"),
-                   desc=html_text(info.get("jobDescription")))
+        key = f"{tenant}/{site}{path}"
+        info = WD_DETAILS.get(key)
+        if info is None:
+            try:
+                raw = fetch(api + path)["jobPostingInfo"]
+            except Exception as e:
+                failed += 1
+                why[_reason(e)] = why.get(_reason(e), 0) + 1
+                # Keep the job with listing-page data rather than silently dropping it.
+                req = (p.get("bulletFields") or [path])[0]
+                yield dict(id=f"wd-{tenant}-{req}", title=p["title"], locations=[p.get("locationsText", "")],
+                           countries=[], url=f"{base}/{site}{path}", posted=workday_posted(p.get("postedOn")), desc="")
+                continue
+            desc = html_text(raw.get("jobDescription"))
+            info = dict(
+                id=f"wd-{tenant}-{raw.get('jobReqId') or path}", title=raw.get("title", p["title"]),
+                locations=[raw.get("location", "")] + list(raw.get("additionalLocations") or []),
+                countries=[(raw.get("country") or {}).get("descriptor")],  # primary only; is_us also checks loc text
+                url=raw.get("externalUrl") or f"{base}/{site}{path}", posted=raw.get("startDate"),
+                exp=list(experience(desc)), ai_hits=len(AI_DESC.findall(desc)) + len(AI_TITLE_CS.findall(desc)))
+            WD_DETAILS[key] = info
+        info["seen"] = today
+        yield dict(info, desc="")
+    if failed:
+        c["_partial"] = f"partial: {failed} of {ok + failed} Workday requests failed ({_why(why)})"
 
 
 SITE_PAGES = 5  # result pages per query for the HTML career-site adapters below
@@ -427,7 +524,7 @@ def successfactors(c):
 
 
 BIGTECH_QUERIES = ["health", "medical", "healthcare machine learning", "biology", "life sciences",
-                   "drug discovery", "genomics", "clinical"]
+                   "drug discovery", "genomics", "clinical", "medical imaging"]
 BIGTECH_PAGES = 10
 
 
@@ -534,7 +631,11 @@ ADAPTERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday":
 def keep_title(title, c):
     if EXCLUDE_TITLE.search(title):
         return False
+    # Hospitals post many generic "AI" IT/admin roles; "title_require" narrows them to research/imaging work.
+    if c.get("title_require") and not re.search(c["title_require"], title, re.I):
+        return False
     if not (AI_TITLE.search(title) or AI_TITLE_CS.search(title) or POSTDOC_TITLE.search(title)
+            or (IMAGING_WORD.search(title) and IMAGING_COMPUTE.search(title))
             or (c.get("ai_company") and (TECH_TITLE.search(title) or (
                 c.get("title_must_match_domain") == "strict" and TECH_TITLE_BROAD.search(title))))):
         return False
@@ -553,9 +654,11 @@ def scrape_company(c):
             title = re.sub(r"^Job Posting Title\s*", "", " ".join(j["title"].split()))  # Workday template leak
             if not keep_title(title, c):
                 continue
-            if POSTDOC_TITLE.search(title) and not (AI_TITLE.search(title) or AI_TITLE_CS.search(title)):
+            if POSTDOC_TITLE.search(title) and not (AI_TITLE.search(title) or AI_TITLE_CS.search(title)
+                                                     or (IMAGING_WORD.search(title) and IMAGING_COMPUTE.search(title))):
                 desc = j.get("desc", "")
-                if len(AI_DESC.findall(desc)) + len(AI_TITLE_CS.findall(desc)) < AI_DESC_MIN_HITS:
+                hits = j["ai_hits"] if "ai_hits" in j else len(AI_DESC.findall(desc)) + len(AI_TITLE_CS.findall(desc))
+                if hits < AI_DESC_MIN_HITS:
                     continue
             locs = [l for l in j["locations"] if l]
             if not is_us(locs, j["countries"], c.get("us_default", False)):
@@ -569,25 +672,41 @@ def scrape_company(c):
                 tags.append("Postdoc")
             if any(re.search(r"remote", l, re.I) for l in locs):
                 tags.append("Remote")
-            exp_years, exp_text = experience(j.get("desc", ""))
+            exp_years, exp_text = j["exp"] if "exp" in j else experience(j.get("desc", ""))
             out.append(dict(id=j["id"], title=title, company=c["name"], domain=c["domain"],
                             location=" · ".join(dict.fromkeys(locs)) or "United States",
                             url=j["url"], posted=j["posted"], tags=tags,
                             exp_years=exp_years, exp_text=exp_text))
-        return c["name"], out, None
+        return c["name"], out, c.get("_partial")
     except Exception as e:
         return c["name"], out, f"{type(e).__name__}: {e}"
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="+", metavar="COMPANY", help="scrape just these companies (for testing)")
+    ap.add_argument("--out", type=Path, default=OUT, help="where to write jobs.json")
+    args = ap.parse_args()
+
     companies = json.loads(COMPANIES.read_text())["companies"]
-    previous = {}
+    if args.only:
+        companies = [c for c in companies if c["name"] in args.only]
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    prev_jobs = []
     if OUT.exists():
         try:
-            previous = {j["id"]: j.get("first_seen") for j in json.loads(OUT.read_text()).get("jobs", [])}
+            prev = json.loads(OUT.read_text())
+            prev_jobs = prev.get("jobs", [])
+            for j in prev_jobs:  # files written before last_seen existed
+                j.setdefault("last_seen", prev.get("updated", today)[:10])
         except Exception:
             pass
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    previous = {j["id"]: j for j in prev_jobs}
+    if WD_CACHE.exists():
+        try:
+            WD_DETAILS.update(json.loads(WD_CACHE.read_text()))
+        except Exception:
+            pass
 
     jobs, errors = [], {}
     with cf.ThreadPoolExecutor(12) as ex:
@@ -599,19 +718,35 @@ def main():
 
     uniq = {}
     for j in jobs:
-        j["first_seen"] = previous.get(j["id"]) or today
+        j["first_seen"] = (previous.get(j["id"]) or {}).get("first_seen") or today
+        j["last_seen"] = today
         uniq[j["id"]] = j
+    # A company that was unreachable (or only partly reachable) today keeps its recently seen jobs,
+    # so one bad run doesn't wipe it from the site.
+    cutoff = datetime.fromtimestamp(time.time() - CARRY_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+    carried = 0
+    for j in prev_jobs:
+        if j["company"] in errors and j["id"] not in uniq and j["last_seen"] >= cutoff:
+            uniq[j["id"]] = j
+            carried += 1
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps({
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "count": len(jobs),
         "companies": sorted({c["name"] for c in companies}),
         "errors": errors,
         "jobs": jobs,
     }, indent=1, ensure_ascii=False))
-    print(f"\nWrote {len(jobs)} jobs to {OUT}", file=sys.stderr)
+    print(f"\nWrote {len(jobs)} jobs ({carried} carried over from unreachable companies) to {args.out}",
+          file=sys.stderr)
+
+    # Forget cached Workday postings that haven't shown up in a month (closed or renamed).
+    month_ago = datetime.fromtimestamp(time.time() - 30 * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+    WD_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    WD_CACHE.write_text(json.dumps({k: v for k, v in sorted(WD_DETAILS.items()) if v.get("seen", today) >= month_ago},
+                                   indent=0, ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -29,7 +29,8 @@ The site will be at `https://YOUR_USERNAME.github.io/ai-lifesci-jobs/`.
 ## Run locally
 
 ```bash
-python3 scraper/scrape.py          # ~3 min, rewrites docs/jobs.json
+python3 scraper/scrape.py          # 10-30 min (Workday is paced to avoid rate limits), rewrites docs/jobs.json
+python3 scraper/scrape.py --only "GE HealthCare" --out /tmp/test.json   # try one company
 python3 -m http.server -d docs     # open http://localhost:8000
 ```
 
@@ -53,5 +54,10 @@ Options:
 - `us_default: true` counts vague locations like "Remote" as US. Use it for US-based startups.
 - `title_must_match_domain: true` keeps only titles that mention bio, health, or imaging. Use it for general tech companies.
 - `queries: [...]` replaces the default Workday search terms.
+- `title_require: "regex"` keeps only titles matching the regex. Hospitals use it to skip generic IT "AI" roles.
+
+Workday rate-limits each IP across all companies, so the scraper sends Workday requests one at a time
+(slowing down on HTTP 429) and caches each posting's details in `data/workday_cache.json`. If a company
+can't be reached, its jobs seen in the last 14 days stay on the site.
 
 Title and location filters are regexes at the top of `scrape.py`.
