@@ -755,6 +755,7 @@ def _apify_call(token, inp):
 
 def apify_jobs(companies, token, state, today):
     """Returns ({company name: [records]}, error or None). Updates `state` on success."""
+    order = {id(c): i for i, c in enumerate(companies)}
     by_domain = {}
     for c in companies:
         for d in c["domains"]:
@@ -794,12 +795,13 @@ def apify_jobs(companies, token, state, today):
             rec = to_record(c, j)
             if not rec:
                 continue
-            # The same posting often appears twice (Workday board and the company's Phenom site): keep one,
-            # preferring the Workday copy.
-            key = (c["name"], norm_title(rec["title"]))
-            if key in seen and not (it.get("source") == "workday" and seen[key][1] != "workday"):
+            # The same posting often appears twice (Workday board and the company's Phenom site, or under both
+            # gene.com and roche.com): keep one, preferring the Workday copy, then the company listed first.
+            key = (c.get("dedupe_group") or c["name"], norm_title(rec["title"]))
+            rank = (it.get("source") != "workday", order[id(c)])
+            if key in seen and seen[key][1] <= rank:
                 continue
-            seen[key] = (rec, it.get("source"))
+            seen[key] = (rec, rank)
     for rec, _ in seen.values():
         out.setdefault(rec["company"], []).append(rec)
     if err is None:
@@ -911,13 +913,14 @@ def main():
     # Apify feed companies: the feed only reports new postings, so earlier jobs (including ones scraped from
     # Workday before) stay for APIFY_KEEP_DAYS after they were posted. A new feed job that matches an earlier
     # listing by title replaces it but keeps its first_seen date.
+    group = {c["name"]: c.get("dedupe_group") or c["name"] for c in companies}
     prev_by_title = {}
     for j in prev_jobs:
         if j["company"] in feed_names:
-            prev_by_title.setdefault((j["company"], norm_title(j["title"])), []).append(j)
+            prev_by_title.setdefault((group.get(j["company"], j["company"]), norm_title(j["title"])), []).append(j)
     replaced = set()
     for j in feed_jobs:
-        olds = prev_by_title.get((j["company"], norm_title(j["title"])), [])
+        olds = prev_by_title.get((group[j["company"]], norm_title(j["title"])), [])
         j["first_seen"] = min([o["first_seen"] for o in olds] + [(previous.get(j["id"]) or {}).get("first_seen") or today])
         j["last_seen"] = today
         replaced |= {o["id"] for o in olds}
@@ -928,6 +931,17 @@ def main():
                 and (j["posted"] or j["first_seen"]) >= keep_after):
             uniq[j["id"]] = j
             carried += 1
+    # Companies in one dedupe group (Genentech/Roche) list the same posting once: keep the copy seen first.
+    best = {}
+    for j in sorted(uniq.values(), key=lambda j: (j["first_seen"], j["id"])):
+        g = group.get(j["company"], j["company"])
+        if g == j["company"]:
+            continue
+        k = (g, norm_title(j["title"]))
+        if k in best:
+            del uniq[j["id"]]
+        else:
+            best[k] = j
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
 
     # Coverage report for the manual-check page: feed companies with no results lately (maybe a wrong domain,
