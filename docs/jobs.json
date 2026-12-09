@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-09T16:37Z",
- "count": 634,
+ "count": 641,
  "companies": [
   "10x Genomics",
   "AbbVie",
@@ -598,6 +598,20 @@
    "tags": [],
    "exp_years": 8,
    "exp_text": "…substitute for formal degree. 8+ years of experience in strategy, with experience in directly serving life sc",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2504082778",
+   "title": "Forward Deployed AI Engineer III — North America Operations",
+   "company": "Thermo Fisher",
+   "domain": "Life Science Tools",
+   "location": "Hillsboro, Oregon, United States",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Operations-BI-Analyst-III_R-01374892-1",
+   "posted": "2026-12-08",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…achelor’s degree and at least six years of relevant experience in",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -1635,6 +1649,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2491234966",
+   "title": "Senior DevOps Engineer, AI Automation",
+   "company": "Agilent",
+   "domain": "Life Science Tools",
+   "location": "Santa Clara, California, United States",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Lead--AI-Engineering---SDLC-Automation_4038356",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…What You Bring * Typically 8+ years of relevant experience in software engineering, platform",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2503630905",
    "title": "Delivery Lead - Director, AI and Enterprise Product Management",
    "company": "Pfizer",
@@ -2403,18 +2431,18 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-agilent-4039019",
+   "id": "fj-2363657717",
    "title": "Algorithm Engineer",
    "company": "Agilent",
    "domain": "Life Science Tools",
-   "location": "US-CA-Santa Clara",
+   "location": "Santa Clara, California, United States",
    "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Algorithm-Engineer_4039019",
    "posted": "2026-12-02",
    "tags": [],
    "exp_years": 4,
-   "exp_text": "…l/scientific field. 4+ years of experience developing production-grade algorithms, analytical softw",
+   "exp_text": "…hnical/scientific field. * 4+ years of experience developing production-grade algorithms, analytical",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "gh-5498624008",
@@ -3520,20 +3548,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-thermofisher-R-01374325",
-   "title": "Senior Staff AI / ML Solutions Engineer",
-   "company": "Thermo Fisher",
-   "domain": "Life Science Tools",
-   "location": "Morrisville, North Carolina, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/Senior-Staff-AI---ML-Solutions-Engineer_R-01374325",
-   "posted": "2026-11-23",
-   "tags": [],
-   "exp_years": 8,
-   "exp_text": "…nce, or Bachelor’s degree and 8 years of computer science, data science, engineering, or a related technical",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "wd-modernatx-R20190",
    "title": "Scientist, Cancer Vaccine and Bioinformatics Research",
    "company": "Moderna",
@@ -3588,6 +3602,20 @@
    "exp_text": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
+  },
+  {
+   "id": "fj-2482428094",
+   "title": "Senior Staff AI / ML Solutions Engineer",
+   "company": "Thermo Fisher",
+   "domain": "Life Science Tools",
+   "location": "Morrisville, North Carolina, United States",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/Senior-Staff-AI---ML-Solutions-Engineer_R-01374325",
+   "posted": "2026-11-23",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…nce, or Bachelor’s degree and 8 years of computer science, data science, engineering, or a related technical",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wd-roche-202611-130067",
@@ -3704,6 +3732,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2374763211",
+   "title": "AI Cybersecurity Engineer",
+   "company": "Agilent",
+   "domain": "Life Science Tools",
+   "location": "Barcelona, Catalonia, Spain · Colorado Springs, Colorado, United States · Wilmington, Delaware, United States",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CO-Col-Springs/AI-Cybersecurity-Engineer_4039753",
+   "posted": "2026-11-20",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…g, or related disciplines. * 3+ years of experience supporting AI, machine learning, data science,",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "az-10609976",
    "title": "Sr. Applied Scientist, AWS Applied AI Solutions - Life Sciences",
    "company": "Amazon / AWS (Health & Life Sciences)",
@@ -3810,20 +3852,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-qiagen-JR00001469",
+   "id": "fj-2478818367",
    "title": "Senior Bioinformatics Scientist, QDI (Contract)",
    "company": "Qiagen",
    "domain": "Life Science Tools",
-   "location": "Remote United States of America",
+   "location": "Maryland, United States",
    "url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Remote-United-States-of-America/Senior-Bioinformatics-Scientist--QDI--Contract-_JR00001469",
    "posted": "2026-11-20",
-   "tags": [
-    "Remote"
-   ],
+   "tags": [],
    "exp_years": 3,
    "exp_text": "…or a related discipline, plus 3-5 years of post-graduate experience in biomedical field, or MS degree with 5+",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "fj-2476193649",
@@ -4398,6 +4438,20 @@
    "exp_years": 5,
    "exp_text": "…tability. WHAT YOU BRING - 5+ years of product management experience, including end-to-end ownership of us",
    "first_seen": "2026-11-14",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2462269441",
+   "title": "Director, Developer Platform and AI Transformation",
+   "company": "Verily",
+   "domain": "Bio Software / Data",
+   "location": "Waterloo, Ontario, Canada · San Bruno, California, United States · Boston, Massachusetts, United States · Raleigh, North Carolina, United States · Dallas, Texas, United States",
+   "url": "https://verily.wd1.myworkdayjobs.com/Verily_Careers/job/San-Bruno-California/Director--Developer-Platform-and-AI-Transformation_REQ-1048",
+   "posted": "2026-11-12",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…rastructure organizations and 5+ years of management experience",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
@@ -5841,18 +5895,18 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-pacbio-JR100900",
+   "id": "fj-2442885511",
    "title": "Scientist II, Bioinformatics (Applications Lab)",
    "company": "PacBio",
    "domain": "Genomics / Diagnostics",
-   "location": "US - California - Menlo Park",
+   "location": "Menlo Park, California, United States",
    "url": "https://pacbio.wd12.myworkdayjobs.com/PacBio-/job/US---California---Menlo-Park/Scientist-II--Bioinformatics--Applications-Lab-_JR100900",
    "posted": "2026-11-04",
    "tags": [],
    "exp_years": 0,
-   "exp_text": "…red PhD and a minimum of 0-2 years related experience",
+   "exp_text": "…d * PhD and a minimum of 0-2 years related experience",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "gh-8920182002",
@@ -6108,6 +6162,20 @@
    ],
    "exp_years": 2,
    "exp_text": "…for machine learning training 2 years relevant industrial or academic experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2434154968",
+   "title": "Staff Product Manager, AI for Care",
+   "company": "Verily",
+   "domain": "Bio Software / Data",
+   "location": "San Bruno, California, United States",
+   "url": "https://verily.wd1.myworkdayjobs.com/Verily_Careers/job/San-Bruno-California/Staff-Product-Manager--AI-for-Care_REQ-1000",
+   "posted": "2026-10-29",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…Minimum Qualifications * 6+ years of product management experience, including ownership of AI-powered",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -7989,6 +8057,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2340972375",
+   "title": "AI Applied Scientist",
+   "company": "Verily",
+   "domain": "Bio Software / Data",
+   "location": "Mountain View, California, United States · San Bruno, California, United States · Boston, Massachusetts, United States",
+   "url": "https://verily.wd1.myworkdayjobs.com/Verily_Careers/job/San-Bruno-California/AI-Applied-Scientist_REQ-949",
+   "posted": "2026-09-01",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…tical experience). Minimum of 3 years of industry experience applying advanced machine learning, NLP, and ge",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "ab-e418c9bf-4fe6-4484-92ad-e9a320557815",
    "title": "Machine Learning Scientist – Clinical Prediction",
    "company": "Iambic Therapeutics",
@@ -8293,6 +8375,20 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of experience in your area of chemistry beyond the PhD",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2311238800",
+   "title": "Bioinformatics Engineer, QDI",
+   "company": "Qiagen",
+   "domain": "Life Science Tools",
+   "location": "Redwood City, California, United States",
+   "url": "https://qiagen.wd502.myworkdayjobs.com/QIAGEN/job/Redwood-City/Bioinformatics-Engineer--QDI_JR00000852",
+   "posted": "2026-08-13",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…d. Graduate degree preferred. 3+ years of industry experience in bioinformatics, including experience writing",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
