@@ -1,0 +1,38 @@
+{
+ "cap_hits": [
+  "2026-12-09"
+ ],
+ "tracking_since": "2026-12-09",
+ "domain_seen": {
+  "roche.com": "2026-12-09",
+  "gehealthcare.com": "2026-12-09",
+  "merck.com": "2026-12-09",
+  "hologic.com": "2026-12-09",
+  "gene.com": "2026-12-09",
+  "dexcom.com": "2026-12-09",
+  "lilly.com": "2026-12-09",
+  "gilead.com": "2026-12-09",
+  "massgeneralbrigham.org": "2026-12-09",
+  "hhmi.org": "2026-12-09",
+  "msd.com": "2026-12-09",
+  "siemens-healthineers.com": "2026-12-09",
+  "philips.com": "2026-12-09",
+  "intuitive.com": "2026-12-09",
+  "bms.com": "2026-12-09",
+  "amgen.com": "2026-12-09",
+  "tempus.com": "2026-12-09",
+  "sanofi.com": "2026-12-09",
+  "pfizer.com": "2026-12-09",
+  "gsk.com": "2026-12-09",
+  "astrazeneca.com": "2026-12-09",
+  "medtronic.com": "2026-12-09",
+  "vrtx.com": "2026-12-09",
+  "novartis.com": "2026-12-09",
+  "zoetis.com": "2026-12-09",
+  "stjude.org": "2026-12-09",
+  "regeneron.com": "2026-12-09",
+  "edwards.com": "2026-12-09"
+ },
+ "imaging_backfill": "2026-12-09",
+ "last_run": "2026-12-09"
+}
