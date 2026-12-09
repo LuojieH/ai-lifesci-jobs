@@ -727,7 +727,8 @@ def scrape_company(c):
 # without it these companies fall back to direct Workday scraping.
 APIFY_RUN = "https://api.apify.com/v2/acts/fantastic-jobs~career-site-job-listing-api/run-sync-get-dataset-items"
 APIFY_STATE = ROOT / "data" / "apify_state.json"
-APIFY_DAILY_LIMIT = int(os.environ.get("APIFY_LIMIT", "40"))
+APIFY_DAILY_LIMIT = int(os.environ.get("APIFY_LIMIT", "80"))
+APIFY_QUIET_DAYS = 14  # a company with no feed results this long is listed on the manual-check page
 APIFY_BACKFILL_LIMIT = 150
 APIFY_KEEP_DAYS = 90  # the feed only reports new postings, so keep each one this long after it was posted
 APIFY_TITLES = ["Machine Learning", "Deep Learning", "Artificial Intelligence", "AI", "Computer Vision",
@@ -776,10 +777,17 @@ def apify_jobs(companies, token, state, today):
         print(f"Apify run {inp['timeRange']}: {len(items)} jobs (cap {inp['limit']})", file=sys.stderr)
         if i == 1:
             state["imaging_backfill"] = today
+        elif len(items) >= inp["limit"]:  # some of today's postings were cut off: raise APIFY_LIMIT if this recurs
+            print("WARNING: Apify daily run hit its cap", file=sys.stderr)
+            state["cap_hits"] = (state.get("cap_hits", []) + [today])[-30:]
+        state.setdefault("tracking_since", today)
+        seen_domains = state.setdefault("domain_seen", {})
         for it in items:
-            c = by_domain.get((it.get("domain_derived") or "").lower())
+            dom = (it.get("domain_derived") or "").lower()
+            c = by_domain.get(dom)
             if not c:
                 continue
+            seen_domains[dom] = today
             j = dict(id=f"fj-{it['id']}", title=it.get("title") or "", url=it.get("url") or "",
                      locations=it.get("locations_derived") or [], countries=it.get("countries_derived") or [],
                      posted=(it.get("date_posted") or "")[:10] or None, desc=it.get("description_text") or "")
@@ -865,7 +873,7 @@ def main():
 
     # Workday companies share one slow gate, so run them two at a time, least recently scraped first,
     # alongside the other sites.
-    direct = [c for c in companies if id(c) not in feed_ids]
+    direct = [c for c in companies if id(c) not in feed_ids and c["ats"] != "feed"]  # "feed": Apify only
     wd = sorted((c for c in direct if c["ats"] == "workday"), key=lambda c: state.get(company_key(c), ""))
     rest = [c for c in direct if c["ats"] != "workday"]
     feed_jobs = []
@@ -922,12 +930,37 @@ def main():
             carried += 1
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
 
+    # Coverage report for the manual-check page: feed companies with no results lately (maybe a wrong domain,
+    # or just no AI openings), and days the daily run hit its cap.
+    feed_report = None
+    if feed:
+        quiet_cut = datetime.fromtimestamp(time.time() - APIFY_QUIET_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+        seen_d, quiet, names = apify_state.get("domain_seen", {}), [], set()
+        for c in feed:
+            if c["name"] in names:
+                continue
+            names.add(c["name"])
+            last = max((seen_d.get(d.lower(), "") for d in c["domains"]), default="")
+            if last < quiet_cut:
+                if c.get("careers"):
+                    url = c["careers"]
+                elif c["ats"] == "workday":
+                    t, dc, site = c["slug"].split("/")
+                    url = f"https://{t}.{dc}.myworkdayjobs.com/{site}"
+                else:
+                    url = ""
+                quiet.append(dict(company=c["name"], sector=c["domain"], careers=url, last=last or None))
+        since = apify_state.get("tracking_since")
+        feed_report = dict(since=since, ready=bool(since and since <= quiet_cut), quiet=quiet,
+                           cap_hits=[d for d in apify_state.get("cap_hits", []) if d >= quiet_cut])
+
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps({
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "count": len(jobs),
         "companies": sorted({c["name"] for c in companies}),
         "errors": errors,
+        "feed": feed_report,
         "jobs": jobs,
     }, indent=1, ensure_ascii=False))
     print(f"\nWrote {len(jobs)} jobs ({carried} kept from earlier runs) to {args.out}; "

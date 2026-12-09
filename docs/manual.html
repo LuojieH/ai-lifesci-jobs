@@ -92,16 +92,8 @@ const GROUPS = [
       ["Alnylam", "Biotech", "https://www.alnylam.com/careers", "No public feed found"],
       ["BioMarin", "Biotech", "https://www.biomarin.com/careers/jobs/", "No public feed found"],
       ["Incyte", "Biotech", "https://careers.incyte.com/jobs", "iCIMS, no public feed"],
-      ["Tempus AI", "AI Diagnostics", "https://www.tempus.com/careers/", "Blocks automated access"],
-      ["10x Genomics", "Genomics / Tools", "https://www.10xgenomics.com/careers", "Blocks automated access"],
       ["Guardant Health", "Genomics / Diagnostics", "https://guardanthealth.com/careers/", "No public feed found"],
       ["Foundation Medicine", "Genomics / Diagnostics", "https://careers.foundationmedicine.com/", "Custom site; public feed is empty"],
-      ["Intuitive", "MedTech / Surgical Robotics", "https://careers.intuitive.com/en/jobs/", "Blocks automated access"],
-      ["Hologic", "Medical Imaging", "https://careers.hologic.com/", "No public feed found"],
-      ["Paige", "Pathology AI", "https://www.paige.ai/", "Careers page moved; use the site's Careers link"],
-      ["Viz.ai", "Medical Imaging AI", "https://www.viz.ai/careers", "Old job board removed"],
-      ["Broad Institute", "Research Institute", "https://www.broadinstitute.org/careers", "Workday board blocks automated access"],
-      ["Allen Institute", "Research Institute", "https://alleninstitute.org/careers/jobs", "No public feed found"],
       ["Microsoft (Research / Health)", "Big Tech / AI Lab", "https://jobs.careers.microsoft.com/global/en/search?q=machine%20learning%20health", "Blocks automated access"],
       ["Meta (FAIR / Health)", "Big Tech / AI Lab", "https://www.metacareers.com/jobs?q=health", "Blocks automated access"],
       ["Hippocratic AI", "Clinical AI", "https://www.hippocraticai.com/careers", "No public feed found"],
@@ -123,9 +115,7 @@ const GROUPS = [
       ["Character Biosciences", "AI Drug Discovery", "https://www.characterbio.com/careers", "Rippling"],
       ["EvolutionaryScale", "AI Drug Discovery", "https://www.evolutionaryscale.ai/", "Use the site's Careers link"],
       ["Tahoe Labs (formerly Tahoe Therapeutics)", "AI Drug Discovery", "https://www.tahoelabs.ai/", "Use the site's Careers link"],
-      ["Modella AI", "Pathology AI", "https://www.modella.ai/", "Use the site's Careers link"],
       ["Lunit", "Medical Imaging AI", "https://www.lunit.io/en/careers/", "Workable / BambooHR; mostly Korea"],
-      ["Subtle Medical", "Medical Imaging AI", "https://subtlemedical.com/careers/", "Custom site"],
       ["Caris Life Sciences", "Genomics / Diagnostics", "https://www.carislifesciences.com/about/careers/", "Custom site"],
       ["Myriad Genetics", "Genomics / Diagnostics", "https://myriad.com/careers/", "Custom site"],
       ["Personalis", "Genomics / Diagnostics", "https://www.personalis.com/careers/", "Custom site"],
@@ -177,8 +167,12 @@ function render() {
   $("#count").textContent = `${shown} of ${total} companies`;
 }
 
-const sectors = [...new Set(GROUPS.flatMap(g => g.items.map(i => i[1])))].sort();
-for (const s of sectors) $("#sector").insertAdjacentHTML("beforeend", `<option>${esc(s)}</option>`);
+function fillSectors() {
+  const sectors = [...new Set(GROUPS.flatMap(g => g.items.map(i => i[1])))].sort();
+  $("#sector").innerHTML = `<option value="">All sectors</option>` +
+    sectors.map(s => `<option>${esc(s)}</option>`).join("");
+}
+fillSectors();
 $("#q").addEventListener("input", render);
 $("#sector").addEventListener("change", render);
 $("#show").addEventListener("change", render);
@@ -196,6 +190,22 @@ $("#groups").addEventListener("click", e => {
   checked[name] = today(); save(); setTimeout(render, 300);
 });
 render();
+
+// Big companies come from the Apify job feed. Any the feed hasn't returned jobs for in two weeks
+// (a wrong domain, or simply no AI openings) are listed here so they still get checked.
+fetch("jobs.json").then(r => r.json()).then(data => {
+  const f = data.feed;
+  if (!f || !f.ready) return;
+  if (f.quiet.length) {
+    GROUPS.unshift({ title: "Quiet in the job feed",
+      sub: "On the main board through the job feed, but the feed hasn't returned any of their jobs in two weeks. Worth a look.",
+      items: f.quiet.map(q => [q.company, q.sector, q.careers, q.last ? `No feed results since ${q.last}` : "No feed results yet"]) });
+  }
+  if (f.cap_hits.length) {
+    $("#groups").insertAdjacentHTML("beforebegin", `<p class="sub">The daily feed hit its job cap on ${f.cap_hits.length} day(s) recently, so a few postings may be missing from the main board.</p>`);
+  }
+  fillSectors(); render();
+}).catch(() => {});
 </script>
 </body>
 </html>
