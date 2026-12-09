@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-09T16:37Z",
- "count": 631,
+ "count": 634,
  "companies": [
   "10x Genomics",
   "AbbVie",
@@ -7875,6 +7875,22 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2345319877",
+   "title": "Foundation AI Research Scientist",
+   "company": "Siemens Healthineers",
+   "domain": "Medical Imaging AI",
+   "location": "United States",
+   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PCT/Foundation-AI-Research-Scientist_R-29578",
+   "posted": "2026-09-03",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "az-10529051",
    "title": "Revenue Cycle Analyst, AI & Process Innovation, Healthcare Finance Operations",
    "company": "Amazon / AWS (Health & Life Sciences)",
@@ -8650,6 +8666,22 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2247766547",
+   "title": "Imaging Sciences Fabrication and Design Core Director",
+   "company": "St. Jude Children's Research Hospital",
+   "domain": "Hospital / Academic Medical Center",
+   "location": "Memphis, Tennessee, United States",
+   "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Imaging-Sciences-Fabrication-and-Design-Core-Director_JR7281-1",
+   "posted": "2026-07-13",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 5,
+   "exp_text": "…with a Master’s degree. * 5+ years of experience in relevant technical field is required with a PHD",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "gh-4273850009",
    "title": "Principal Scientist / Associate Director, Agentic AI Research for Materials Science",
    "company": "Lila Sciences",
@@ -8815,6 +8847,22 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2204521074",
+   "title": "In Vivo Imaging Scientist",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Philadelphia, Pennsylvania, United States",
+   "url": "https://lilly.wd5.myworkdayjobs.com/LLY/job/US-Philadelphia-PA/In-Vivo-Imaging-Scientist_R-103951",
+   "posted": "2026-06-11",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 7,
+   "exp_text": "…lated imaging field. At least 7 years of hands-on experience in molecular imaging, demonstrated by a strong",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {

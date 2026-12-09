@@ -68,7 +68,8 @@ on Apify instead. It collects postings from company career sites (Workday and Ph
   Each daily run asks only for the last 24 hours of postings with AI/imaging titles in research/tech job
   categories, capped at 40 jobs. The first run also backfills active imaging jobs from the last 6 months
   (capped at 150). If the monthly credit runs out, runs fail until it renews and the site keeps its jobs.
-- The feed only reports new postings, so those jobs stay listed for 90 days after they were posted.
+- The feed only reports new postings, so those jobs stay listed while they were posted in the last 90 days or
+  first seen here in the last 60 days. There is no check that a posting has closed, so some linger.
 - To add a company: add its website domain(s) to `"domains"`, e.g. `"domains": ["pfizer.com"]`.
   Companies with no other scraper use `"ats": "feed"` with a `"careers"` link (shown on the manual-check page if
   the feed goes quiet).

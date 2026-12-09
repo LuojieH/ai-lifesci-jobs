@@ -749,7 +749,10 @@ APIFY_STATE = ROOT / "data" / "apify_state.json"
 APIFY_DAILY_LIMIT = int(os.environ.get("APIFY_LIMIT", "80"))
 APIFY_QUIET_DAYS = 14  # a company with no feed results this long is listed on the manual-check page
 APIFY_BACKFILL_LIMIT = 150
-APIFY_KEEP_DAYS = 90  # the feed only reports new postings, so keep each one this long after it was posted
+# The feed only reports new postings, so a job stays listed while it was posted within APIFY_KEEP_DAYS or first
+# seen here within APIFY_KEEP_SEEN_DAYS (a long-open job found by a backfill would otherwise vanish at once).
+APIFY_KEEP_DAYS = 90
+APIFY_KEEP_SEEN_DAYS = 60
 APIFY_TITLES = ["Machine Learning", "Deep Learning", "Artificial Intelligence", "AI", "Computer Vision",
                 "Data Scientist", "Data Science", "Computational", "Bioinformatic:*", "Algorithm:*", "Imaging",
                 "Image:*", "Pathology", "Radiology", "Postdoc:*", "Postdoctoral", "Generative", "LLM:*",
@@ -972,9 +975,10 @@ def main():
         replaced |= {o["id"] for o in olds}
         uniq[j["id"]] = j
     keep_after = datetime.fromtimestamp(time.time() - APIFY_KEEP_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+    seen_after = datetime.fromtimestamp(time.time() - APIFY_KEEP_SEEN_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
     for j in prev_jobs:
         if (j["company"] in feed_names and j["id"] not in uniq and j["id"] not in replaced
-                and (j["posted"] or j["first_seen"]) >= keep_after):
+                and ((j["posted"] or j["first_seen"]) >= keep_after or j["first_seen"] >= seen_after)):
             uniq[j["id"]] = j
             carried += 1
     # Companies in one dedupe group (Genentech/Roche) list the same posting once: keep the copy seen first.
