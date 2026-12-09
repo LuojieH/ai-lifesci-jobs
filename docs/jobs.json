@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T16:25Z",
- "count": 594,
+ "updated": "2026-12-09T16:37Z",
+ "count": 608,
  "companies": [
   "10x Genomics",
   "Abbott",
@@ -152,27 +152,9 @@
   "ready": false,
   "quiet": [
    {
-    "company": "Johnson & Johnson",
-    "sector": "Pharma",
-    "careers": "https://jj.wd5.myworkdayjobs.com/JJ",
-    "last": null
-   },
-   {
-    "company": "Illumina",
-    "sector": "Genomics / Diagnostics",
-    "careers": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
-    "last": null
-   },
-   {
     "company": "Thermo Fisher",
     "sector": "Life Science Tools",
     "careers": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
-    "last": null
-   },
-   {
-    "company": "Danaher",
-    "sector": "Life Science Tools",
-    "careers": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
     "last": null
    },
    {
@@ -230,12 +212,6 @@
     "last": null
    },
    {
-    "company": "Labcorp",
-    "sector": "Genomics / Diagnostics",
-    "careers": "https://labcorp.wd1.myworkdayjobs.com/External",
-    "last": null
-   },
-   {
     "company": "Agilent",
     "sector": "Life Science Tools",
     "careers": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
@@ -269,18 +245,6 @@
     "company": "ZEISS",
     "sector": "Medical Imaging AI",
     "careers": "https://zeissgroup.wd3.myworkdayjobs.com/External",
-    "last": null
-   },
-   {
-    "company": "Globus Medical",
-    "sector": "MedTech",
-    "careers": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers",
-    "last": null
-   },
-   {
-    "company": "Beth Israel Lahey Health",
-    "sector": "Hospital / Academic Medical Center",
-    "careers": "https://bilh.wd1.myworkdayjobs.com/External",
     "last": null
    },
    {
@@ -320,12 +284,6 @@
     "last": null
    },
    {
-    "company": "Broad Institute",
-    "sector": "Research Institute",
-    "careers": "https://www.broadinstitute.org/careers",
-    "last": null
-   },
-   {
     "company": "Allen Institute",
     "sector": "Research Institute",
     "careers": "https://alleninstitute.org/careers/jobs",
@@ -346,8 +304,8 @@
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Head-of-Advanced-Analytics---AI--Pharma-Commercial_202612-131658",
    "posted": "2026-12-09",
    "tags": [],
-   "exp_years": 10,
-   "exp_text": "…xperience, including at least 10 years in data science, machine learning or AI in pharma, biotech, healthcare",
+   "exp_years": 5,
+   "exp_text": "…e business outcomes At least 5-10 years in senior leadership roles, leading leaders and multi-disciplinary tea",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -380,20 +338,36 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2509719073",
-   "title": "Manager, Center & AI Operations",
-   "company": "GE HealthCare",
-   "domain": "Medical Imaging AI",
-   "location": "Perry County, Ohio, United States · Waukesha, Wisconsin, United States",
-   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050104EXTERNALENGLOBAL/Manager-Center-AI-Operations",
+   "id": "fj-2510509761",
+   "title": "Global Health Data Science Lead",
+   "company": "Novartis",
+   "domain": "Pharma",
+   "location": "San Diego, California, United States",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/San-Diego/Global-Health-Data-Science-Lead_REQ-10094085-1",
+   "posted": "2026-12-09",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…pplication to drug discovery. 6+ years of post-graduate experience applying computational biology, data scien",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2510506977",
+   "title": "Associate Scientist, Post Doc Fellow- Computational Pathology & Spatial AI",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--Computational-Pathology---Spatial-AI_R418980-1",
    "posted": "2026-12-09",
    "tags": [
     "Imaging"
    ],
-   "exp_years": 6,
-   "exp_text": "…l diploma / GED with at least 6 years of experience in Marketing Operations, sales or commercial operations,",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2509381838",
@@ -406,10 +380,12 @@
    "tags": [
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2509381767",
@@ -426,44 +402,16 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2509289239",
+   "id": "fj-2508846662",
    "title": "Senior Principal Technical Leader, Autonomous AI Lab Platform, 3D Simulation & Robotics, Roche Autonomous Lab Accelerator",
-   "company": "Genentech",
+   "company": "Roche",
    "domain": "Pharma",
-   "location": "Daly City, California, United States",
-   "url": "https://careers.gene.com/us/en/job/202612-131691/Senior-Principal-Technical-Leader-Autonomous-AI-Lab-Platform-3D-Simulation-Robotics-Roche-Autonomous-Lab-Accelerator",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Principal-Technical-Leader--Autonomous-AI-Lab-Platform--3D-Simulation---Robotics--Roche-Autonomous-Lab-Accelerator_202612-131691",
    "posted": "2026-12-08",
    "tags": [],
    "exp_years": 10,
    "exp_text": "…ustry experience (or PhD with 10+ years) setting multi-year technical architecture across cross-functional en",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "fj-2509289237",
-   "title": "Senior Technical Lead - Autonomous AI Lab Platform, 3D Simulation, Roche Autonomous Lab Accelerator",
-   "company": "Genentech",
-   "domain": "Pharma",
-   "location": "Daly City, California, United States",
-   "url": "https://careers.gene.com/us/en/job/202612-131694/Senior-Technical-Lead-Autonomous-AI-Lab-Platform-3D-Simulation-Roche-Autonomous-Lab-Accelerator",
-   "posted": "2026-12-08",
-   "tags": [],
-   "exp_years": 4,
-   "exp_text": "…eering experience (or MS with 4+ years / PhD with 3+ years) developing instrument drivers, robotics middlewar",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "fj-2508846672",
-   "title": "Principal Scientist, Computational Structural Biology (Dynamics)",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Principal-Scientist--Computational-Structural-Biology--Dynamics-_202612-131502",
-   "posted": "2026-12-08",
-   "tags": [],
-   "exp_years": 3,
-   "exp_text": "…ipline. You have a minimum of 3 years of relevant post-doctoral experience in industry, academia or a resear",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -476,22 +424,8 @@
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Technical-Lead---Autonomous-AI-Lab-Platform--3D-Simulation--Roche-Autonomous-Lab-Accelerator_202612-131694",
    "posted": "2026-12-08",
    "tags": [],
-   "exp_years": 4,
-   "exp_text": "…eering experience (or MS with 4+ years / PhD with 3+ years) developing instrument drivers, robotics middlewar",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "fj-2508846662",
-   "title": "Senior Principal Technical Leader, Autonomous AI Lab Platform, 3D Simulation & Robotics, Roche Autonomous Lab Accelerator",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-Principal-Technical-Leader--Autonomous-AI-Lab-Platform--3D-Simulation---Robotics--Roche-Autonomous-Lab-Accelerator_202612-131691",
-   "posted": "2026-12-08",
-   "tags": [],
-   "exp_years": 10,
-   "exp_text": "…ustry experience (or PhD with 10+ years) setting multi-year technical architecture across cross-functional en",
+   "exp_years": 3,
+   "exp_text": "…r MS with 4+ years / PhD with 3+ years) developing instrument drivers, robotics middleware, multimodal senso",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -574,8 +508,8 @@
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director-of-AI-Delivery-Management_R426670",
    "posted": "2026-12-08",
    "tags": [],
-   "exp_years": 10,
-   "exp_text": "…rience and Skills: • Minimum 10 years of progressive experience in software development and delivery, in rol",
+   "exp_years": 5,
+   "exp_text": "…oper or test lead. • At least 5 years leading end-to-end delivery of software, data or AI projects and progr",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -590,10 +524,12 @@
    "tags": [
     "Imaging"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "fj-2508413852",
@@ -610,34 +546,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2509289240",
+   "id": "fj-2508846672",
    "title": "Principal Scientist, Computational Structural Biology (Dynamics)",
-   "company": "Genentech",
+   "company": "Roche",
    "domain": "Pharma",
-   "location": "Daly City, California, United States",
-   "url": "https://careers.gene.com/us/en/job/202612-131502/Principal-Scientist-Computational-Structural-Biology-Dynamics",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Principal-Scientist--Computational-Structural-Biology--Dynamics-_202612-131502",
    "posted": "2026-12-08",
    "tags": [],
    "exp_years": 3,
    "exp_text": "…ipline. You have a minimum of 3 years of relevant post-doctoral experience in industry, academia or a resear",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09"
-  },
-  {
-   "id": "wd-lilly-R-115761",
-   "title": "AI PhD Discovery Data Science Intern",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, Indianapolis IN",
-   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761",
-   "posted": "2026-12-08",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": 3,
-   "exp_text": "…ol. PhD student with at least three years of completed graduate work in Chemistry, Chemical Engineering, Computa",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
   },
   {
    "id": "wd-astrazeneca-R-262915",
@@ -648,8 +568,8 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Santa-Monica---CA/Scientist--Data-Engineering_R-262915",
    "posted": "2026-12-08",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 4,
+   "exp_text": "…ing, or a related field, with 4+ years of relevant experience",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -662,8 +582,8 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Director--AI-Diagnostics_R-266027-1",
    "posted": "2026-12-08",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 8,
+   "exp_text": "…r a related field. Minimum of 8 years’ relevant experience",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -676,8 +596,8 @@
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Morristown-NJ/Director-of-Franchise-Digital-Strategy---AI-Innovation_R2875227",
    "posted": "2026-12-08",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "…t 5 years in leadership roles 5+ years of experience in AI/ML implementation within marketing or content cont",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -720,10 +640,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2507111390",
@@ -752,10 +674,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2507377344",
@@ -768,10 +692,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2507223331",
@@ -784,10 +710,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506887764",
@@ -801,10 +729,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506790970",
@@ -817,10 +747,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506790882",
@@ -833,10 +765,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506733134",
@@ -849,10 +783,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506733118",
@@ -865,10 +801,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506717858",
@@ -879,10 +817,12 @@
    "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314",
    "posted": "2026-12-07",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "10+",
+   "exp_est": true
   },
   {
    "id": "fj-2508299916",
@@ -893,8 +833,8 @@
    "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12931",
    "posted": "2026-12-07",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 12,
+   "exp_text": "…lus, not a requirement. * 12+ years building production software, including at least three years",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -910,10 +850,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "gh-6282855004",
@@ -1060,10 +1002,12 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---California---La-Jolla/Senior-Computational-Chemist_4955183-1",
    "posted": "2026-12-07",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "fj-2506607558",
@@ -1104,10 +1048,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506543848",
@@ -1134,10 +1080,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506942255",
@@ -1150,10 +1098,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506716179",
@@ -1166,10 +1116,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506716147",
@@ -1182,10 +1134,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2507377290",
@@ -1199,10 +1153,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506733114",
@@ -1215,10 +1171,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2506733105",
@@ -1231,10 +1189,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "wd-pfizer-4968453",
@@ -1303,10 +1263,12 @@
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2505852696",
@@ -1321,20 +1283,6 @@
    "exp_text": "…a related technical field and 4+ years of experience in AI solution development, automation engineering, or p",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09"
-  },
-  {
-   "id": "wd-pfizer-4966627",
-   "title": "Delivery Lead - Director, AI and Enterprise Product Management",
-   "company": "Pfizer",
-   "domain": "Pharma",
-   "location": "United States - New York - New York City",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Delivery-Lead---Director--AI-and-Enterprise-Product-Management_4966627-1",
-   "posted": "2026-12-06",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
   },
   {
    "id": "fj-2504768799",
@@ -1373,10 +1321,12 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Executive-Director--AI--Innovation-and-Adaptation_R-265729-1",
    "posted": "2026-12-05",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "10+",
+   "exp_est": true
   },
   {
    "id": "wd-roche-202612-131354",
@@ -1401,10 +1351,12 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Alexion/job/US---Boston---MA/Lead--AI-Target-Discovery_R-265627",
    "posted": "2026-12-05",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "fj-2504882066",
@@ -1415,10 +1367,12 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Alexion/job/US---Boston---MA/Lead--AI-Molecular-Design_R-265628",
    "posted": "2026-12-05",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "wd-astrazeneca-R-264912",
@@ -1463,6 +1417,84 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2503450825",
+   "title": "Senior Director, Medical AI and Data",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Raritan, New Jersey, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Senior-Director--Medical-AI-and-Data_R-096933-1",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…rs of related experience with seven years in the pharmaceutical or biotechnology industry",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2503454670",
+   "title": "Senior Bioinformatics Scientist -- DNA/RNA Secondary Analysis Algorithms",
+   "company": "Illumina",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Diego, California, United States",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Bioinformatics-Scientist----DNA-RNA-Secondary-Analysis-Algorithms_44068-JOB",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…pically requires a minimum of 5 years of related experience with a Bachelor’s degree",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2503164736",
+   "title": "2027 Future Talent Program - Data, AI, and Genome Sciences Single cell sequencing, Wet lab-based - Co-op",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences-Single-cell-sequencing--Wet-lab-based---Co-op_R429301",
+   "posted": "2026-12-04",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2503164294",
+   "title": "2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences--Cellular-model-systems--Wet-lab-based---Co-op_R428918",
+   "posted": "2026-12-04",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2503623401",
+   "title": "Senior Bioinformatics Research Scientist",
+   "company": "St. Jude Children's Research Hospital",
+   "domain": "Hospital / Academic Medical Center",
+   "location": "Memphis, Tennessee, United States",
+   "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Senior-Bioinformatics-Research-Scientist_JR8222-1",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…t degree. PhD preferred, with 2+ years of experience post degree",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2503493002",
    "title": "Sr Mgr, Employee Experience & AI Engg",
    "company": "Intuitive",
@@ -1491,6 +1523,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2503630905",
+   "title": "Delivery Lead - Director, AI and Enterprise Product Management",
+   "company": "Pfizer",
+   "domain": "Pharma",
+   "location": "New York, New York, United States",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Delivery-Lead---Director--AI-and-Enterprise-Product-Management_4966627-1",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…h MS/MBA/MPH/master's degree; 5+ years of experience required with PhD, PharmD or JD",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2504085837",
    "title": "2027 Summer Intern - Roche Diagnostic Solution (RDS), Computational Science and Informatics (CSI), Pathology Lab Solution",
    "company": "Roche",
@@ -1502,8 +1548,24 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2503454580",
+   "title": "Sr. Bioinformatics Scientist",
+   "company": "Illumina",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Diego, California, United States",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Sr-Bioinformatics-Scientist_44070-JOB",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…pically requires a minimum of 5 years of related experience with a Bachelor’s degree",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09"
   },
@@ -1539,37 +1601,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-115758",
-   "title": "AI PhD Visual Analytics PhD Intern",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, Indianapolis IN",
-   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758",
-   "posted": "2026-12-04",
-   "tags": [
-    "Imaging",
-    "Intern"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-illumina-44070-JOB",
-   "title": "Sr. Bioinformatics Scientist",
-   "company": "Illumina",
-   "domain": "Genomics / Diagnostics",
-   "location": "US - California - San Diego",
-   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Sr-Bioinformatics-Scientist_44070-JOB",
-   "posted": "2026-12-04",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
    "id": "fj-2503705245",
    "title": "Agentic AI Senior Staff Engineer",
    "company": "Sanofi",
@@ -1598,6 +1629,22 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2503620731",
+   "title": "PKPD & PMx Data Scientist – PK Data Delivery",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/PKPD---PMx--Data-Scientist---PK-Data-Delivery_R-113059",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
+  },
+  {
    "id": "fj-2503457084",
    "title": "Advisor / Sr. Advisor – Computational Imaging Specialist",
    "company": "Eli Lilly",
@@ -1608,10 +1655,12 @@
    "tags": [
     "Imaging"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "fj-2504232007",
@@ -1642,32 +1691,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-vrtx-REQ-30787",
+   "id": "fj-2503625985",
    "title": "Senior Principal AI Integrations Engineer",
    "company": "Vertex",
    "domain": "Pharma",
-   "location": "Boston, MA",
+   "location": "Boston, Massachusetts, United States",
    "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Senior-Principal-AI-Integrations-Engineer_REQ-30787",
    "posted": "2026-12-04",
    "tags": [],
    "exp_years": 8,
-   "exp_text": "…el, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges",
+   "exp_text": "…iel, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-lilly-R-113059",
-   "title": "PKPD & PMx Data Scientist – PK Data Delivery",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, Indianapolis IN",
-   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/PKPD---PMx--Data-Scientist---PK-Data-Delivery_R-113059",
-   "posted": "2026-12-04",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "gh-6280663004",
@@ -1698,6 +1733,78 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "fj-2500564975",
+   "title": "Head of AI for IT",
+   "company": "AstraZeneca",
+   "domain": "Pharma",
+   "location": "Gaithersburg, Maryland, United States",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Head-of-AI-for-IT_R-261565",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "10+",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2502076875",
+   "title": "Principal Data Scientist, Data Science and AI – Global Development",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Hyderabad, Andhra Pradesh, India · Madrid, Community of Madrid, Spain · Hopewell Township, New Jersey, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Principal-Data-Scientist--Data-Science-and-AI---Global-Development_R-113039-1",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…line; PhD preferred. At least 5 years of industry experience delivering data-science solutions using machine",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2501734314",
+   "title": "Sr AI Engineer",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Hopewell Township, New Jersey, United States · Horsham, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…Required Ph.D. or M.S. with 3+ years of industry experience in Data Science, Computer Sciences, Statistics,",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2500532281",
+   "title": "Lead AI Engineer –Semantic Data",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Raritan, New Jersey, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Lead-AI-Engineer--Semantic-Data_R-112314-1",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…or similar data platforms. · 1+ year hands-on experience delivering GenAI / LLM applications or AI agents t",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2501015235",
+   "title": "Head of Data and AI",
+   "company": "Globus Medical",
+   "domain": "MedTech",
+   "location": "Audubon, Pennsylvania, United States",
+   "url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Head-of-Data-and-AI_JR108419",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…s in data and analytics, with 5+ years leading enterprise data and AI for a company with more than $1B in rev",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "rd-104154241568",
    "title": "Data Scientist",
    "company": "Takeda",
@@ -1726,21 +1833,36 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-labcorp-2638415",
+   "id": "fj-2501624474",
+   "title": "Staff Product Manager, AI Product",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Staff-Product-Manager--AI-Product_202612-131206-2",
+   "posted": "2026-12-03",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…al/scientific field. You have 7+ years of experience in product management, with a track record of launching",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2504156468",
    "title": "Intern - Bioinformatics Scientist",
    "company": "Labcorp",
    "domain": "Genomics / Diagnostics",
-   "location": "Westborough MA · Remote_United States",
+   "location": "Westborough, Massachusetts, United States",
    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1",
    "posted": "2026-12-03",
    "tags": [
-    "Intern",
-    "Remote"
+    "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "wd-astrazeneca-R-251884",
@@ -1749,20 +1871,6 @@
    "domain": "Pharma",
    "location": "US - Gaithersburg - MD",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Executive-Director--Global-Head-of-Medical-AI-Digital-Strategy---Enablement_R-251884-1",
-   "posted": "2026-12-03",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-roche-202612-131206",
-   "title": "Staff Product Manager, AI Product",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "Boston",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Staff-Product-Manager--AI-Product_202612-131206-2",
    "posted": "2026-12-03",
    "tags": [],
    "exp_years": null,
@@ -1787,48 +1895,50 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-roche-202611-130688",
+   "id": "fj-2500023138",
    "title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
-   "company": "Genentech",
+   "company": "Roche",
    "domain": "Pharma",
-   "location": "South San Francisco",
+   "location": "South San Francisco, California, United States",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688",
    "posted": "2026-12-03",
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
-   "id": "wd-regeneron-R53408",
+   "id": "fj-2501340243",
    "title": "Manager, Applied AI, Advanced Informatics",
    "company": "Regeneron",
    "domain": "Pharma",
-   "location": "TARRYTOWN",
+   "location": "Tarrytown, Georgia, United States",
    "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Manager--Applied-AI--Advanced-Informatics_R53408",
    "posted": "2026-12-03",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 4,
+   "exp_text": "…Ph.D. strongly preferred with 4–6 years + of progressive experience in applied AI/ML, with demonstrated abilit",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-112339",
+   "id": "fj-2500778821",
    "title": "Advisor - AI/ML Generative Foundation Models for Biotherapeutics",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, San Diego CA",
+   "location": "San Diego, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/Advisor---AI-ML-Generative-Foundation-Models-for-Biotherapeutics_R-112339",
    "posted": "2026-12-03",
    "tags": [],
    "exp_years": 3,
    "exp_text": "…tative field, or an M.S. with 3+ years of relevant research experience in machine learning, computational bio",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ab-a984559b-a1b7-49d3-9610-8f9b84fac656",
@@ -1870,8 +1980,96 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2499627055",
+   "title": "Senior Principal Scientist, Bioanalytical Innovation & AI-Enabled Laboratory Transformation",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Spring House, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Senior-Principal-Scientist--Bioanalytical-Innovation---AI-Enabled-Laboratory-Transformation_R-110321-1",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…related scientific field with 6+ years of relevant industry experience, or a Master’s degree in a related fie",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499699317",
+   "title": "Associate Director - AI Platform, Governance, and Trust",
+   "company": "Illumina",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Diego, California, United States",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Associate-Director---AI-Platform--Governance--and-Trust_43814-JOB-1",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 12,
+   "exp_text": "…ons. Required Qualifications 12 or more years of progressive experience across technology platforms, governance, ris",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499649421",
+   "title": "AI Product Manager",
+   "company": "Danaher",
+   "domain": "Life Science Tools",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Washington-DC-United-States/AI-Product-Manager_R1324186",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…r’s + 6 years, or Doctorate + 3 years of relevant experience in product management, HR/enterprise technology",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499901803",
+   "title": "Manager, Center & AI Operations",
+   "company": "GE HealthCare",
+   "domain": "Medical Imaging AI",
+   "location": "Waukesha, Wisconsin, United States",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Manager--Center---AI-Operations_R4050104-1",
+   "posted": "2026-12-02",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 6,
+   "exp_text": "…l diploma / GED with at least 6 years of experience in Marketing Operations, sales or commercial operations,",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499404566",
+   "title": "Computational Biologist I/II",
+   "company": "Tempus AI",
+   "domain": "Genomics / Diagnostics",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Computational-Biologist-I-II_JR202601300",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…ld; or Bachelor's degree with 3-5 years comparable experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2498430322",
+   "title": "Computational Scientist II, Biology of Adversity Project",
+   "company": "Broad Institute",
+   "domain": "Research Institute",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://broadinstitute.avature.net/en_US/careers/JobDetail/Computational-Scientist-II-Biology-of-Adversity-Project/22931",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…Biology or related field with 4+ years of experience",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -1890,20 +2088,82 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-zoetis-JR00022012",
+   "id": "fj-2498776421",
+   "title": "Associate Director—Machine Learning Research",
+   "company": "Pfizer",
+   "domain": "Pharma",
+   "location": "Pearl River, New York, United States",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Director-Machine-Learning-Research_4968823",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…d discipline and a minimum of 1 year of applied Al/ML experience in R&D, Life Sciences or other related dis",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499724469",
+   "title": "2027 Summer Intern - AI for Drug Discovery (AIDD)",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "New York, New York, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+   "posted": "2026-12-02",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2504164447",
+   "title": "Lead Data Scientist",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Raritan, New Jersey, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Lead-Data-Scientist_R-111501-1",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…Basic Qualifications PhD with 1+ years, MS with 3+ years or BSc with 4+ years of proven hands-on experience",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2500779287",
+   "title": "Associate Director, IT Operations– Incident, Problem, Change & AI Operations",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Associate-Director--IT-Operations--Incident--Problem--Change---AI-Operations_R-111989",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…ence in IT Service Management 5+ years of experience working in a regulated environment",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499753033",
    "title": "AI Assistant Development Intern",
    "company": "Zoetis",
    "domain": "Pharma",
-   "location": "Parsippany",
+   "location": "Parsippany-Troy Hills, New Jersey, United States",
    "url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1",
    "posted": "2026-12-02",
    "tags": [
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "wd-globusmedical-JR108251",
@@ -1916,50 +2176,6 @@
    "tags": [],
    "exp_years": 1,
    "exp_text": "…Qualifications: 1-3 years’ experience in a research environment in biomechanical and musculoskele",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-pfizer-4968823",
-   "title": "Associate Director—Machine Learning Research",
-   "company": "Pfizer",
-   "domain": "Pharma",
-   "location": "United States - New York - Pearl River",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Director-Machine-Learning-Research_4968823",
-   "posted": "2026-12-02",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-roche-202611-130703",
-   "title": "2027 Summer Intern - AI for Drug Discovery (AIDD)",
-   "company": "Genentech",
-   "domain": "Pharma",
-   "location": "New York City",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
-   "posted": "2026-12-02",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-jj-R-111501",
-   "title": "Lead Data Scientist",
-   "company": "Johnson & Johnson",
-   "domain": "Pharma",
-   "location": "Raritan, New Jersey, United States of America",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Lead-Data-Scientist_R-111501-1",
-   "posted": "2026-12-02",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -1978,49 +2194,37 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-lilly-R-111989",
-   "title": "Associate Director, IT Operations– Incident, Problem, Change & AI Operations",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, Indianapolis IN",
-   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Associate-Director--IT-Operations--Incident--Problem--Change---AI-Operations_R-111989",
-   "posted": "2026-12-02",
-   "tags": [],
-   "exp_years": 5,
-   "exp_text": "…nce in IT Service Management 5+ years of experience working in a regulated environment",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-vrtx-REQ-30770",
-   "title": "Director, AI Product Delivery Owner",
-   "company": "Vertex",
-   "domain": "Pharma",
-   "location": "Boston, MA",
-   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1",
-   "posted": "2026-12-02",
-   "tags": [],
-   "exp_years": 10,
-   "exp_text": "…gn, or related discipline. 10 years of experience in product management, product ownership, digital transf",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-bristolmyerssquibb-R1609074",
+   "id": "fj-2499730025",
    "title": "PhD Co-op, Spatial and Multimodal Biomarker AI",
    "company": "Bristol Myers Squibb",
    "domain": "Pharma",
-   "location": "Cambridge Crossing - MA - US",
+   "location": "Cambridge, Massachusetts, United States",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609074",
    "posted": "2026-12-02",
    "tags": [
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2499168535",
+   "title": "Director, AI Product Delivery Owner",
+   "company": "Vertex",
+   "domain": "Pharma",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Director--AI-Product-Delivery-Owner_REQ-30770-1",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…esign, or related discipline. 10 years of experience in product management, product ownership, digital transf",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wd-bristolmyerssquibb-R1607892",
@@ -2081,6 +2285,52 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2499627125",
+   "title": "Postdoctoral Scientist – Multimodal Representation Learning for Predictive Biology",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Beerse, Flanders, Belgium · Madrid, Community of Madrid, Spain · Cambridge, Massachusetts, United States · Spring House, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cambridge-Massachusetts-United-States-of-America/Postdoctoral-Scientist---Multimodal-Representation-Learning-for-Predictive-Biology_R-094412-2",
+   "posted": "2026-12-01",
+   "tags": [
+    "Postdoc"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2499791229",
+   "title": "Associated Director, Dev Product Delivery Lead- Data and AI COE",
+   "company": "Gilead",
+   "domain": "Pharma",
+   "location": "Foster City, California, United States",
+   "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Associated-Director--Dev-Product-Delivery-Lead--Data-and-AI-COE_R0056794-2",
+   "posted": "2026-12-01",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…th 10+ years or Master’s with 8+ years relevant experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2508509007",
+   "title": "Senior Robotics Algorithms and Controls Engineer",
+   "company": "Intuitive",
+   "domain": "MedTech",
+   "location": "Sunnyvale, California, United States",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164588931-senior-robotics-algorithms-and-controls-engineer",
+   "posted": "2026-12-01",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…ial experience, or a PhD with 1–3+ years of experience, or a BS with 7+ years of relevant industrial experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "rd-104061187984",
    "title": "2027 Summer Internship Program: Quantitative DMPK & Machine Learning Intern",
    "company": "Takeda",
@@ -2093,6 +2343,20 @@
    ],
    "exp_years": null,
    "exp_text": "",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2504085738",
+   "title": "Senior Director, AI for Clinical Intelligence & Evidence Breast & Gynaecology",
+   "company": "AstraZeneca",
+   "domain": "Pharma",
+   "location": "Gaithersburg, Maryland, United States",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Senior-Director--AI-for-Clinical-Intelligence---Evidence-Breast---Gynaecology_R-263827",
+   "posted": "2026-12-01",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…thematics, or related field. 10+ years of experience in life sciences or healthcare with deep expertise in ep",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09"
   },
@@ -2117,20 +2381,6 @@
    "domain": "Pharma",
    "location": "US - Cambridge - MA",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge---MA/Senior-Scientist--Bioinformatics---Computational-Biology_R-261783",
-   "posted": "2026-12-01",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-astrazeneca-R-263827",
-   "title": "Senior Director, AI for Clinical Intelligence & Evidence Breast & Gynaecology",
-   "company": "AstraZeneca",
-   "domain": "Pharma",
-   "location": "US - Gaithersburg - MD",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Senior-Director--AI-for-Clinical-Intelligence---Evidence-Breast---Gynaecology_R-263827",
    "posted": "2026-12-01",
    "tags": [],
    "exp_years": null,
@@ -2272,6 +2522,55 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2504164481",
+   "title": "Senior Principal AI Engineer",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Hopewell Township, New Jersey, United States · Horsham, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Senior-Principal-AI-Engineer_R-108093-2",
+   "posted": "2026-11-30",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…education (such as Ph.D. with 5+ years of experience, or M",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2500448622",
+   "title": "AI PhD Visual Analytics PhD Intern",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758",
+   "posted": "2026-11-30",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
+  },
+  {
+   "id": "fj-2500448554",
+   "title": "AI PhD Discovery Data Science Intern",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761",
+   "posted": "2026-11-30",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 3,
+   "exp_text": "…ol. PhD student with at least three years of completed graduate work in Chemistry, Chemical Engineering, Computa",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "wd-roche-202611-130266",
    "title": "2027 Summer Intern - Computational Science",
    "company": "Roche",
@@ -2327,10 +2626,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "wd-sanofi-R2871317",
@@ -2363,18 +2664,18 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "wd-lilly-R-115699",
+   "id": "fj-2500780526",
    "title": "Advisor of Computational Peptide Biochemistry",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, Pasadena CA",
+   "location": "Pasadena, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Pasadena-CA/Advisor-of-Computational-Peptide-Biochemistry_R-115699",
    "posted": "2026-11-30",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "…a closely related discipline. 0–3 years of drug discovery experience, with a demonstrated record of computatio",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wd-lilly-R-116032",
@@ -2391,23 +2692,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "fj-2487065876",
-   "title": "2027 Summer Intern - Translational Safety (Digital Pathology)",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Digital-Pathology-_202611-129137",
-   "posted": "2026-11-25",
-   "tags": [
-    "Imaging",
-    "Intern"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
    "id": "fj-2485985714",
    "title": "Postdoctoral Research Associate - Optical Imaging and Spectroscopy (OIS)",
    "company": "St. Jude Children's Research Hospital",
@@ -2419,24 +2703,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 2,
+   "exp_text": "Estimated by the job feed: 2–5 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "wd-roche-202611-129355",
-   "title": "Computational & Applied AI - Scientist",
-   "company": "Genentech",
-   "domain": "Pharma",
-   "location": "South San Francisco",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355",
-   "posted": "2026-11-25",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "2–5",
+   "exp_est": true
   },
   {
    "id": "wd-illumina-43874-JOB",
@@ -2592,10 +2864,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "fj-2484500177",
@@ -2625,10 +2899,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "ph-94253",
@@ -3368,18 +3644,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-115119",
+   "id": "fj-2500784651",
    "title": "Principal Computational Statistician",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, Indianapolis IN",
+   "location": "Indianapolis, Indiana, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Principal-Computational-Statistician_R-115119-1",
    "posted": "2026-11-18",
    "tags": [],
    "exp_years": 2,
    "exp_text": "…or relevant areas of science 2+ years of statistical analysis/programming experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ab-097490e8-48c6-46e3-a0ce-882151fb4fa2",
@@ -3421,10 +3697,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 2,
+   "exp_text": "Estimated by the job feed: 2–5 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "2–5",
+   "exp_est": true
   },
   {
    "id": "ph-R18522",
@@ -3473,26 +3751,28 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2500785273",
+   "title": "Sr. Computational Statistician",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Sr-Computational-Statistician_R-115121-1",
+   "posted": "2026-11-17",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
+  },
+  {
    "id": "wd-sanofi-R2877232",
    "title": "Data Scientist / Biostatistician II",
    "company": "Sanofi",
    "domain": "Pharma",
    "location": "Framingham, MA",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/Data-Scientist---Biostatistician-II_R2877232",
-   "posted": "2026-11-17",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-lilly-R-115121",
-   "title": "Sr. Computational Statistician",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, Indianapolis IN",
-   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Sr-Computational-Statistician_R-115121-1",
    "posted": "2026-11-17",
    "tags": [],
    "exp_years": null,
@@ -3733,18 +4013,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-114733",
+   "id": "fj-2500786094",
    "title": "Physical AI Engineer - Lilly Medicine Foundry",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, Indianapolis IN",
+   "location": "Indianapolis, Indiana, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Physical-AI-Engineer---Lilly-Medicine-Foundry_R-114733",
    "posted": "2026-11-14",
    "tags": [],
    "exp_years": 5,
-   "exp_text": "…echnical field. Minimum of 5 years of experience in robotics, automation, or AI-driven systems deployment",
+   "exp_text": "…d technical field. Minimum of 5 years of experience in robotics, automation, or AI-driven systems deployment",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ab-aad8bd69-ade0-4b87-a5bd-a36d3dee936f",
@@ -3924,18 +4204,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-112530",
+   "id": "fj-2500786543",
    "title": "Advisor - Generative Design & Optimization, Biotherapeutics",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, San Diego CA",
+   "location": "San Diego, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/Advisor---Generative-Design---Optimization--Biotherapeutics_R-112530",
    "posted": "2026-11-12",
    "tags": [],
    "exp_years": 2,
    "exp_text": "…d STEM field; or an M.S. with 2+ years of relevant experience",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ab-1aecff61-dbce-4ad1-9f95-a1c369de340d",
@@ -4036,10 +4316,12 @@
    "tags": [
     "Imaging"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "wd-sanofi-R2873440",
@@ -4188,74 +4470,76 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-112335",
+   "id": "fj-2500787446",
    "title": "Director, AI/ML - Generative Foundation Models for Biotherapeutics",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, San Diego CA",
+   "location": "San Diego, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/Director--AI-ML---Generative-Foundation-Models-for-Biotherapeutics_R-112335",
    "posted": "2026-11-10",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 3,
+   "exp_text": "…ated quantitative field, with 3+ years of relevant research experience following the Ph",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-112529",
-   "title": "Director, Generative Design & Optimization, Biotherapeutics",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "US, San Diego CA",
-   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/Director--Generative-Design---Optimization--Biotherapeutics_R-112529",
-   "posted": "2026-11-10",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "id": "wd-lilly-R-112338",
+   "id": "fj-2500787438",
    "title": "AVP, AI/ML - Generative Foundation Models for Biotherapeutics",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, San Diego CA",
+   "location": "San Diego, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/AVP--AI-ML---Generative-Foundation-Models-for-Biotherapeutics_R-112338",
    "posted": "2026-11-10",
    "tags": [],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09",
+   "exp_range": "10+",
+   "exp_est": true
   },
   {
-   "id": "wd-lilly-R-112528",
+   "id": "fj-2500787435",
    "title": "AVP, Generative Design & Optimization, Biotherapeutics",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, San Diego CA",
+   "location": "San Diego, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/AVP--Generative-Design---Optimization--Biotherapeutics_R-112528",
    "posted": "2026-11-10",
    "tags": [],
    "exp_years": 3,
-   "exp_text": "…· At least 3 years of experience leading scientists or engineers as a formal people manag",
+   "exp_text": "…. with 10+ years). · At least 3 years of experience leading scientists or engineers as a formal people manag",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-111470",
+   "id": "fj-2500787321",
+   "title": "Director, Generative Design & Optimization, Biotherapeutics",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "San Diego, California, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-San-Diego-CA/Director--Generative-Design---Optimization--Biotherapeutics_R-112529",
+   "posted": "2026-11-10",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…related STEM discipline with 3+years of relevant experience",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2500787057",
    "title": "Agentic Automation Lead - Frontier AI",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US: South San Francisco Haskins",
+   "location": "South San Francisco, California, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-South-San-Francisco-Haskins/Agentic-Automation-Lead---Frontier-AI_R-111470",
    "posted": "2026-11-10",
    "tags": [],
    "exp_years": 1,
-   "exp_text": "…utomation platforms At least one year of direct people management experience",
+   "exp_text": "…automation platforms At least one year of direct people management experience",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "gh-4465079009",
@@ -4272,22 +4556,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2458310395",
-   "title": "Senior AI Engineer- Imaging",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Senior-AI-Engineer--Imaging_202610-127660",
-   "posted": "2026-11-09",
-   "tags": [
-    "Imaging"
-   ],
-   "exp_years": 3,
-   "exp_text": "…You Are · PhD, Master’s with 3–5 years, or Bachelor’s with 4–7 years experience with a degree in Computer Sc",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
    "id": "fj-2457856790",
    "title": "Postdoctoral Research Associate (Hillman Lab) Department of Imaging Sciences",
    "company": "St. Jude Children's Research Hospital",
@@ -4299,10 +4567,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "az-10600516",
@@ -5222,18 +5492,18 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "wd-lilly-R-111718",
+   "id": "fj-2500788743",
    "title": "Agentic AI Solutions, Associate Director",
    "company": "Eli Lilly",
    "domain": "Pharma",
-   "location": "US, Indianapolis IN",
+   "location": "Indianapolis, Indiana, United States",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Agentic-AI-Solutions--Associate-Director_R-111718",
    "posted": "2026-11-05",
    "tags": [],
    "exp_years": 2,
-   "exp_text": "…d STEM quantitative field. 2+ years of applied technical work building AI or machine learning solutions in",
+   "exp_text": "…ated STEM quantitative field. 2+ years of applied technical work building AI or machine learning solutions in",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wd-gehc-R4047229",
@@ -5327,6 +5597,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2509717892",
+   "title": "Senior Robotic Algorithm and Controls Engineer",
+   "company": "Intuitive",
+   "domain": "MedTech",
+   "location": "Sunnyvale, California, United States",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000159479197-senior-robotic-algorithm-and-controls-engineer-",
+   "posted": "2026-11-03",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…strial experience or PhD with 1–3+ years of experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "gh-8351080",
    "title": "Postdoctoral Fellow/ Scientist I, T Cell Biology and Tissue Immunology",
    "company": "CZ Biohub",
@@ -5368,10 +5652,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 2,
+   "exp_text": "Estimated by the job feed: 2–5 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "2–5",
+   "exp_est": true
   },
   {
    "id": "ab-07f6a2ea-d889-4977-86ba-064637bdc155",
@@ -5695,6 +5981,20 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2509886299",
+   "title": "Staff Systems Analyst – Robotic Algorithms and Control",
+   "company": "Intuitive",
+   "domain": "MedTech",
+   "location": "Sunnyvale, California, United States",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000158136719-staff-systems-analyst-robotic-algorithms-and-control",
+   "posted": "2026-10-27",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…hanical systems. A minimum of 7 years of experience in servo control systems development for robotics or ele",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
@@ -6156,6 +6456,22 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2500076687",
+   "title": "Director, Physical AI for Autonomous Discovery",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States · Spring House, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/NonCompetetiveHiring/job/Spring-House-Pennsylvania-United-States-of-America/Director--Physical-AI-for-Autonomous-Discovery_R-103338",
+   "posted": "2026-10-16",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "exp_range": "10+",
+   "exp_est": true
+  },
+  {
    "id": "fj-2418760427",
    "title": "Sr Clinical Imaging Scientist",
    "company": "Intuitive",
@@ -6284,10 +6600,12 @@
    "tags": [
     "Imaging"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "fj-2414032879",
@@ -6301,10 +6619,12 @@
     "Imaging",
     "Postdoc"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 2,
+   "exp_text": "Estimated by the job feed: 2–5 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "2–5",
+   "exp_est": true
   },
   {
    "id": "wd-abbott-31164308",
@@ -6407,22 +6727,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2365419486",
-   "title": "Scientist 3, In Vivo Translational Imaging",
-   "company": "Roche",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Scientist-3--In-Vivo-Translational-Imaging_202609-123453",
-   "posted": "2026-10-12",
-   "tags": [
-    "Imaging"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
    "id": "fj-2365611417",
    "title": "Scientist 3, In Vivo Translational Imaging",
    "company": "Genentech",
@@ -6433,10 +6737,12 @@
    "tags": [
     "Imaging"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "5–10",
+   "exp_est": true
   },
   {
    "id": "ab-ad8dd3de-8139-4385-8c5a-566a359e9be0",
@@ -6686,10 +6992,12 @@
     "Imaging",
     "Intern"
    ],
-   "exp_years": null,
-   "exp_text": "",
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "wd-danaher-R1320340",
@@ -7232,22 +7540,6 @@
    "exp_years": 3,
    "exp_text": "…sely related discipline) with 3 or more years of experience",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "fj-2345319877",
-   "title": "Foundation AI Research Scientist",
-   "company": "Siemens Healthineers",
-   "domain": "Medical Imaging AI",
-   "location": "United States",
-   "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PCT/Foundation-AI-Research-Scientist_R-29578",
-   "posted": "2026-09-03",
-   "tags": [
-    "Imaging"
-   ],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
@@ -7998,22 +8290,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "fj-2247766547",
-   "title": "Imaging Sciences Fabrication and Design Core Director",
-   "company": "St. Jude Children's Research Hospital",
-   "domain": "Hospital / Academic Medical Center",
-   "location": "Memphis, Tennessee, United States",
-   "url": "https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Imaging-Sciences-Fabrication-and-Design-Core-Director_JR7281-1",
-   "posted": "2026-07-13",
-   "tags": [
-    "Imaging"
-   ],
-   "exp_years": 5,
-   "exp_text": "…with a Master’s degree. * 5+ years of experience in relevant technical field is required with a PHD",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  {
    "id": "gh-4273850009",
    "title": "Principal Scientist / Associate Director, Agentic AI Research for Materials Science",
    "company": "Lila Sciences",
@@ -8179,22 +8455,6 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "id": "fj-2204521074",
-   "title": "In Vivo Imaging Scientist",
-   "company": "Eli Lilly",
-   "domain": "Pharma",
-   "location": "Philadelphia, Pennsylvania, United States",
-   "url": "https://lilly.wd5.myworkdayjobs.com/LLY/job/US-Philadelphia-PA/In-Vivo-Imaging-Scientist_R-103951",
-   "posted": "2026-06-11",
-   "tags": [
-    "Imaging"
-   ],
-   "exp_years": 7,
-   "exp_text": "…lated imaging field. At least 7 years of hands-on experience in molecular imaging, demonstrated by a strong",
-   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {

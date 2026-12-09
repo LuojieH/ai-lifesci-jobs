@@ -63,6 +63,7 @@
   .tag.Imaging { background: var(--img-soft); color: var(--img); }
   .tag.Intern, .tag.Postdoc { background: var(--intern-soft); color: var(--intern); }
   .tag.exp { background: var(--accent-soft); color: var(--accent); cursor: help; }
+  .tag.exp.est { background: transparent; border: 1px dashed var(--accent); }
   .empty { text-align: center; color: var(--muted); padding: 48px 0; }
   footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
   footer a { color: var(--accent); }
@@ -200,7 +201,9 @@ function render() {
       <div class="meta"><span class="co">${esc(j.company)}</span> · ${esc(j.location)}</div>
       <div class="tags">
         ${isNew(j) ? '<span class="tag new">New</span>' : ""}
-        ${j.exp_years != null ? `<span class="tag exp" title="${esc(j.exp_text)}">${j.exp_years === 0 ? "0 yrs OK" : j.exp_years + "+ yrs exp"}</span>` : ""}
+        ${j.exp_years == null ? "" : j.exp_est
+          ? `<span class="tag exp est" title="${esc(j.exp_text)}">~${esc(j.exp_range)} yrs (est.)</span>`
+          : `<span class="tag exp" title="${esc(j.exp_text)}">${j.exp_years === 0 ? "0 yrs OK" : j.exp_years + "+ yrs exp"}</span>`}
         <span class="tag">${esc(j.domain)}</span>
         ${j.tags.map(t => `<span class="tag ${esc(t)}">${t === "Intern" ? "Internship" : esc(t)}</span>`).join("")}
       </div>

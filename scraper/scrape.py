@@ -283,9 +283,12 @@ EXP_A = re.compile(_NUM + r"\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*" + _NUM + r"\s*
                    r"(?:\(\d+\)\s*)?years?['’]?\s*(?=(?P<tail>[^.;\n]{0,90}))", re.I)
 # "experience: minimum of 3 years", "at least 2 years of ..."
 EXP_B = re.compile(r"(?:at least|minimum(?: of)?|min\.?)\s+" + _NUM + r"\s*\+?\s*years?\s*(?=(?P<tail>[^.;\n]{0,90}))", re.I)
-EXP_WORDS = re.compile(r"experience|industry|industrial|working|work\b|post-?doc|relevant|hands-on|professional", re.I)
+EXP_WORDS = re.compile(r"experience|industry|industrial|working|work\b|post-?doc|relevant|hands-on|professional|"
+                       r"building|developing|leading|managing|designing|programming", re.I)
 EXP_NOISE = re.compile(r"\b(old|of age|ago|history|in business|track record of the company|warranty|tenure)\b", re.I)
-EXP_NOISE_BEFORE = re.compile(r"(over the (past|last)|for over|more than \w+ decades|founded|since|within|next|up to|every|per)\s*$", re.I)
+# "12+ years building X, including at least 3 years leading Y": the "including" part is a sub-requirement.
+EXP_NOISE_BEFORE = re.compile(r"(over the (past|last)|for over|more than \w+ decades|founded|since|within|next|up to|every|per|"
+                              r"including(\s+(at least|a minimum of|min\.?))?)\s*$", re.I)
 
 
 def _num(x):
@@ -694,10 +697,26 @@ def to_record(c, j):
     if any(re.search(r"remote", l, re.I) for l in locs):
         tags.append("Remote")
     exp_years, exp_text = j["exp"] if "exp" in j else experience(j.get("desc", ""))
-    return dict(id=j["id"], title=title, company=c["name"], domain=c["domain"],
-                location=" · ".join(dict.fromkeys(locs)) or "United States",
-                url=j["url"], posted=j["posted"], tags=tags,
-                exp_years=exp_years, exp_text=exp_text)
+    rec = dict(id=j["id"], title=title, company=c["name"], domain=c["domain"],
+               location=" · ".join(dict.fromkeys(locs)) or "United States",
+               url=j["url"], posted=j["posted"], tags=tags,
+               exp_years=exp_years, exp_text=exp_text)
+    if exp_years is None and j.get("exp_est"):
+        add_estimate(rec, j["exp_est"])
+    return rec
+
+
+def add_estimate(rec, level):
+    """Fall back to the job feed's AI estimate ("0-2", "2-5", "5-10", "10+") when the posting states no years
+    we can read. The page shows it as an estimate, never as a stated requirement."""
+    m = re.match(r"(\d+)\s*(?:-\s*(\d+)|\+)", level or "")
+    if not m:
+        return
+    rec["exp_years"] = int(m.group(1))
+    rec["exp_range"] = f"{m.group(1)}–{m.group(2)}" if m.group(2) else f"{m.group(1)}+"
+    rec["exp_est"] = True
+    rec["exp_text"] = (f"Estimated by the job feed: {rec['exp_range']} years. "
+                       "The posting doesn't state years of experience in a sentence we could read.")
 
 
 def scrape_company(c):
@@ -753,8 +772,10 @@ def _apify_call(token, inp):
     return items
 
 
-def apify_jobs(companies, token, state, today):
-    """Returns ({company name: [records]}, error or None). Updates `state` on success."""
+def apify_jobs(companies, token, state, today, backfill=None):
+    """Returns ({company name: [records]}, error or None). Updates `state` on success.
+    backfill: a time range ("7d", "6m") to re-fetch AI/imaging postings once, e.g. to refill descriptions;
+    it leaves the daily schedule alone."""
     order = {id(c): i for i, c in enumerate(companies)}
     by_domain = {}
     for c in companies:
@@ -766,7 +787,9 @@ def apify_jobs(companies, token, state, today):
     last = state.get("last_run")
     gap = (datetime.strptime(today, "%Y-%m-%d") - datetime.strptime(last, "%Y-%m-%d")).days if last else 99
     runs = [dict(base, titleSearch=APIFY_TITLES, timeRange="24h" if gap <= 1 else "7d", limit=APIFY_DAILY_LIMIT)]
-    if not state.get("imaging_backfill") and os.environ.get("APIFY_BACKFILL", "1") == "1":
+    if backfill:
+        runs = [dict(base, titleSearch=APIFY_TITLES, timeRange=backfill, limit=int(os.environ.get("APIFY_LIMIT", "250")))]
+    elif not state.get("imaging_backfill") and os.environ.get("APIFY_BACKFILL", "1") == "1":
         runs.append(dict(base, titleSearch=APIFY_IMAGING_TITLES, timeRange="6m", limit=APIFY_BACKFILL_LIMIT))
     out, seen, err = {}, {}, None
     for i, inp in enumerate(runs):
@@ -776,7 +799,9 @@ def apify_jobs(companies, token, state, today):
             err = f"Apify run failed: {type(e).__name__}: {e}"
             break
         print(f"Apify run {inp['timeRange']}: {len(items)} jobs (cap {inp['limit']})", file=sys.stderr)
-        if i == 1:
+        if backfill:
+            pass
+        elif i == 1:
             state["imaging_backfill"] = today
         elif len(items) >= inp["limit"]:  # some of today's postings were cut off: raise APIFY_LIMIT if this recurs
             print("WARNING: Apify daily run hit its cap", file=sys.stderr)
@@ -791,7 +816,8 @@ def apify_jobs(companies, token, state, today):
             seen_domains[dom] = today
             j = dict(id=f"fj-{it['id']}", title=it.get("title") or "", url=it.get("url") or "",
                      locations=it.get("locations_derived") or [], countries=it.get("countries_derived") or [],
-                     posted=(it.get("date_posted") or "")[:10] or None, desc=it.get("description_text") or "")
+                     posted=(it.get("date_posted") or "")[:10] or None, desc=it.get("description_text") or "",
+                     exp_est=it.get("ai_experience_level"))
             rec = to_record(c, j)
             if not rec:
                 continue
@@ -804,7 +830,7 @@ def apify_jobs(companies, token, state, today):
             seen[key] = (rec, rank)
     for rec, _ in seen.values():
         out.setdefault(rec["company"], []).append(rec)
-    if err is None:
+    if err is None and not backfill:
         state["last_run"] = today
     return out, err
 
@@ -817,6 +843,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="+", metavar="COMPANY", help="scrape just these companies (for testing)")
     ap.add_argument("--out", type=Path, default=OUT, help="where to write jobs.json")
+    ap.add_argument("--feed-backfill", metavar="RANGE", help="one-off: re-fetch the Apify feed for this time range "
+                    "(e.g. 7d) and merge it in, keeping every other company's jobs as they are")
     args = ap.parse_args()
 
     companies = json.loads(COMPANIES.read_text())["companies"]
@@ -876,11 +904,15 @@ def main():
     # Workday companies share one slow gate, so run them two at a time, least recently scraped first,
     # alongside the other sites.
     direct = [c for c in companies if id(c) not in feed_ids and c["ats"] != "feed"]  # "feed": Apify only
+    if args.feed_backfill:
+        if not feed:
+            sys.exit("--feed-backfill needs APIFY_TOKEN")
+        direct = []
     wd = sorted((c for c in direct if c["ats"] == "workday"), key=lambda c: state.get(company_key(c), ""))
     rest = [c for c in direct if c["ats"] != "workday"]
     feed_jobs = []
     with cf.ThreadPoolExecutor(12) as ex_rest, cf.ThreadPoolExecutor(2) as ex_wd:
-        feed_fut = ex_rest.submit(apify_jobs, feed, token, apify_state, today) if feed else None
+        feed_fut = ex_rest.submit(apify_jobs, feed, token, apify_state, today, args.feed_backfill) if feed else None
         futs = [(c, ex_rest.submit(scrape_company, c)) for c in rest] + [(c, ex_wd.submit(scrape_company, c)) for c in wd]
         for c, f in futs:
             collect(c, f.result())
@@ -906,6 +938,9 @@ def main():
     for j in prev_jobs:
         if j["company"] in feed_names:
             continue  # handled below
+        if args.feed_backfill and j["id"] not in uniq:  # backfill touches feed companies only
+            uniq[j["id"]] = j
+            continue
         if (j["company"] in errors or j["company"] in deferred) and j["id"] not in uniq and j["last_seen"] >= cutoff:
             uniq[j["id"]] = j
             carried += 1
