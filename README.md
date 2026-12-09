@@ -70,6 +70,11 @@ on Apify instead. It collects postings from company career sites (Workday and Ph
   (capped at 150). If the monthly credit runs out, runs fail until it renews and the site keeps its jobs.
 - The feed only reports new postings, so those jobs stay listed for 90 days after they were posted.
 - To add a company: add its website domain(s) to `"domains"`, e.g. `"domains": ["pfizer.com"]`.
+  Companies with no other scraper use `"ats": "feed"` with a `"careers"` link (shown on the manual-check page if
+  the feed goes quiet).
+- Big tech (`"feed_query": "health"`: Microsoft, NVIDIA) gets its own small run that searches health and
+  life-science titles (cap 30), since their AI postings are mostly not health-related and every job is billed.
+- When a posting states no years of experience, the feed's own estimate is used and shown as "~0–2 yrs (est.)".
 
 ### Direct Workday scraping
 

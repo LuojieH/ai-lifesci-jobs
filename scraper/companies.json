@@ -133,6 +133,14 @@
     {"name": "10x Genomics", "ats": "feed", "slug": "-", "domains": ["10xgenomics.com"], "domain": "Life Science Tools", "careers": "https://www.10xgenomics.com/careers"},
     {"name": "Broad Institute", "ats": "feed", "slug": "-", "domains": ["broadinstitute.org"], "domain": "Research Institute", "careers": "https://www.broadinstitute.org/careers"},
     {"name": "Allen Institute", "ats": "feed", "slug": "-", "domains": ["alleninstitute.org"], "domain": "Research Institute", "careers": "https://alleninstitute.org/careers/jobs"},
+    {"name": "AbbVie", "ats": "feed", "slug": "-", "domains": ["abbvie.com"], "domain": "Pharma", "careers": "https://careers.abbvie.com/en"},
+    {"name": "Bayer", "ats": "feed", "slug": "-", "domains": ["bayer.com"], "domain": "Pharma", "careers": "https://www.bayer.com/en/careers"},
+    {"name": "Boehringer Ingelheim", "ats": "feed", "slug": "-", "domains": ["boehringer-ingelheim.com"], "domain": "Pharma", "careers": "https://www.boehringer-ingelheim.com/us/careers"},
+    {"name": "EMD Serono (Merck KGaA)", "ats": "feed", "slug": "-", "domains": ["merckgroup.com"], "domain": "Pharma", "careers": "https://www.emdserono.com/us-en/careers.html"},
+    {"name": "Teva", "ats": "feed", "slug": "-", "domains": ["tevapharm.com"], "domain": "Pharma", "careers": "https://www.careers.teva/careers"},
+    {"name": "Alnylam", "ats": "feed", "slug": "-", "domains": ["alnylam.com"], "domain": "Biotech", "careers": "https://www.alnylam.com/careers"},
+    {"name": "Incyte", "ats": "feed", "slug": "-", "domains": ["incyte.com"], "domain": "Biotech", "careers": "https://careers.incyte.com/jobs"},
+    {"name": "Microsoft (Health & Life Sciences)", "ats": "feed", "slug": "-", "domains": ["microsoft.com"], "domain": "Big Tech / AI Lab", "careers": "https://jobs.careers.microsoft.com/global/en/search?q=machine%20learning%20health", "title_must_match_domain": "strict", "feed_query": "health"},
     {"name": "Google / DeepMind (Health & Bio)", "ats": "google", "slug": "-", "domain": "Big Tech / AI Lab", "title_must_match_domain": "strict"},
     {"name": "Amazon / AWS (Health & Life Sciences)", "ats": "amazon", "slug": "-", "domain": "Big Tech / AI Lab", "title_must_match_domain": "strict"},
     {"name": "Apple (Health)", "ats": "apple", "slug": "machine-learning-and-ai-MLAI", "domain": "Big Tech / AI Lab", "title_must_match_domain": "strict"},
@@ -147,7 +155,7 @@
     {"name": "Notable", "ats": "ashby", "slug": "notable", "domain": "Clinical AI", "ai_company": true, "us_default": true},
     {"name": "Commure", "ats": "ashby", "slug": "commure", "domain": "Clinical AI", "ai_company": true, "us_default": true},
     {"name": "Qventus", "ats": "greenhouse", "slug": "qventus", "domain": "Clinical AI", "ai_company": true, "us_default": true},
-    {"name": "NVIDIA (Healthcare)", "ats": "workday", "slug": "nvidia/wd5/NVIDIAExternalCareerSite", "domain": "Big Tech / AI Lab", "title_must_match_domain": "strict",
+    {"name": "NVIDIA (Healthcare)", "ats": "workday", "domains": ["nvidia.com"], "feed_query": "health", "slug": "nvidia/wd5/NVIDIAExternalCareerSite", "domain": "Big Tech / AI Lab", "title_must_match_domain": "strict",
      "queries": ["healthcare", "drug discovery", "medical imaging", "biology", "genomics", "life sciences"]}
   ]
 }

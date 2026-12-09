@@ -65,8 +65,8 @@ IMAGING_TITLE = re.compile(
 HEALTH_BIO_TITLE = re.compile(
     r"(health|medic|clinic|drug|genom|protein|biolog|bioinformat|biomedic|biotech|life scien|patholog|"
     r"radiolog|pharma|patient|hospital|molecul|chemistry|neuro|BioNeMo|Clara|MONAI)", re.I)
-NOT_HEALTH_TITLE = re.compile(r"health (and|&) safety|\bEHS\b|(service|system|site|network|fleet|account|platform) health",
-                              re.I)
+NOT_HEALTH_TITLE = re.compile(r"health (and|&) safety|\bEHS\b|(service|system|site|network|fleet|account|platform|fabric|hardware) health|"
+                              r"health (gating|checks?|monitoring)", re.I)
 # AI-native companies ("ai_company": true): research/technical roles count even without an AI keyword.
 # With a strict health title (AI labs) any engineering role counts; otherwise (clinical-AI startups) skip
 # generic SWE/IT/infra roles.
@@ -759,6 +759,9 @@ APIFY_IMAGING_TITLES = ["Imaging", "Image:*", "Computer Vision", "Pathology", "R
 APIFY_EXCLUDE_TITLES = ["Sales", "Service", "Technologist", "Technician", "Account:*", "Field", "Marketing",
                         "Installation:*", "Project Manager", "Counsel", "Recruit:*"]
 APIFY_CATEGORIES = ["Science & Research", "Technology", "Engineering", "Software", "Data & Analytics"]
+APIFY_HEALTH_TITLES = ["Health:*", "Healthcare", "Medical", "Clinical", "Biology", "Biomedical", "Life Science:*", "Drug",
+                       "Protein:*", "Genomic:*", "Pathology", "Radiology", "BioNeMo", "Clara"]
+APIFY_HEALTH_LIMIT = 30
 
 
 def _apify_call(token, inp):
@@ -781,30 +784,38 @@ def apify_jobs(companies, token, state, today, backfill=None):
     for c in companies:
         for d in c["domains"]:
             by_domain.setdefault(d.lower(), c)
-    base = {"domainFilter": sorted(by_domain), "locationSearch": ["United States"],
-            "titleExclusionSearch": APIFY_EXCLUDE_TITLES, "aiTaxonomiesPrimaryFilter": APIFY_CATEGORIES,
-            "descriptionType": "text"}
+    # Big tech ("feed_query": "health") posts hundreds of AI jobs, almost none in health, and every job returned
+    # is billed: search them by health/life-science titles instead, in a separate smaller run.
+    health = {d for d, c in by_domain.items() if c.get("feed_query") == "health"}
+    main_doms = sorted(set(by_domain) - health)
+    common = {"locationSearch": ["United States"], "titleExclusionSearch": APIFY_EXCLUDE_TITLES,
+              "aiTaxonomiesPrimaryFilter": APIFY_CATEGORIES, "descriptionType": "text"}
     last = state.get("last_run")
     gap = (datetime.strptime(today, "%Y-%m-%d") - datetime.strptime(last, "%Y-%m-%d")).days if last else 99
-    runs = [dict(base, titleSearch=APIFY_TITLES, timeRange="24h" if gap <= 1 else "7d", limit=APIFY_DAILY_LIMIT)]
-    if backfill:
-        runs = [dict(base, titleSearch=APIFY_TITLES, timeRange=backfill, limit=int(os.environ.get("APIFY_LIMIT", "250")))]
-    elif not state.get("imaging_backfill") and os.environ.get("APIFY_BACKFILL", "1") == "1":
-        runs.append(dict(base, titleSearch=APIFY_IMAGING_TITLES, timeRange="6m", limit=APIFY_BACKFILL_LIMIT))
+    tr = backfill or ("24h" if gap <= 1 else "7d")
+    big = int(os.environ.get("APIFY_LIMIT", "250")) if backfill else None
+    runs = []  # (kind, input)
+    if main_doms:
+        runs.append(("main", dict(common, domainFilter=main_doms, titleSearch=APIFY_TITLES, timeRange=tr,
+                                  limit=big or APIFY_DAILY_LIMIT)))
+    if health:
+        runs.append(("health", dict(common, domainFilter=sorted(health), titleSearch=APIFY_HEALTH_TITLES, timeRange=tr,
+                                    limit=big or APIFY_HEALTH_LIMIT)))
+    if not backfill and main_doms and not state.get("imaging_backfill") and os.environ.get("APIFY_BACKFILL", "1") == "1":
+        runs.append(("imaging", dict(common, domainFilter=main_doms, titleSearch=APIFY_IMAGING_TITLES, timeRange="6m",
+                                     limit=APIFY_BACKFILL_LIMIT)))
     out, seen, err = {}, {}, None
-    for i, inp in enumerate(runs):
+    for kind, inp in runs:
         try:
             items = _apify_call(token, inp)
         except Exception as e:
             err = f"Apify run failed: {type(e).__name__}: {e}"
             break
-        print(f"Apify run {inp['timeRange']}: {len(items)} jobs (cap {inp['limit']})", file=sys.stderr)
-        if backfill:
-            pass
-        elif i == 1:
+        print(f"Apify {kind} run {inp['timeRange']}: {len(items)} jobs (cap {inp['limit']})", file=sys.stderr)
+        if kind == "imaging":
             state["imaging_backfill"] = today
-        elif len(items) >= inp["limit"]:  # some of today's postings were cut off: raise APIFY_LIMIT if this recurs
-            print("WARNING: Apify daily run hit its cap", file=sys.stderr)
+        elif not backfill and len(items) >= inp["limit"]:  # some postings were cut off: raise the cap if this recurs
+            print(f"WARNING: Apify {kind} run hit its cap", file=sys.stderr)
             state["cap_hits"] = (state.get("cap_hits", []) + [today])[-30:]
         state.setdefault("tracking_since", today)
         seen_domains = state.setdefault("domain_seen", {})

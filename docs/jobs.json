@@ -1,8 +1,9 @@
 {
  "updated": "2026-12-09T16:37Z",
- "count": 608,
+ "count": 631,
  "companies": [
   "10x Genomics",
+  "AbbVie",
   "Abbott",
   "Abridge",
   "Absci",
@@ -11,6 +12,7 @@
   "Agilent",
   "Aidoc",
   "Allen Institute",
+  "Alnylam",
   "Altos Labs",
   "Amazon / AWS (Health & Life Sciences)",
   "Ambience Healthcare",
@@ -23,9 +25,11 @@
   "Asimov",
   "AstraZeneca",
   "BD",
+  "Bayer",
   "Benchling",
   "Beth Israel Lahey Health",
   "Biogen",
+  "Boehringer Ingelheim",
   "Boston Scientific",
   "BridgeBio",
   "Bristol Myers Squibb",
@@ -46,6 +50,7 @@
   "Delfi Diagnostics",
   "Dexcom",
   "Dyno Therapeutics",
+  "EMD Serono (Merck KGaA)",
   "Edwards Lifesciences",
   "Elekta",
   "Element Biosciences",
@@ -74,6 +79,7 @@
   "Iambic Therapeutics",
   "Illumina",
   "Inceptive",
+  "Incyte",
   "Infinitus",
   "Insulet",
   "Intuitive",
@@ -89,6 +95,7 @@
   "Medtronic",
   "Memorial Sloan Kettering",
   "Merck (MSD)",
+  "Microsoft (Health & Life Sciences)",
   "Modella AI",
   "Moderna",
   "NVIDIA (Healthcare)",
@@ -131,6 +138,7 @@
   "Takeda",
   "Tempus AI",
   "Tennr",
+  "Teva",
   "Thermo Fisher",
   "Truveta",
   "Twist Bioscience",
@@ -546,6 +554,54 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2508714153",
+   "title": "2027 RDQA AI Tools Intern",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561-2027-rdqa-ai-tools-intern",
+   "posted": "2026-12-08",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2508507440",
+   "title": "Principal Research Scientist I / Senior Scientist II, AI & Computational Toxicology",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017315126-principal-research-scientist-i-senior-scientist-ii-ai-computational-toxicology",
+   "posted": "2026-12-08",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "10+",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2508507451",
+   "title": "Director, Aesthetics AI Strategy",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "Irvine, California, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017313676-director-aesthetics-ai-strategy",
+   "posted": "2026-12-08",
+   "tags": [],
+   "exp_years": 8,
+   "exp_text": "…substitute for formal degree. 8+ years of experience in strategy, with experience in directly serving life sc",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2508846672",
    "title": "Principal Scientist, Computational Structural Biology (Dynamics)",
    "company": "Roche",
@@ -856,6 +912,34 @@
    "last_seen": "2026-12-09",
    "exp_range": "0–2",
    "exp_est": true
+  },
+  {
+   "id": "fj-2506912917",
+   "title": "Principal Scientist I, Immunology Bioinformatics",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017289607-principal-scientist-i-immunology-bioinformatics",
+   "posted": "2026-12-07",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…-documented code. Minimum of 5 years of hands-on analyses of multi-omics data to generate biologically inte",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2506761593",
+   "title": "Data Scientist, Forecasting AI/ML",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "Mettawa, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017285227-data-scientist-forecasting-ai-ml",
+   "posted": "2026-12-07",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…e with a Bachelor’s degree OR 2+ years of relevant experience with a Master’s degree or higher",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "gh-6282855004",
@@ -1523,6 +1607,34 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2503582674",
+   "title": "Principal AI Engineer II",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017261577-principal-ai-engineer-ii",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…ears’ experience, or PhD with 4 years’ in Computer Science, Artificial Intelligence, Machine Learning, Data S",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2510454195",
+   "title": "Data Scientist",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "Worcester, Massachusetts, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017260226-data-scientist",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…alent education and typically 3 years of experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2503630905",
    "title": "Delivery Lead - Director, AI and Enterprise Product Management",
    "company": "Pfizer",
@@ -1805,6 +1917,24 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2500840051",
+   "title": "2027 Agentic AI Intern (PhD)",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017228406-2027-agentic-ai-intern-phd-",
+   "posted": "2026-12-03",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "rd-104154241568",
    "title": "Data Scientist",
    "company": "Takeda",
@@ -2070,6 +2200,38 @@
    "tags": [],
    "exp_years": 4,
    "exp_text": "…Biology or related field with 4+ years of experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2498094906",
+   "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496-2027-biologics-analytical-r-d-intern-data-science-ai-ml-applications",
+   "posted": "2026-12-02",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2497899521",
+   "title": "Agentic AI Security Engineer",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017184200-agentic-ai-security-engineer",
+   "posted": "2026-12-02",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…ears’ experience; or PhD with 2 years’ experience",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -2692,6 +2854,66 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "fj-2484839985",
+   "title": "Senior Data Scientist - eCommerce Product Content",
+   "company": "EMD Serono (Merck KGaA)",
+   "domain": "Pharma",
+   "location": "Burlington, Massachusetts, United States",
+   "url": "https://careers.emdgroup.com/us/en/job/306269/Senior-Data-Scientist-eCommerce-Product-Content",
+   "posted": "2026-11-29",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "5–10",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2471181979",
+   "title": "Senior Principal, Cyber Regulatory Intelligence & AI Governance",
+   "company": "Bayer",
+   "domain": "Pharma",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://jobs.bayer.com/ja/senior-principal-cyber-regulatory-intelligence-ai-governance/job/JR10000439",
+   "posted": "2026-11-27",
+   "tags": [],
+   "exp_years": 12,
+   "exp_text": "…ing: Required Qualifications: 12+ years of relevant experience in cyber security, technology risk, governance,",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2471182537",
+   "title": "Global Customer Data & AI Lead",
+   "company": "Bayer",
+   "domain": "Pharma",
+   "location": "Hanover Township, New Jersey, United States",
+   "url": "https://jobs.bayer.com/pt/global-customer-data-ai-lead/job/JR10000097",
+   "posted": "2026-11-27",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…ge. Preferred Qualifications: 7+ years of experience in customer data management, data governance, master dat",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2473599863",
+   "title": "Head of Machine Learning Research",
+   "company": "Bayer",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://jobs.bayer.com/ja/head-of-machine-learning-research/job/JR10000331",
+   "posted": "2026-11-27",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "10+",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2485985714",
    "title": "Postdoctoral Research Associate - Optical Imaging and Spectroscopy (OIS)",
    "company": "St. Jude Children's Research Hospital",
@@ -2709,6 +2931,38 @@
    "last_seen": "2026-12-09",
    "exp_range": "2–5",
    "exp_est": true
+  },
+  {
+   "id": "fj-2486528749",
+   "title": "Associate AI Applications Engineer II",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017096576-associate-ai-applications-engineer-ii",
+   "posted": "2026-11-25",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…ence, or a related field with 2 years of experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2487086133",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
+   "company": "Microsoft (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "Redmond, Washington, United States",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217-research-intern-machine-learning-for-biology-and-healthcare-united-states-washington-redmond",
+   "posted": "2026-11-25",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wd-illumina-43874-JOB",
@@ -2907,6 +3161,20 @@
    "exp_est": true
   },
   {
+   "id": "fj-2484450424",
+   "title": "Associate Director AI Engineering - Operations",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017074706-associate-director-ai-engineering-operations",
+   "posted": "2026-11-24",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…years of experience; PhD with 4 years of experience",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "ph-94253",
    "title": "Global Medical Lead - Regenerative Neural Cell Therapy",
    "company": "UCB",
@@ -3080,6 +3348,24 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2483342323",
+   "title": "Quality Control Intern - AI EI RS Reports (Summer 2027)",
+   "company": "Teva",
+   "domain": "Pharma",
+   "location": "Davie, Florida, United States",
+   "url": "https://www.careers.teva/careers/job/563602813929949-quality-control-intern-ai-ei-rs-reports-summer-2027--davie-florida-united-states",
+   "posted": "2026-11-23",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
@@ -4324,6 +4610,20 @@
    "exp_est": true
   },
   {
+   "id": "fj-2362640757",
+   "title": "Senior Manager, Nonclinical Writing AI Innovation",
+   "company": "Alnylam",
+   "domain": "Biotech",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400257009",
+   "posted": "2026-11-10",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…preferred. * Approximately 5+ years of progressive experience in AI, digital",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "wd-sanofi-R2873440",
    "title": "Process modeling (Protein/Antigen) Principal Data Scientist",
    "company": "Sanofi",
@@ -4573,6 +4873,24 @@
    "last_seen": "2026-12-09",
    "exp_range": "0–2",
    "exp_est": true
+  },
+  {
+   "id": "fj-2483342566",
+   "title": "AI & Digital Productivity (OPEX) Intern (Summer 2027)",
+   "company": "Teva",
+   "domain": "Pharma",
+   "location": "Davie, Florida, United States",
+   "url": "https://www.careers.teva/careers/job/563602813890155-ai-digital-productivity-opex-intern-summer-2027--davie-florida-united-states",
+   "posted": "2026-11-09",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "az-10600516",
@@ -6560,6 +6878,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2337334354",
+   "title": "Associate Director AI Engagement & Design",
+   "company": "Incyte",
+   "domain": "Biotech",
+   "location": "Chadds Ford Township, Pennsylvania, United States",
+   "url": "https://careers.incyte.com/jobs/6075",
+   "posted": "2026-10-15",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…eld) Experience Experience: 7–10+ years in Sales Enablement, Digital Strategy, or Performance Consulting, with",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "gh-5454650008",
    "title": "Applied AI Engineer, Startups (Life Sciences)",
    "company": "Anthropic (Life Sciences & Health)",
@@ -7568,6 +7900,34 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2344362109",
+   "title": "Director, Research AI",
+   "company": "Alnylam",
+   "domain": "Biotech",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://jobs.alnylam.com/careers/job/893397376292-director-research-ai-united-states",
+   "posted": "2026-09-02",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…nce, AI/ML, or related field 10+ years of computational biology experience applying AI/ML in industry, prefer",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2344276156",
+   "title": "Associate Director, Nonclinical Writing AI Innovation",
+   "company": "Alnylam",
+   "domain": "Biotech",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://jobs.alnylam.com/careers/job/893397523985-associate-director-nonclinical-writing-ai-innovation-united-states",
+   "posted": "2026-09-02",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…PhD preferred. Approximately 5–10 years of progressive experience in AI, digital transformation, technology en",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
   {
