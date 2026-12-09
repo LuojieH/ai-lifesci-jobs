@@ -670,38 +670,45 @@ def company_key(c):
     return f"{c['name']}|{c['slug']}"
 
 
+def to_record(c, j):
+    """Apply the title, postdoc, US-location and experience rules to one raw job; None if it doesn't qualify."""
+    title = re.sub(r"^Job Posting Title\s*", "", " ".join(j["title"].split()))  # Workday template leak
+    if not keep_title(title, c):
+        return None
+    if POSTDOC_TITLE.search(title) and not (AI_TITLE.search(title) or AI_TITLE_CS.search(title)
+                                             or (IMAGING_WORD.search(title) and IMAGING_COMPUTE.search(title))):
+        desc = j.get("desc", "")
+        hits = j["ai_hits"] if "ai_hits" in j else len(AI_DESC.findall(desc)) + len(AI_TITLE_CS.findall(desc))
+        if hits < AI_DESC_MIN_HITS:
+            return None
+    locs = [l for l in j["locations"] if l]
+    if not is_us(locs, j["countries"], c.get("us_default", False)):
+        return None
+    tags = []
+    if IMAGING_TITLE.search(title) or "Imaging" in c["domain"] or "Pathology" in c["domain"]:
+        tags.append("Imaging")
+    if INTERN_TITLE.search(title):
+        tags.append("Intern")
+    if POSTDOC_TITLE.search(title):
+        tags.append("Postdoc")
+    if any(re.search(r"remote", l, re.I) for l in locs):
+        tags.append("Remote")
+    exp_years, exp_text = j["exp"] if "exp" in j else experience(j.get("desc", ""))
+    return dict(id=j["id"], title=title, company=c["name"], domain=c["domain"],
+                location=" · ".join(dict.fromkeys(locs)) or "United States",
+                url=j["url"], posted=j["posted"], tags=tags,
+                exp_years=exp_years, exp_text=exp_text)
+
+
 def scrape_company(c):
     out = []
     _local.deadline = time.monotonic() + COMPANY_MINUTES * 60
     _local.requests = 0
     try:
         for j in ADAPTERS[c["ats"]](c):
-            title = re.sub(r"^Job Posting Title\s*", "", " ".join(j["title"].split()))  # Workday template leak
-            if not keep_title(title, c):
-                continue
-            if POSTDOC_TITLE.search(title) and not (AI_TITLE.search(title) or AI_TITLE_CS.search(title)
-                                                     or (IMAGING_WORD.search(title) and IMAGING_COMPUTE.search(title))):
-                desc = j.get("desc", "")
-                hits = j["ai_hits"] if "ai_hits" in j else len(AI_DESC.findall(desc)) + len(AI_TITLE_CS.findall(desc))
-                if hits < AI_DESC_MIN_HITS:
-                    continue
-            locs = [l for l in j["locations"] if l]
-            if not is_us(locs, j["countries"], c.get("us_default", False)):
-                continue
-            tags = []
-            if IMAGING_TITLE.search(title) or "Imaging" in c["domain"] or "Pathology" in c["domain"]:
-                tags.append("Imaging")
-            if INTERN_TITLE.search(title):
-                tags.append("Intern")
-            if POSTDOC_TITLE.search(title):
-                tags.append("Postdoc")
-            if any(re.search(r"remote", l, re.I) for l in locs):
-                tags.append("Remote")
-            exp_years, exp_text = j["exp"] if "exp" in j else experience(j.get("desc", ""))
-            out.append(dict(id=j["id"], title=title, company=c["name"], domain=c["domain"],
-                            location=" · ".join(dict.fromkeys(locs)) or "United States",
-                            url=j["url"], posted=j["posted"], tags=tags,
-                            exp_years=exp_years, exp_text=exp_text))
+            rec = to_record(c, j)
+            if rec:
+                out.append(rec)
         return c["name"], out, c.get("_partial")
     except Deadline:
         if not _local.requests:
@@ -709,6 +716,91 @@ def scrape_company(c):
         return c["name"], out, f"ran out of time after {len(out)} jobs"
     except Exception as e:
         return c["name"], out, f"{type(e).__name__}: {e}"
+
+
+# --- Apify: Fantastic.jobs career-site feed -------------------------------------
+# Workday blocks this scraper's requests from GitHub, so for companies with "domains" in companies.json the
+# jobs come from the Fantastic.jobs "Career Site Job Listing API" Actor on Apify instead (it collects postings
+# from company career sites, Workday and Phenom included). Billing is per job returned ($0.012 on Apify's
+# free plan, plus $0.01 per run), so each run asks only for new postings, filtered to AI/imaging titles and
+# research/tech job categories, with a hard cap. Needs the APIFY_TOKEN environment variable (a GitHub secret);
+# without it these companies fall back to direct Workday scraping.
+APIFY_RUN = "https://api.apify.com/v2/acts/fantastic-jobs~career-site-job-listing-api/run-sync-get-dataset-items"
+APIFY_STATE = ROOT / "data" / "apify_state.json"
+APIFY_DAILY_LIMIT = int(os.environ.get("APIFY_LIMIT", "40"))
+APIFY_BACKFILL_LIMIT = 150
+APIFY_KEEP_DAYS = 90  # the feed only reports new postings, so keep each one this long after it was posted
+APIFY_TITLES = ["Machine Learning", "Deep Learning", "Artificial Intelligence", "AI", "Computer Vision",
+                "Data Scientist", "Data Science", "Computational", "Bioinformatic:*", "Algorithm:*", "Imaging",
+                "Image:*", "Pathology", "Radiology", "Postdoc:*", "Postdoctoral", "Generative", "LLM:*",
+                "Foundation Model:*", "Microscopy", "Ultrasound", "MRI", "Reconstruction"]
+APIFY_IMAGING_TITLES = ["Imaging", "Image:*", "Computer Vision", "Pathology", "Radiology", "Microscopy",
+                        "Ultrasound", "MRI", "Reconstruction", "Foundation AI"]
+APIFY_EXCLUDE_TITLES = ["Sales", "Service", "Technologist", "Technician", "Account:*", "Field", "Marketing",
+                        "Installation:*", "Project Manager", "Counsel", "Recruit:*"]
+APIFY_CATEGORIES = ["Science & Research", "Technology", "Engineering", "Software", "Data & Analytics"]
+
+
+def _apify_call(token, inp):
+    """One Actor run. No automatic retries: every run is billed, so a failure is reported, not repeated."""
+    req = urllib.request.Request(f"{APIFY_RUN}?timeout=540", data=json.dumps(inp).encode(),
+                                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        items = json.load(r)
+    if not isinstance(items, list):
+        raise RuntimeError(f"unexpected Apify response: {str(items)[:200]}")
+    return items
+
+
+def apify_jobs(companies, token, state, today):
+    """Returns ({company name: [records]}, error or None). Updates `state` on success."""
+    by_domain = {}
+    for c in companies:
+        for d in c["domains"]:
+            by_domain.setdefault(d.lower(), c)
+    base = {"domainFilter": sorted(by_domain), "locationSearch": ["United States"],
+            "titleExclusionSearch": APIFY_EXCLUDE_TITLES, "aiTaxonomiesPrimaryFilter": APIFY_CATEGORIES,
+            "descriptionType": "text"}
+    last = state.get("last_run")
+    gap = (datetime.strptime(today, "%Y-%m-%d") - datetime.strptime(last, "%Y-%m-%d")).days if last else 99
+    runs = [dict(base, titleSearch=APIFY_TITLES, timeRange="24h" if gap <= 1 else "7d", limit=APIFY_DAILY_LIMIT)]
+    if not state.get("imaging_backfill") and os.environ.get("APIFY_BACKFILL", "1") == "1":
+        runs.append(dict(base, titleSearch=APIFY_IMAGING_TITLES, timeRange="6m", limit=APIFY_BACKFILL_LIMIT))
+    out, seen, err = {}, {}, None
+    for i, inp in enumerate(runs):
+        try:
+            items = _apify_call(token, inp)
+        except Exception as e:
+            err = f"Apify run failed: {type(e).__name__}: {e}"
+            break
+        print(f"Apify run {inp['timeRange']}: {len(items)} jobs (cap {inp['limit']})", file=sys.stderr)
+        if i == 1:
+            state["imaging_backfill"] = today
+        for it in items:
+            c = by_domain.get((it.get("domain_derived") or "").lower())
+            if not c:
+                continue
+            j = dict(id=f"fj-{it['id']}", title=it.get("title") or "", url=it.get("url") or "",
+                     locations=it.get("locations_derived") or [], countries=it.get("countries_derived") or [],
+                     posted=(it.get("date_posted") or "")[:10] or None, desc=it.get("description_text") or "")
+            rec = to_record(c, j)
+            if not rec:
+                continue
+            # The same posting often appears twice (Workday board and the company's Phenom site): keep one,
+            # preferring the Workday copy.
+            key = (c["name"], norm_title(rec["title"]))
+            if key in seen and not (it.get("source") == "workday" and seen[key][1] != "workday"):
+                continue
+            seen[key] = (rec, it.get("source"))
+    for rec, _ in seen.values():
+        out.setdefault(rec["company"], []).append(rec)
+    if err is None:
+        state["last_run"] = today
+    return out, err
+
+
+def norm_title(t):
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 
 def main():
@@ -744,6 +836,17 @@ def main():
         except Exception:
             pass
 
+    # Companies with "domains" come from the Apify feed when a token is set (see apify_jobs).
+    token = os.environ.get("APIFY_TOKEN", "").strip()
+    feed = [c for c in companies if c.get("domains")] if token else []
+    feed_ids = {id(c) for c in feed}
+    apify_state = {}
+    if APIFY_STATE.exists():
+        try:
+            apify_state = json.loads(APIFY_STATE.read_text())
+        except Exception:
+            pass
+
     jobs, errors, deferred = [], {}, set()
 
     def collect(c, result):
@@ -762,12 +865,23 @@ def main():
 
     # Workday companies share one slow gate, so run them two at a time, least recently scraped first,
     # alongside the other sites.
-    wd = sorted((c for c in companies if c["ats"] == "workday"), key=lambda c: state.get(company_key(c), ""))
-    rest = [c for c in companies if c["ats"] != "workday"]
+    direct = [c for c in companies if id(c) not in feed_ids]
+    wd = sorted((c for c in direct if c["ats"] == "workday"), key=lambda c: state.get(company_key(c), ""))
+    rest = [c for c in direct if c["ats"] != "workday"]
+    feed_jobs = []
     with cf.ThreadPoolExecutor(12) as ex_rest, cf.ThreadPoolExecutor(2) as ex_wd:
+        feed_fut = ex_rest.submit(apify_jobs, feed, token, apify_state, today) if feed else None
         futs = [(c, ex_rest.submit(scrape_company, c)) for c in rest] + [(c, ex_wd.submit(scrape_company, c)) for c in wd]
         for c, f in futs:
             collect(c, f.result())
+        if feed_fut:
+            by_co, err = feed_fut.result()
+            for c in feed:
+                if c["name"] in by_co:  # companies listed twice (Lilly, Agilent) share one domain
+                    print(f"{c['name']:32s} {len(by_co[c['name']]):4d}  (Apify)", file=sys.stderr)
+                    feed_jobs += by_co.pop(c["name"])
+                if err:
+                    errors[c["name"]] = err
 
     uniq = {}
     for j in jobs:
@@ -777,9 +891,33 @@ def main():
     # A company that was unreachable (or only partly reachable) today keeps its recently seen jobs,
     # so one bad run doesn't wipe it from the site.
     cutoff = datetime.fromtimestamp(time.time() - CARRY_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+    feed_names = {c["name"] for c in feed}
     carried = 0
     for j in prev_jobs:
+        if j["company"] in feed_names:
+            continue  # handled below
         if (j["company"] in errors or j["company"] in deferred) and j["id"] not in uniq and j["last_seen"] >= cutoff:
+            uniq[j["id"]] = j
+            carried += 1
+
+    # Apify feed companies: the feed only reports new postings, so earlier jobs (including ones scraped from
+    # Workday before) stay for APIFY_KEEP_DAYS after they were posted. A new feed job that matches an earlier
+    # listing by title replaces it but keeps its first_seen date.
+    prev_by_title = {}
+    for j in prev_jobs:
+        if j["company"] in feed_names:
+            prev_by_title.setdefault((j["company"], norm_title(j["title"])), []).append(j)
+    replaced = set()
+    for j in feed_jobs:
+        olds = prev_by_title.get((j["company"], norm_title(j["title"])), [])
+        j["first_seen"] = min([o["first_seen"] for o in olds] + [(previous.get(j["id"]) or {}).get("first_seen") or today])
+        j["last_seen"] = today
+        replaced |= {o["id"] for o in olds}
+        uniq[j["id"]] = j
+    keep_after = datetime.fromtimestamp(time.time() - APIFY_KEEP_DAYS * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+    for j in prev_jobs:
+        if (j["company"] in feed_names and j["id"] not in uniq and j["id"] not in replaced
+                and (j["posted"] or j["first_seen"]) >= keep_after):
             uniq[j["id"]] = j
             carried += 1
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
@@ -792,11 +930,13 @@ def main():
         "errors": errors,
         "jobs": jobs,
     }, indent=1, ensure_ascii=False))
-    print(f"\nWrote {len(jobs)} jobs ({carried} carried over from unreachable or deferred companies) to {args.out}; "
+    print(f"\nWrote {len(jobs)} jobs ({carried} kept from earlier runs) to {args.out}; "
           f"{len(deferred)} Workday companies deferred to the next run", file=sys.stderr)
     if not args.only:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(dict(sorted(state.items())), indent=0))
+        if feed:
+            APIFY_STATE.write_text(json.dumps(apify_state, indent=1))
 
     # Forget cached Workday postings that haven't shown up in a month (closed or renamed).
     month_ago = datetime.fromtimestamp(time.time() - 30 * 86400, tz=timezone.utc).strftime("%Y-%m-%d")

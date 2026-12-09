@@ -56,6 +56,23 @@ Options:
 - `queries: [...]` replaces the default Workday search terms.
 - `title_require: "regex"` keeps only titles matching the regex. Hospitals use it to skip generic IT "AI" roles.
 
+### Big companies: the Apify feed
+
+Workday blocks this scraper's requests from GitHub, so the ~50 companies with a `"domains"` list in
+`companies.json` come from the [Fantastic.jobs Career Site Job Listing API](https://apify.com/fantastic-jobs/career-site-job-listing-api)
+on Apify instead. It collects postings from company career sites (Workday and Phenom included).
+
+- Needs the `APIFY_TOKEN` repo secret (Apify Console → Settings → Integrations). Without it, those companies
+  fall back to direct Workday scraping.
+- Billing is per job returned: $0.012 on Apify's free plan, plus $0.01 per run, from the free plan's $5/month.
+  Each daily run asks only for the last 24 hours of postings with AI/imaging titles in research/tech job
+  categories, capped at 40 jobs. The first run also backfills active imaging jobs from the last 6 months
+  (capped at 150). If the monthly credit runs out, runs fail until it renews and the site keeps its jobs.
+- The feed only reports new postings, so those jobs stay listed for 90 days after they were posted.
+- To add a company: add its website domain(s) to `"domains"`, e.g. `"domains": ["pfizer.com"]`.
+
+### Direct Workday scraping
+
 Workday rate-limits each IP across all of its companies and keeps refusing for a while once tripped, so
 the scraper sends Workday requests at a gentle shared pace (pausing 30s on HTTP 429) and caches each
 posting's details in `data/workday_cache.json`. That pace can't cover every Workday company in one run,
