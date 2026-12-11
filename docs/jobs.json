@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T15:08Z",
- "count": 650,
+ "updated": "2026-12-11T15:08Z",
+ "count": 686,
  "companies": [
   "10x Genomics",
   "AbbVie",
@@ -208,12 +208,6 @@
     "last": null
    },
    {
-    "company": "BD",
-    "sector": "MedTech",
-    "careers": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
-    "last": null
-   },
-   {
     "company": "Elekta",
     "sector": "Medical Imaging AI",
     "careers": "https://elekta.wd3.myworkdayjobs.com/Elekta_Careers",
@@ -256,12 +250,6 @@
     "last": null
    },
    {
-    "company": "10x Genomics",
-    "sector": "Life Science Tools",
-    "careers": "https://www.10xgenomics.com/careers",
-    "last": null
-   },
-   {
     "company": "Allen Institute",
     "sector": "Research Institute",
     "careers": "https://alleninstitute.org/careers/jobs",
@@ -274,6 +262,536 @@
  },
  "jobs": [
   {
+   "id": "ab-fdd0379c-fd5a-4222-99ca-3fe827285c15",
+   "title": "Staff Software Engineer, Agentic Platform",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/fdd0379c-fd5a-4222-99ca-3fe827285c15",
+   "posted": "2026-12-10",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-2ff4d4f2-2794-487c-ae9e-2e8119229a99",
+   "title": "Applied Scientist, Life Sciences - Protein Design",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-402b4466-0318-4e4e-ae0e-16c12dc4d982",
+   "title": "Applied Scientist, Life Sciences - Small Molecular Design",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-92427d56-1621-4662-b71e-c1166f51e5ed",
+   "title": "Applied Scientist, Life Sciences - Genomics",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+   "title": "Applied Scientist, Life Sciences - Medicinal Chemistry",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-537d8432-d351-4bc8-9243-d9c7a47e707c",
+   "title": "Applied Scientist, Life Sciences - Microbiology",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+   "title": "Applied Scientist, Life Sciences - Molecular Biology",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-92762061-bc95-4569-b55e-8e019ec09018",
+   "title": "Applied Scientist, Life Sciences - Computational Chemistry",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-d2b97783-e212-4914-beda-5646c14581e1",
+   "title": "Applied Scientist, Life Sciences - Computational Biology",
+   "company": "OpenAI (Health & Life Sciences)",
+   "domain": "Big Tech / AI Lab",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-12623528-dbce-490c-b2f5-2c4a1ffa6acb",
+   "title": "Staff Software Engineer, AI Integrations",
+   "company": "Commure",
+   "domain": "Clinical AI",
+   "location": "Mountain View, CA · Los Angeles, CA · New York City, NY · San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/Commure/12623528-dbce-490c-b2f5-2c4a1ffa6acb",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…lent extensive experience - 10+ years of professional software development industry experience",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513936916",
+   "title": "2027 Summer Intern - Computational Biology & Medicine (CBM) Immunology",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513916942",
+   "title": "88-50100571 Data Scientist",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/rog_conf/job/South-San-Francisco/XMLNAME-88-50100571-Data-Scientist_202612-132046",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "Estimated by the job feed: 5–10 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "5–10",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513261997",
+   "title": "2027 Summer Intern - Agentic AI | AI for Drug Discovery",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "New York, New York, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513262184",
+   "title": "2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512931030",
+   "title": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-131178",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512727018",
+   "title": "2027 Summer Intern - AI for Drug Discovery",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "New York, New York, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512633589",
+   "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512825287",
+   "title": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513180872",
+   "title": "Process Development AI & Data Science Engineering Intern",
+   "company": "AstraZeneca",
+   "domain": "Pharma",
+   "location": "Santa Monica, California, United States",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512958215",
+   "title": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
+   "company": "AstraZeneca",
+   "domain": "Pharma",
+   "location": "Gaithersburg, Maryland, United States",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512543303",
+   "title": "Discovery AI Team Lead: Next-Generation Drug Discovery",
+   "company": "Novartis",
+   "domain": "Pharma",
+   "location": "San Diego, California, United States · Cambridge, Massachusetts, United States",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/San-Diego/Discovery-AI-Team-Lead--Next-Generation-Drug-Discovery_REQ-10094065-1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…e relevant to drug discovery. 6+ years of post-graduate industry experience in early drug discovery, or equiv",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513257427",
+   "title": "Principal Scientist, Data Science (Data Products, Integration & Analysis)",
+   "company": "Johnson & Johnson",
+   "domain": "Pharma",
+   "location": "Hopewell Township, New Jersey, United States · Raritan, New Jersey, United States · Horsham, Pennsylvania, United States · Spring House, Pennsylvania, United States",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Principal-Scientist--Data-Science--Data-Products--Integration---Analysis-_R-088313-1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…entific discipline Experience 5+ years of experience in scientific data engineering, data architecture, data",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512945265",
+   "title": "Associate Director, Systems Development, Research & AI Solutions",
+   "company": "Regeneron",
+   "domain": "Pharma",
+   "location": "Tarrytown, Georgia, United States",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Associate-Director--Systems-Development--Research---AI-Solutions_R53414",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "…ific or technical discipline. 10+ years of professional experience building and operating production software",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513257647",
+   "title": "2027 Summer Co op Process and CMC Data Science Waltham MA",
+   "company": "Sanofi",
+   "domain": "Pharma",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513013678",
+   "title": "Sr. AI-Agentic Embedded Software Development Engineer",
+   "company": "Philips",
+   "domain": "Medical Imaging AI",
+   "location": "Bothell, Washington, United States",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Sr-AI-Agentic-Embedded-Software-Development-Engineer_591846",
+   "posted": "2026-12-10",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 5,
+   "exp_text": "…right fit if: You’ve acquired 5+ years of hands-on embedded software experience with microcontrollers and low",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512963605",
+   "title": "Principal, AI Scientist",
+   "company": "Edwards Lifesciences",
+   "domain": "MedTech",
+   "location": "Irvine, California, United States",
+   "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Principal--AI-Scientist_Req-52101",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…velopment or engineering plus 6 years of experience and solid performance in a role collaborating with cross",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512840502",
+   "title": "Associate Director, Data Science, Quantitative Biosciences",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/Associate-Director--Data-Science--Quantitative-Biosciences_R431090-1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…related STEM discipline with 3+ years of relevant industry experience",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512840481",
+   "title": "Director, Data Science in Quantitative Biosciences, Data Governance",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/Director--Data-Science-in-Quantitative-Biosciences--Data-Governance_R431511-1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…related STEM discipline with 7+ years of relevant experience in the pharmaceutical or biotechnology industry",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513082432",
+   "title": "Senior Manager, AI and Cloud Engineer",
+   "company": "Bristol Myers Squibb",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Senior-Manager--AI-and-Cloud-Engineer_R1609377-1",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…a related field of study, and two (2) years of work experience in software development",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513097543",
+   "title": "Intern – Tax, Treasury & Risk Management Data Science & Analytics",
+   "company": "Labcorp",
+   "domain": "Genomics / Diagnostics",
+   "location": "Burlington, North Carolina, United States",
+   "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512932034",
+   "title": "Senior Staff Machine Learning Engineer",
+   "company": "BD",
+   "domain": "MedTech",
+   "location": "Irvine, California, United States",
+   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Staff-Machine-Learning-Engineer_R-562334",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 7,
+   "exp_text": "…er Science, or related field. 7+ years of hands-on ML/AI and software engineering with production ownership,",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512915673",
+   "title": "Customer Data Scientist",
+   "company": "Hologic",
+   "domain": "MedTech",
+   "location": "Marlborough, Massachusetts, United States",
+   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12920",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…nt experience Experience * 2+ years of experience in data science, analytics, Master Data Management or",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512997222",
+   "title": "Intern, Clinical Bioinformatics Scientist",
+   "company": "10x Genomics",
+   "domain": "Life Science Tools",
+   "location": "Pleasanton, California, United States",
+   "url": "https://careers.kula.ai/10xgenomics/jobs/70322",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513278223",
+   "title": "Senior Analyst, AI Solution Delivery",
+   "company": "AbbVie",
+   "domain": "Pharma",
+   "location": "North Chicago, Illinois, United States",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017385766-senior-analyst-ai-solution-delivery",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…chnology, or a related field. 4 or more years of relevant experience in areas such as analytics, digital transformat",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "ph-R18669",
    "title": "Senior Manager, Applied AI & Automation Engineering – A Role Combining Hands-on Coding and Project Management",
    "company": "Genmab",
@@ -285,7 +803,7 @@
    "exp_years": 5,
    "exp_text": "…Requirements Minimum 5 years experience building and implementing software, automation, or AI/ML so",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10625207",
@@ -299,7 +817,7 @@
    "exp_years": 3,
    "exp_text": "- 3+ years of building machine learning models for business application experienc",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5506988008",
@@ -313,7 +831,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2511363920",
@@ -330,6 +848,41 @@
    "last_seen": "2026-12-10"
   },
   {
+   "id": "fj-2513179712",
+   "title": "PhD Co-op, Spatial and Multimodal Biomarker AI",
+   "company": "Bristol Myers Squibb",
+   "domain": "Pharma",
+   "location": "Needham, Massachusetts, United States",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609310",
+   "posted": "2026-12-10",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-3ed7e254-22e2-4cbb-89e3-ea299dc23b21",
+   "title": "Senior Engineering Manager, Agentic Platform",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/3ed7e254-22e2-4cbb-89e3-ea299dc23b21",
+   "posted": "2026-12-09",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "gh-4477310009",
    "title": "Senior Research Data Engineer, Life Science",
    "company": "Lila Sciences",
@@ -341,21 +894,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "ph-R18077",
-   "title": "Senior Manager, Databricks & Enterprise AI/BI Platform",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R18077",
-   "posted": "2026-12-09",
-   "tags": [],
-   "exp_years": 3,
-   "exp_text": "…or related technical roles. 3+ years of experience administering or operating enterprise-scale analytics or",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2510933600",
@@ -1219,7 +1758,7 @@
    "exp_years": 0,
    "exp_text": "…tional Biology, Physics) with 0-3 years of experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4470256009",
@@ -1235,7 +1774,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6274165004",
@@ -1251,7 +1790,7 @@
    "exp_years": 4,
    "exp_text": "…a closely related field, with 4+ years leading governance programs or teams",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f",
@@ -1265,7 +1804,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-104324769184",
@@ -1281,7 +1820,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-104324769264",
@@ -1297,7 +1836,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-104324770304",
@@ -1313,7 +1852,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-5b686c75-410b-4a3d-be8a-a3772ea70ca5",
@@ -1327,7 +1866,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2506613479",
@@ -2018,7 +2557,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2503620731",
@@ -2108,7 +2647,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-bristolmyerssquibb-R1607160",
@@ -2226,7 +2765,7 @@
    "exp_years": 5,
    "exp_text": "…titative field, with at least 5 years of relevant experience after the degree",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "sf-1447870000",
@@ -2240,7 +2779,7 @@
    "exp_years": 5,
    "exp_text": "…al experience. Minimum of 5 years' experience in AI governance, technology governance, program management",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2501624474",
@@ -2362,7 +2901,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-445b8437-ce19-4344-8cd8-fafab39dda80",
@@ -2376,7 +2915,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2499787658",
@@ -2527,7 +3066,7 @@
    "exp_years": 3,
    "exp_text": "…research programs. Minimum 3 years of experience leading and developing research scientists and technical",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2498776421",
@@ -2636,25 +3175,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "id": "fj-2499730025",
-   "title": "PhD Co-op, Spatial and Multimodal Biomarker AI",
-   "company": "Bristol Myers Squibb",
-   "domain": "Pharma",
-   "location": "Cambridge, Massachusetts, United States",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609074",
-   "posted": "2026-12-02",
-   "tags": [
-    "Imaging",
-    "Intern"
-   ],
-   "exp_years": 0,
-   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "exp_range": "0–2",
-   "exp_est": true
-  },
-  {
    "id": "fj-2499168535",
    "title": "Director, AI Product Delivery Owner",
    "company": "Vertex",
@@ -2708,7 +3228,7 @@
    "exp_years": 6,
    "exp_text": "…good fit if you have: 6+ years of experience in Customer Success, Technical Account Management, or So",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2499627125",
@@ -2770,7 +3290,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2504085738",
@@ -2882,7 +3402,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8967953002",
@@ -2898,7 +3418,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8967959002",
@@ -2915,7 +3435,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8967962002",
@@ -2931,7 +3451,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5495262008",
@@ -2945,7 +3465,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2504164481",
@@ -3132,6 +3652,22 @@
    "exp_est": true,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2512689732",
+   "title": "Computational Scientist I",
+   "company": "Broad Institute",
+   "domain": "Research Institute",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://broadinstitute.avature.net/en_US/careers/JobDetail/Computational-Scientist-I/22042",
+   "posted": "2026-11-27",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "Estimated by the job feed: 2–5 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "2–5",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2471181979",
@@ -3324,7 +3860,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4477297009",
@@ -3338,7 +3874,7 @@
    "exp_years": 2,
    "exp_text": "…r a related field, plus about 2 to 4 years of post-PhD experience, or equivalent",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-f6252f64-3984-4c8b-a1fb-7fb156ec646c",
@@ -3352,7 +3888,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-1bff8d14-d779-4e7b-9e11-01a57e0979c4",
@@ -3368,7 +3904,7 @@
    "exp_years": 5,
    "exp_text": "…f AI. What You'll Bring: - 5+ years of experience in Revenue Operations, GTM/Business Systems, Sales or Cu",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2484736334",
@@ -3450,7 +3986,7 @@
    "exp_years": 5,
    "exp_text": "…scientific qualification. 5+ years of pharmaceutical Medical Affairs experience in regional or global rol",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10612997",
@@ -3464,7 +4000,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-pfizer-4962397",
@@ -3536,7 +4072,7 @@
    "exp_years": 7,
    "exp_text": "…ent experience considered). 7+ years in bioinformatics, including 3+ years leading scientists and working a",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6268558004",
@@ -3552,7 +4088,7 @@
    "exp_years": 7,
    "exp_text": "…ent experience considered). 7+ years in bioinformatics, including 3+ years leading scientists and working a",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6268817004",
@@ -3566,7 +4102,7 @@
    "exp_years": 1,
    "exp_text": "…ience will be considered. 1-3 years of post-graduate experience in a data science and/or bioinformatics ro",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6256156004",
@@ -3582,7 +4118,7 @@
    "exp_years": 1,
    "exp_text": "…ience will be considered. 1-3 years of post-graduate experience in a data science and/or bioinformatics ro",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4521909009",
@@ -3598,7 +4134,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5490502008",
@@ -3612,7 +4148,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2483342323",
@@ -3646,7 +4182,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-103712649376",
@@ -3663,7 +4199,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-103712653024",
@@ -3679,7 +4215,7 @@
    "exp_years": 2,
    "exp_text": "…Preferably completed at least two years of doctoral-level coursework or research",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-103720307632",
@@ -3693,7 +4229,7 @@
    "exp_years": 10,
    "exp_text": "…ience, or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-103712653232",
@@ -3709,7 +4245,7 @@
    "exp_years": 2,
    "exp_text": "…Preferably completed at least two years of doctoral-level coursework or research",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gg-132412173463757510",
@@ -3723,7 +4259,7 @@
    "exp_years": 3,
    "exp_text": "…a related technical field. 3 years of experience in a technical leadership role leading project teams and",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10611598",
@@ -3737,7 +4273,7 @@
    "exp_years": 5,
    "exp_text": "…duct Manager experience<br/>- 5+ years of technical (software development, network development, IT, other rel",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-roche-202610-126615",
@@ -3909,7 +4445,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-90386027-2b6c-4c95-a1fa-128838e43d4a",
@@ -3923,7 +4459,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-aebf12fb-4c3e-44db-aed3-259c1c7d2ce7",
@@ -3937,7 +4473,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-b1289a98-b348-48bd-a1ac-c49a3a9beee1",
@@ -3951,7 +4487,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-6785d983-8831-46d0-9c81-443f83664948",
@@ -3965,7 +4501,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2374763211",
@@ -3993,7 +4529,7 @@
    "exp_years": 6,
    "exp_text": "- PhD, or Master's degree and 6+ years of applied research experience<br/>- Experience programming in Java, C",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-illumina-43905-JOB",
@@ -4055,7 +4591,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-89a58a83-82ee-4d9f-8d9d-a8056af04531",
@@ -4069,7 +4605,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6263386004",
@@ -4085,7 +4621,7 @@
    "exp_years": 4,
    "exp_text": "…or similar technical field. 4+ years related experience in Computer Vision, Image Analysis, Multi-modal Dee",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2478818367",
@@ -4131,7 +4667,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6266917004",
@@ -4147,7 +4683,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-roche-202611-129727",
@@ -4189,7 +4725,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500784651",
@@ -4217,7 +4753,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-c97e5668-29ee-4810-b7cc-35331ac123f5",
@@ -4231,7 +4767,7 @@
    "exp_years": 3,
    "exp_text": "…team. QUALIFICATIONS - 3+ years of professional experience building and operating production data pipe",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500784517",
@@ -4253,22 +4789,6 @@
    "exp_est": true
   },
   {
-   "id": "ph-R18522",
-   "title": "Omnichannel AI Portfolio Management Intern",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R18522",
-   "posted": "2026-11-17",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": 25,
-   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
-  },
-  {
    "id": "sf-1451625600",
    "title": "Principal AI Engineer - Agentic Solutions & Delivery",
    "company": "Boston Scientific",
@@ -4280,7 +4800,7 @@
    "exp_years": 10,
    "exp_text": "…chnical field. Minimum of 10 years' experience in professional software engineering, including significant",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "sf-1451609900",
@@ -4296,7 +4816,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500785273",
@@ -4368,7 +4888,7 @@
    "exp_years": 1,
    "exp_text": "…oday?” What You’ll Bring - 1–2+ years of experience managing or leading engineers, with a track record of bu",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "sf-1450988900",
@@ -4382,7 +4902,7 @@
    "exp_years": 10,
    "exp_text": "…elevant experience. Minimum 10 years of people management experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "sf-1417644200",
@@ -4396,7 +4916,7 @@
    "exp_years": 5,
    "exp_text": "…chnical field. Minimum of 5 years' experience in solution architecture, software architecture or AI/ML en",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-cc29fd7e-b3e5-4f74-af31-076cbb2d5093",
@@ -4410,7 +4930,7 @@
    "exp_years": 5,
    "exp_text": "…rning, or a related field - 5+ years industry experience with biomedical signal processing and machine lear",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-novartis-REQ-10092394",
@@ -4496,7 +5016,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8393790",
@@ -4512,7 +5032,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-c3837e7e-2d59-49b6-95dc-0f670494fb31",
@@ -4526,7 +5046,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-d863f326-49c9-41fb-84bb-bb1ddb72ef12",
@@ -4542,7 +5062,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-b4e5aa10-058a-4f3f-8163-897abc5b31b2",
@@ -4558,7 +5078,7 @@
    "exp_years": 2,
    "exp_text": "…tomer-facing engineering. - 2+ years managing engineers, including hiring, performance management, and care",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500786094",
@@ -4588,7 +5108,7 @@
    "exp_years": 5,
    "exp_text": "…rpreting data - Experience: 5+ years of product management in B2B SaaS or data-heavy products, ideally at a",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-hhmi-R-4506",
@@ -4618,7 +5138,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-cc1ea124-47ad-4b81-9e4e-0c69e525b62a",
@@ -4632,7 +5152,7 @@
    "exp_years": 5,
    "exp_text": "…formance, and craft. - Have 5+ years of experience building and shipping production software",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-5b66aac3-cb7a-4bbc-a28c-9fb38cf16656",
@@ -4646,7 +5166,7 @@
    "exp_years": 7,
    "exp_text": "…rm bets. WHAT YOU BRING - 7+ years of product-management or closely related experience, including substan",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-91807960-1837-448b-96b9-4bdf753e4b3d",
@@ -4660,7 +5180,7 @@
    "exp_years": 5,
    "exp_text": "…tability. WHAT YOU BRING - 5+ years of product management experience, including end-to-end ownership of us",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2462269441",
@@ -4749,7 +5269,7 @@
    "exp_years": 1,
    "exp_text": "…er, Prefect, or similar). 1-2 years of practical background building with LLM frameworks (LangChain, LangG",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-bafdc1eb-9742-4769-9d93-13f59d0af75d",
@@ -4763,7 +5283,7 @@
    "exp_years": 5,
    "exp_text": "…es. QUALIFICATIONS - 5+ years of product management experience building technical or platform produc",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500786543",
@@ -4791,7 +5311,7 @@
    "exp_years": 10,
    "exp_text": "…can use. WHAT YOU HAVE - 10+ years of professional software development experience building and operating",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-3c6316a0-bb76-4454-b77b-8a6c98f89199",
@@ -4805,7 +5325,7 @@
    "exp_years": 5,
    "exp_text": "…can use. WHAT YOU HAVE - 5+ years of professional software development experience building and operating",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-bfaa5763-233c-46a8-87bf-0df3cb462f58",
@@ -4821,7 +5341,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-amgen-R-260526",
@@ -4925,7 +5445,7 @@
    "exp_years": 1,
    "exp_text": "…a relevant research area and 1+ years work experience",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4462270009",
@@ -4939,7 +5459,7 @@
    "exp_years": 2,
    "exp_text": "…elated quantitative field and two years of industry experience",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4472554009",
@@ -4953,7 +5473,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-477de901-d839-4bbd-b32e-01eaaf093dd8",
@@ -4967,7 +5487,7 @@
    "exp_years": 8,
    "exp_text": "…t. About you: - You have 8+ years building production data systems (5+ for Senior), and you've owned a d",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6251442004",
@@ -4983,7 +5503,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6255037004",
@@ -4997,7 +5517,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6250768004",
@@ -5013,7 +5533,7 @@
    "exp_years": 6,
    "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6254068004",
@@ -5027,7 +5547,7 @@
    "exp_years": 6,
    "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-3de36849-b8da-4da9-bd22-d706343db9e1",
@@ -5043,7 +5563,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500787446",
@@ -5129,7 +5649,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2457856790",
@@ -5180,7 +5700,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of non-internship professional software development experience<br/>- 5",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ap-200694134",
@@ -5194,7 +5714,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2458448499",
@@ -5254,7 +5774,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8935019002",
@@ -5270,7 +5790,7 @@
    "exp_years": 2,
    "exp_text": "…Doctorate (Ph.D.) degree and two (2) years of experience",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-vrtx-REQ-30540",
@@ -5941,7 +6461,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "lv-b3c6cee2-e931-49b7-b18c-be3e06a0ac29",
@@ -5955,7 +6475,7 @@
    "exp_years": 5,
    "exp_text": "…e field; PhD preferred. Five or more years of experience in scientific data analysis, including at least three ye",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6239189004",
@@ -5969,7 +6489,7 @@
    "exp_years": 7,
    "exp_text": "…ng QUALIFICATIONS: 7+ years of experience in data science in biotechnology, life sciences, or oper",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-a12c3c93-51df-437d-862f-4892367fea32",
@@ -5983,7 +6503,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-218c0b55-53bd-4df6-805d-321a8c2e7db7",
@@ -5997,7 +6517,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ap-200662966",
@@ -6011,7 +6531,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ap-200659977",
@@ -6025,7 +6545,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-gsk-450832",
@@ -6042,6 +6562,20 @@
    "last_seen": "2026-12-08"
   },
   {
+   "id": "gh-6236212004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
+   "posted": "2026-11-05",
+   "tags": [],
+   "exp_years": 4,
+   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "gh-6233380004",
    "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
@@ -6055,21 +6589,7 @@
    "exp_years": 4,
    "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "gh-6236212004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
-   "posted": "2026-11-05",
-   "tags": [],
-   "exp_years": 4,
-   "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-6f74767c-0e7a-446b-84bf-5c04c270cb13",
@@ -6083,7 +6603,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500788743",
@@ -6144,7 +6664,7 @@
    "exp_years": 2,
    "exp_text": "…related quantitative field. 2-3+ years of industry experience (for Sr",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6250248004",
@@ -6158,7 +6678,7 @@
    "exp_years": 4,
    "exp_text": "…is on cancer epi/genomics and 4 to 8+ years of experience post-PhD",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6239427004",
@@ -6174,7 +6694,7 @@
    "exp_years": 4,
    "exp_text": "…is on cancer epi/genomics and 4 to 8+ years of experience post-PhD",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8042252003",
@@ -6188,7 +6708,7 @@
    "exp_years": 6,
    "exp_text": "…ou should have: At least six years of infrastructure, platform, or SRE experience",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2509717892",
@@ -6218,7 +6738,7 @@
    "exp_years": 2,
    "exp_text": "…cular and cellular biology. 2+ years of post PhD experience for Scientist position",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5471361008",
@@ -6232,7 +6752,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2445639590",
@@ -6265,7 +6785,7 @@
    "exp_years": 5,
    "exp_text": "…rning, or a related field, or 5+ years of equivalent applied ML research experience",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7793394",
@@ -6279,7 +6799,7 @@
    "exp_years": 12,
    "exp_text": "…What You'll Bring 12+ years of experience building reliable, operable data systems at petabyte sca",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4462613009",
@@ -6295,7 +6815,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2439657027",
@@ -6325,7 +6845,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ap-200691732",
@@ -6339,7 +6859,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4469152009",
@@ -6355,7 +6875,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5467690008",
@@ -6369,7 +6889,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2439932393",
@@ -6415,7 +6935,7 @@
    "exp_years": 10,
    "exp_text": "…riting communication skills 10+ years of frontier AI research experience",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8086902003",
@@ -6429,7 +6949,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8086074003",
@@ -6443,7 +6963,7 @@
    "exp_years": 3,
    "exp_text": "…periodic DFT code At least three years of experience modeling surface reactivity, such as gas-surface interac",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5467092008",
@@ -6457,7 +6977,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of therapeutic antibody experience beyond the PhD",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5467099008",
@@ -6471,7 +6991,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of biologics process development experience beyond the PhD",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5467083008",
@@ -6485,7 +7005,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2188920468",
@@ -6504,20 +7024,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "gh-6237859004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
-   "posted": "2026-10-28",
-   "tags": [],
-   "exp_years": 2,
-   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10"
-  },
-  {
    "id": "gh-6230402004",
    "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
@@ -6531,21 +7037,21 @@
    "exp_years": 2,
    "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
-   "id": "gh-6233175004",
-   "title": "Manager of Bioinformatics (Oncology Product Development)",
+   "id": "gh-6237859004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
    "domain": "Genomics / Diagnostics",
    "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6233175004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
    "posted": "2026-10-28",
    "tags": [],
-   "exp_years": 1,
-   "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-10"
+   "exp_years": 2,
+   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6229298004",
@@ -6561,7 +7067,21 @@
    "exp_years": 1,
    "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "gh-6233175004",
+   "title": "Manager of Bioinformatics (Oncology Product Development)",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6233175004",
+   "posted": "2026-10-28",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…nd/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field",
+   "first_seen": "2026-10-29",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-a69ed52b-e2c4-4328-900e-bc5a1bec2a82",
@@ -6575,7 +7095,7 @@
    "exp_years": 3,
    "exp_text": "…of B2B sales experience, with 3+ years selling SaaS, AI, or tech-enabled services into ambulatory healthcare",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-b8d40cf3-3bde-4aec-a2a9-ded988ab128f",
@@ -6589,7 +7109,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2509886299",
@@ -6633,7 +7153,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8045314003",
@@ -6647,7 +7167,7 @@
    "exp_years": 1,
    "exp_text": "…al experience and/or at least one year of industry experience preferred",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-8cfdd6c5-081e-4c10-9b43-effdc91cbda6",
@@ -6661,7 +7181,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4465061009",
@@ -6677,7 +7197,35 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ph-94188",
+   "title": "AI and Data Literacy Lead (US)",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94188",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…qualification is preferred. 6+ years of experience in data, analytics, digital transformation, learning, ch",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ph-94499",
+   "title": "Senior Manager, Go-to-Market Data Science",
+   "company": "UCB",
+   "domain": "Pharma",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://careers.ucb.com/global/en/job/94499",
+   "posted": "2026-10-26",
+   "tags": [],
+   "exp_years": 6,
+   "exp_text": "…ntitative area Minimum of 6-8+ years experience applying predictive modeling techniques such as ML, decisio",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2369851936",
@@ -6707,7 +7255,7 @@
    "exp_years": 4,
    "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-8579117b-a05a-4b64-9595-58fb5e83c685",
@@ -6721,7 +7269,7 @@
    "exp_years": 4,
    "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-b33383d4-18c9-4eea-acab-6fdd713f5174",
@@ -6735,7 +7283,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-2ecf82f8-6bab-48d5-b34a-e1c745b7fc60",
@@ -6749,7 +7297,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4465059009",
@@ -6765,7 +7313,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8282217",
@@ -6781,7 +7329,7 @@
    "exp_years": 2,
    "exp_text": "…iology, or related field with 2+ years biotech/commercial experience in the field of Genomics",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-b239a6b5-40f2-41fd-93e6-3b7ca2c7eac7",
@@ -6797,7 +7345,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5461863008",
@@ -6811,7 +7359,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-vrtx-REQ-29758",
@@ -6839,7 +7387,7 @@
    "exp_years": 8,
    "exp_text": "…cience, or a related field 8+ years extensive experience in Digital Technology or IT leadership roles with",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2425848662",
@@ -6869,7 +7417,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4423494009",
@@ -6883,7 +7431,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4423496009",
@@ -6897,7 +7445,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8310673",
@@ -6913,7 +7461,7 @@
    "exp_years": 5,
    "exp_text": "…th focus on medical imaging 5+ years of post-PhD industry experience developing production-grade AI models",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8306480",
@@ -6927,7 +7475,7 @@
    "exp_years": 3,
    "exp_text": "…sciences or life sciences 3-5+ years of post-academic experience in life sciences (biotech, pharma, consult",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4723323006",
@@ -6941,7 +7489,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4723326006",
@@ -6955,7 +7503,7 @@
    "exp_years": 3,
    "exp_text": "…ng discipline, with at least three years of industry experience following completion of the PhD, and a demonstr",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-msk-97543",
@@ -6987,7 +7535,7 @@
    "exp_years": 25,
    "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-vrtx-REQ-30323",
@@ -7015,7 +7563,7 @@
    "exp_years": 10,
    "exp_text": "…related quantitative field. 10+ years of post-PhD experience in industry or academic research, including 5+",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2500076687",
@@ -7061,7 +7609,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4423492009",
@@ -7075,7 +7623,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4429015009",
@@ -7089,7 +7637,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4423484009",
@@ -7103,7 +7651,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6227786004",
@@ -7119,7 +7667,7 @@
    "exp_years": 12,
    "exp_text": "…lution. Skills Needed 12+ years of experience in medical devices and/or regulated imaging products, wi",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2337334354",
@@ -7147,7 +7695,7 @@
    "exp_years": 4,
    "exp_text": "…the life sciences need 4+ years of technical experience as a software engineer, ML or research enginee",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2414181040",
@@ -7258,7 +7806,7 @@
    "exp_years": 3,
    "exp_text": "…include research software. 3 years of experience training, fine-tuning, or evaluating machine learning mo",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10577588",
@@ -7272,7 +7820,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10576576",
@@ -7286,7 +7834,7 @@
    "exp_years": 4,
    "exp_text": "…rastructures experience<br/>- 4+ years of specific technology domain areas (e",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-76b8fccd-a683-4583-bdbd-b64b8b407579",
@@ -7300,7 +7848,7 @@
    "exp_years": 5,
    "exp_text": "…product. WHAT YOU BRING - 5+ years of product management experience, with meaningful time spent building",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2365611417",
@@ -7332,7 +7880,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6222681004",
@@ -7346,7 +7894,7 @@
    "exp_years": 6,
    "exp_text": "…ence, or Master’s degree with 6 years of relevant experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-0372a459-16e6-4ccb-8df5-da97b728938a",
@@ -7363,7 +7911,7 @@
    "exp_years": 5,
    "exp_text": "…Who We’re Looking For: - 5+ years relevant experience in data engineering",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-amgen-R-258144",
@@ -7408,7 +7956,7 @@
    "exp_years": 1,
    "exp_text": "…in biology or medicine. 1+ years building deep learning models (we use PyTorch), in industry or in subs",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2400492543",
@@ -7438,7 +7986,7 @@
    "exp_years": 2,
    "exp_text": "…Need to Succeed Minimum 2-3 years of hands-on post-training experience (SFT, RL methods such as DPO/PPO/",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8014659003",
@@ -7454,7 +8002,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-msk-102557",
@@ -7498,7 +8046,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-ee0220cc-ecec-413f-a22a-4d4d229683de",
@@ -7512,7 +8060,7 @@
    "exp_years": 5,
    "exp_text": "…lent extensive experience - 5+ years of professional software development industry experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-2b2ad41e-8946-4c69-b3ed-abdf54ca92cc",
@@ -7526,7 +8074,7 @@
    "exp_years": 8,
    "exp_text": "…hitecture. What You Have - 8+ years of professional backend or infrastructure engineering experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4423500009",
@@ -7540,7 +8088,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2402549351",
@@ -7587,7 +8135,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8241320",
@@ -7601,7 +8149,7 @@
    "exp_years": 6,
    "exp_text": "…+ years, Master’s degree with 6+ years, or Bachelor’s degree with 8+ years of relevant experience in bioinfo",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4403714009",
@@ -7615,7 +8163,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8008663003",
@@ -7629,7 +8177,7 @@
    "exp_years": 3,
    "exp_text": "…lated field Between one and three years of production-level software development experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-101335793760",
@@ -7643,7 +8191,7 @@
    "exp_years": 6,
    "exp_text": "…scipline (or equivalent) with 6+ years relevant experience, or MS with 12+ years relevant experience, or BS w",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-ef59b5ca-8c20-47c0-b44a-2bea5eb5017a",
@@ -7657,7 +8205,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-101300358672",
@@ -7671,7 +8219,7 @@
    "exp_years": 8,
    "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-101292861024",
@@ -7685,7 +8233,7 @@
    "exp_years": 8,
    "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5437172008",
@@ -7699,7 +8247,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-ce18e908-3e76-4828-a95d-ef98569937e0",
@@ -7713,7 +8261,7 @@
    "exp_years": 3,
    "exp_text": "…CANDIDATE QUALIFICATIONS - 3–5 years of experience in data engineering, with a strong track record of build",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-abbott-31162530",
@@ -7743,7 +8291,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-dd8bf1b0-be34-42ba-94f7-76e6ebe204f6",
@@ -7757,7 +8305,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8842505002",
@@ -7774,7 +8322,7 @@
    "exp_years": 4,
    "exp_text": "…Software/ML Engineering, with 4+ years managing engineering teams and platform strategy",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-danaher-R1314269",
@@ -7802,7 +8350,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-259988fe-0389-461f-823c-36d81840d465",
@@ -7816,7 +8364,7 @@
    "exp_years": 1,
    "exp_text": "…lent extensive experience - 1–4 years of professional software development experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8807767002",
@@ -7833,7 +8381,7 @@
    "exp_years": 7,
    "exp_text": "…/scientific field. You have 7+ years of experience in product management, with a track record of launching",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6204391004",
@@ -7849,7 +8397,7 @@
    "exp_years": 5,
    "exp_text": "…tative field. Experience: 5+ years (or 3+ with a PhD) of industry experience in Data Science, Machine Lea",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10553626",
@@ -7863,7 +8411,7 @@
    "exp_years": 3,
    "exp_text": "…ied research experience<br/>- 3+ years of building machine learning models for business application experienc",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-1253d6c7-f9ce-4bda-ab08-2abe1a9fbfd0",
@@ -7877,7 +8425,7 @@
    "exp_years": 5,
    "exp_text": "…ics, or a related field, plus 5+ years of experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8213713",
@@ -7891,7 +8439,7 @@
    "exp_years": 5,
    "exp_text": "…ganization. About You 5+ years of relevant data engineering experience building and operating product",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "lv-5263bd60-3a9c-4686-ba86-2a00201c0cf0",
@@ -7908,7 +8456,7 @@
    "exp_years": 5,
    "exp_text": "…r biomarker development. 5+ years of industry experience building deep learning systems (we use PyTorch)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4714222006",
@@ -7924,7 +8472,23 @@
    "exp_years": 5,
    "exp_text": "…t You Bring to the Team 5+ years of experience in applied AI/ML, software/ML engineering, or data scien",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ab-c7338054-184d-4357-8a96-33b5f9021fd2",
+   "title": "Software Engineer, Agentic Platform",
+   "company": "Overjet",
+   "domain": "Medical Imaging AI",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/Overjet/c7338054-184d-4357-8a96-33b5f9021fd2",
+   "posted": "2026-09-17",
+   "tags": [
+    "Imaging"
+   ],
+   "exp_years": 3,
+   "exp_text": "…lent practical experience - 3-8 years of experience building and shipping production software systems",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-1baad891-43b8-4e2a-9e6c-f68741e718a4",
@@ -7938,7 +8502,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4408106009",
@@ -7954,7 +8518,7 @@
    "exp_years": 5,
    "exp_text": "…What We’re Looking For 5+ years of experience and proven track record in product management or solutio",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4395729009",
@@ -7968,7 +8532,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-4923fd3e-acf2-4551-91ad-5a92ca81455b",
@@ -7982,7 +8546,7 @@
    "exp_years": 5,
    "exp_text": "…production systems. - Have 5+ years of experience writing maintainable, production-quality software",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4392247009",
@@ -7996,7 +8560,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10538102",
@@ -8010,7 +8574,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8769653002",
@@ -8027,7 +8591,7 @@
    "exp_years": 5,
    "exp_text": "…ly related field. You have 5+ years of software engineering experience for Senior or 8+ years for Staff ,",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "wd-globusmedical-JR102177",
@@ -8057,7 +8621,7 @@
    "exp_years": 3,
    "exp_text": "…riting communication skills 3+ years of frontier AI research experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-100377630720",
@@ -8071,7 +8635,7 @@
    "exp_years": 10,
    "exp_text": "…covery or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-100377630704",
@@ -8085,7 +8649,7 @@
    "exp_years": 10,
    "exp_text": "…emistry or related field with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8786343002",
@@ -8102,7 +8666,7 @@
    "exp_years": 3,
    "exp_text": "…sely related discipline) with 3 or more years of experience",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2345319877",
@@ -8132,7 +8696,7 @@
    "exp_years": 3,
    "exp_text": "- 3+ years of tax, finance or a related analytical field experience<br/>- 3+ year",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-3a7e2f4e-6570-4101-92a3-9731eadc23ad",
@@ -8146,7 +8710,7 @@
    "exp_years": 5,
    "exp_text": "…WHAT WE'RE LOOKING FOR - 5+ years building products for operators who own business outcomes, including a",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2344362109",
@@ -8188,7 +8752,7 @@
    "exp_years": 1,
    "exp_text": "…ions about both. - At least 1 year managing engineers, on top of 5 or more years as an IC engineer",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5228742007",
@@ -8202,7 +8766,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8167799",
@@ -8216,7 +8780,7 @@
    "exp_years": 5,
    "exp_text": "…g to the team Minimum of 5 years of industry experience with a PhD",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2340972375",
@@ -8233,22 +8797,6 @@
    "last_seen": "2026-12-09"
   },
   {
-   "id": "ab-e418c9bf-4fe6-4484-92ad-e9a320557815",
-   "title": "Machine Learning Scientist – Clinical Prediction",
-   "company": "Iambic Therapeutics",
-   "domain": "AI Drug Discovery",
-   "location": "Boston Office · Remote - US",
-   "url": "https://jobs.ashbyhq.com/iambic-therapeutics/e418c9bf-4fe6-4484-92ad-e9a320557815",
-   "posted": "2026-08-31",
-   "tags": [
-    "Remote"
-   ],
-   "exp_years": 3,
-   "exp_text": "…computational STEM field with 3+ years of relevant industry or research experience, or PhD or equivalent indu",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
-  },
-  {
    "id": "gh-8167989",
    "title": "Associate Director, Data Engineering",
    "company": "Formation Bio",
@@ -8260,7 +8808,7 @@
    "exp_years": 7,
    "exp_text": "…nitiatives. About You 7+ years of total experience across hands-on data engineering and people manage",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8752452002",
@@ -8274,7 +8822,7 @@
    "exp_years": 4,
    "exp_text": "…d equivalent experience. 4+ years of experience with bioinformatics infrastructure, automation, and soft",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-9cc94a28-cac9-48a4-a44c-685a870b6288",
@@ -8288,7 +8836,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-ec4a278a-dd78-4e9c-a203-87e3e2f59e60",
@@ -8302,7 +8850,7 @@
    "exp_years": 3,
    "exp_text": "…or a related discipline, with 3+ years of working experience post-graduation",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5225658007",
@@ -8318,7 +8866,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6140838004",
@@ -8332,7 +8880,7 @@
    "exp_years": 10,
    "exp_text": "…lent industrial experience. 10+ years of professional industry experience across computational drug design,",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-50be2fab-54c1-4310-8cec-3fe6123b8a8f",
@@ -8346,7 +8894,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-f7510994-9d2f-41ab-bd9f-43e30c37e409",
@@ -8363,7 +8911,7 @@
    "exp_years": 4,
    "exp_text": "…nical partners. - Typically 4+ years of relevant applied ML research or engineering experience, or equivale",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-99383973056",
@@ -8377,7 +8925,7 @@
    "exp_years": 2,
    "exp_text": "…or related disciplines, with 2+ years of experience in pharmaceutical or biotech setting",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "rd-97161652544",
@@ -8391,7 +8939,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-ff6605ae-4961-4a06-b656-6d7dc665d990",
@@ -8407,7 +8955,7 @@
    "exp_years": 6,
    "exp_text": "…- Senior/ Staff experience: 6+ years of professional experience building and operating production-grade sof",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5220505007",
@@ -8421,7 +8969,7 @@
    "exp_years": 3,
    "exp_text": "…ated quantitative field, plus 3 years of relevant industry or postdoctoral experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8141684",
@@ -8435,7 +8983,7 @@
    "exp_years": 7,
    "exp_text": "…mpact. About You 7+ years of experience in data science, applied science, or a technical produc",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5390890008",
@@ -8449,7 +8997,7 @@
    "exp_years": 3,
    "exp_text": "…r pre-sales technical role. 3+ years of technical pre-sales management experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5156238007",
@@ -8463,7 +9011,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6147881004",
@@ -8477,7 +9025,7 @@
    "exp_years": 4,
    "exp_text": "…ck record, with a minimum of 4–5 years of experience, in people management",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-fe3e0991-d9e7-4948-ac30-c0caf8d7bae5",
@@ -8491,7 +9039,7 @@
    "exp_years": 4,
    "exp_text": "…tecture. What You Have - 4+ years of professional backend or infrastructure engineering experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7893982003",
@@ -8507,7 +9055,7 @@
    "exp_years": 5,
    "exp_text": "…Basic qualifications 5+ years professional experience building software for machine learning",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-6236b729-9139-4971-8a31-3f5a9add1ed4",
@@ -8523,7 +9071,7 @@
    "exp_years": 2,
    "exp_text": "…istry (or related field) with 2+ years of relevant experience in drug discovery",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5387564008",
@@ -8537,7 +9085,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of experience in your area of chemistry beyond the PhD",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2311238800",
@@ -8567,7 +9115,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8696752002",
@@ -8584,7 +9132,7 @@
    "exp_years": 0,
    "exp_text": "…sely related discipline) with 0–2 years of experience",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10497769",
@@ -8598,7 +9146,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of non-internship professional software development experience<br/>- 5",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10493145",
@@ -8612,7 +9160,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6135538004",
@@ -8628,7 +9176,7 @@
    "exp_years": 2,
    "exp_text": "…or MS (or equivalent) with 2+ years of applied experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8658848002",
@@ -8644,7 +9192,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10491056",
@@ -8658,7 +9206,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10490705",
@@ -8672,7 +9220,7 @@
    "exp_years": 1,
    "exp_text": "…ting systems experience<br/>- 1+ years of software development engineer or related occupational experience<br",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6128396004",
@@ -8688,7 +9236,7 @@
    "exp_years": 10,
    "exp_text": "…a related field At least 10 years of relevant experience",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4286513009",
@@ -8702,7 +9250,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5375801008",
@@ -8716,7 +9264,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10485451",
@@ -8730,7 +9278,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10485452",
@@ -8744,7 +9292,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4324886009",
@@ -8758,7 +9306,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6115022004",
@@ -8774,7 +9322,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6115020004",
@@ -8790,7 +9338,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-93166675-497c-460d-bf91-fa9d2f1aa9ba",
@@ -8807,7 +9355,7 @@
    "exp_years": 6,
    "exp_text": "…lent practical experience - 6+ years of applied ML research experience, with a track record of taking work",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5357739008",
@@ -8821,7 +9369,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5182395007",
@@ -8835,7 +9383,7 @@
    "exp_years": 3,
    "exp_text": "…eferred technical skills 3+ years of post-PhD experience in computational biology, biostatistics, machin",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5182394007",
@@ -8849,7 +9397,7 @@
    "exp_years": 3,
    "exp_text": "…eferred technical skills 3+ years of post-PhD experience in computational biology, biostatistics, or a r",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8056433",
@@ -8865,7 +9413,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8635675002",
@@ -8879,7 +9427,7 @@
    "exp_years": 4,
    "exp_text": "…/MS with 7+ years or PhD with 4+ years of relevant software engineering, DevSecOps, or Cloud architecture exp",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2247766547",
@@ -8909,7 +9457,7 @@
    "exp_years": 5,
    "exp_text": "…ics, or a related field, with 5+ years of post-PhD research and applied ML experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5285248008",
@@ -8923,7 +9471,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5265365008",
@@ -8937,7 +9485,7 @@
    "exp_years": 8,
    "exp_text": "…Preferred Qualifications 8+ years of machine learning experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "az-10463836",
@@ -8951,7 +9499,7 @@
    "exp_years": 2,
    "exp_text": "…development experience<br/>- 2+ years of non-internship design or architecture (design patterns, reliability",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4302917009",
@@ -8965,7 +9513,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-083f473d-0204-4822-a62b-ea2dcfab50d4",
@@ -8979,7 +9527,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-fd1bf203-29bc-454a-9140-378a21bbc173",
@@ -8993,7 +9541,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-9c7ba6c3-7744-48b8-a5b3-dab55c22e4b3",
@@ -9007,7 +9555,7 @@
    "exp_years": 5,
    "exp_text": "…tability. What You Bring - 5+ years of product management experience with significant ownership of ML powe",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7776872003",
@@ -9021,7 +9569,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-3adb42ca-6695-48ce-96a3-b288fd1ac145",
@@ -9035,7 +9583,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-9ddc2691-8f3d-491e-ab10-3a96fe32600a",
@@ -9049,7 +9597,7 @@
    "exp_years": 3,
    "exp_text": "…another physical science with 3+ years of experience or commensurate degree and job experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-6e9c55b1-73b6-4881-8b7a-f7838626e17d",
@@ -9063,7 +9611,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "fj-2204521074",
@@ -9093,7 +9641,7 @@
    "exp_years": 5,
    "exp_text": "…iology, or a related field. 5+ years of industry experience building and deploying ML systems in production",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5238462008",
@@ -9107,7 +9655,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5239733008",
@@ -9121,7 +9669,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred Qualifications 5+ years of experience applying ML and software engineering to biological probl",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4259557009",
@@ -9135,7 +9683,7 @@
    "exp_years": 8,
    "exp_text": "…iences, or a related field. 8+ years of program or project management experience in the technology or life",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6004385004",
@@ -9151,7 +9699,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8550220002",
@@ -9167,7 +9715,7 @@
    "exp_years": 5,
    "exp_text": "…ated quantitative field, with 5 years of experience developing and applying ML methods, including at least 3",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5136136007",
@@ -9183,7 +9731,7 @@
    "exp_years": 3,
    "exp_text": "…Pharma/Biostats Exposure 3+ years of hands-on AI/ML engineering experience, including building and deplo",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5994712004",
@@ -9199,7 +9747,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5994696004",
@@ -9215,7 +9763,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8457339002",
@@ -9229,7 +9777,7 @@
    "exp_years": 4,
    "exp_text": "…/MS with 7+ years or PhD with 4+ years of relevant experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5036777007",
@@ -9243,7 +9791,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5127570007",
@@ -9257,7 +9805,7 @@
    "exp_years": 5,
    "exp_text": "…d Qualifications PhD, or 5+ years of equivalent industry experience in computational biology, bioinforma",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5127283007",
@@ -9271,7 +9819,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7858713",
@@ -9285,7 +9833,7 @@
    "exp_years": 2,
    "exp_text": "…nally validated performance 2+ years of people management, leading data scientists or ML researchers as dir",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-f7893ad8-8da1-4ae3-b56b-151feb17d324",
@@ -9301,7 +9849,7 @@
    "exp_years": 2,
    "exp_text": "…OU - Engineer with at least two years professional experience in GPU optimization",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-bb70d7b1-6da0-4271-85b6-caec85254dea",
@@ -9315,7 +9863,7 @@
    "exp_years": 2,
    "exp_text": "…m. ABOUT YOU - At least two years relevant industry experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-08b9b6bd-9f8f-4a7d-9fdd-48bb19affe20",
@@ -9329,7 +9877,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5982590004",
@@ -9343,7 +9891,7 @@
    "exp_years": 5,
    "exp_text": "…a related field. Minimum of 5 years of experience working in/with machine learning, well versed in framewo",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5978375004",
@@ -9359,7 +9907,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5106191007",
@@ -9373,7 +9921,7 @@
    "exp_years": 2,
    "exp_text": "…l Biology, or related field 2+ years of hands-on experience with PyTorch and/or JAX for deep learning appli",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7747522",
@@ -9387,7 +9935,7 @@
    "exp_years": 5,
    "exp_text": "…. What You'll Bring 5+ years building ML systems or distributed infrastructure at scale",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7793658",
@@ -9401,7 +9949,7 @@
    "exp_years": 5,
    "exp_text": "…e of the following areas: 5+ years building ML systems or distributed infrastructure at scale",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-bbb7dcf7-2311-4103-bebf-96901ca18775",
@@ -9415,7 +9963,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7793665",
@@ -9429,7 +9977,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7747517",
@@ -9443,7 +9991,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7747518",
@@ -9457,7 +10005,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7793644",
@@ -9471,7 +10019,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5830803004",
@@ -9487,7 +10035,7 @@
    "exp_years": 1,
    "exp_text": "…ster, Prefect, or similar). 1-2 years of practical background building with LLM frameworks (LangChain, LangG",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5005200007",
@@ -9501,7 +10049,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-7757932",
@@ -9515,7 +10063,7 @@
    "exp_years": 2,
    "exp_text": "…antitative field (required) 2+ years of industry or research experience building machine learning models on",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5089321007",
@@ -9529,7 +10077,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-a8b59898-34b0-4272-83a0-d530af467004",
@@ -9543,7 +10091,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-8443273002",
@@ -9559,7 +10107,7 @@
    "exp_years": 1,
    "exp_text": "…ata-driven discovery; minimum 1 years’ experience in software engineering and data engineering teams",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5828375004",
@@ -9575,7 +10123,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-03a3231f-8361-405e-87a6-192d710ca912",
@@ -9589,7 +10137,7 @@
    "exp_years": 3,
    "exp_text": "…e; a PhD is not required. - 3+ years of research experience within clinical environments or through sustain",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-2cbd914b-7156-494d-8e15-772ed63d88d3",
@@ -9605,7 +10153,7 @@
    "exp_years": 2,
    "exp_text": "…(e.g., a Master's degree and 2+ years of relevant industry experience)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5803102004",
@@ -9619,7 +10167,7 @@
    "exp_years": 5,
    "exp_text": "…milar quantitative field with 5+ years of relevant work experience in academic or industry settings",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5766365004",
@@ -9635,7 +10183,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5066977008",
@@ -9649,7 +10197,7 @@
    "exp_years": 8,
    "exp_text": "…of ML systems Have at least 8 years of hands-on experience in life sciences, with deep expertise in areas",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-fbec38e7-d55b-4bb3-8c74-644d75626c82",
@@ -9663,7 +10211,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-388e7964-e9a3-4620-89ae-ff21fe6444cc",
@@ -9679,7 +10227,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-8e4b579f-374a-4983-abd2-57b3d68d2ce2",
@@ -9695,7 +10243,7 @@
    "exp_years": 2,
    "exp_text": "…solutions. REQUIREMENTS - 2+ years of full-time software engineering experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4961579007",
@@ -9709,7 +10257,7 @@
    "exp_years": 3,
    "exp_text": "…priate Qualifications 3+ years of hands-on experience developing ML models",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4957313007",
@@ -9723,7 +10271,7 @@
    "exp_years": 3,
    "exp_text": "…or related technical fields 3+ years of work experience post-PhD in an industrial setting or equivalent aca",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4957061007",
@@ -9737,7 +10285,7 @@
    "exp_years": 5,
    "exp_text": "…egree preferred Minimum of five years of industry experience in AI, machine learning, or related roles, with",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4951550007",
@@ -9751,7 +10299,7 @@
    "exp_years": 4,
    "exp_text": "…Qualifications PhD and 4+ years of post-PhD experience (e",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-4d53316c-6138-459b-8b51-6800ae5b336d",
@@ -9768,7 +10316,7 @@
    "exp_years": 5,
    "exp_text": "…research experience (or PhD + 5 years, or equivalent evidence of Staff-level impact)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4031455009",
@@ -9782,7 +10330,7 @@
    "exp_years": 7,
    "exp_text": "…Backend & Data Expertise: 7+ years of professional experience building and scaling production systems, in",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4031328009",
@@ -9796,7 +10344,7 @@
    "exp_years": 8,
    "exp_text": "…ed to Succeed Minimum of 8 years of experience writing software in a commercial setting in Go or Python",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-4905081008",
@@ -9810,7 +10358,7 @@
    "exp_years": 8,
    "exp_text": "…tion Qualifications 8+ years of software engineering experience, including 3+ years managing or lea",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5629439004",
@@ -9826,7 +10374,7 @@
    "exp_years": 2,
    "exp_text": "…or MS (or equivalent) with 2+ years of applied experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-fbca4380-dc17-4b90-acf3-cf4b105cbc0d",
@@ -9840,7 +10388,7 @@
    "exp_years": 2,
    "exp_text": "…ps. Who You Are - 2+ years industry experience of building complex ML systems",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-c1c47745-4e5c-4e0e-9d71-16d7ea28895a",
@@ -9856,7 +10404,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-6594261003",
@@ -9872,7 +10420,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ap-200602168",
@@ -9886,7 +10434,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "ab-64fcb54e-d008-4551-858a-5c0f3b48f270",
@@ -9900,7 +10448,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "gh-5663271003",
@@ -9914,7 +10462,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "id": "lv-f1c510ba-349c-45fc-97a2-bd379954243b",
@@ -9931,7 +10479,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  ]
 }
