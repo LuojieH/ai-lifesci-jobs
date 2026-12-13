@@ -13,10 +13,10 @@
   "lilly.com": "2026-12-12",
   "gilead.com": "2026-12-12",
   "massgeneralbrigham.org": "2026-12-12",
-  "hhmi.org": "2026-12-11",
+  "hhmi.org": "2026-12-13",
   "msd.com": "2026-12-12",
   "siemens-healthineers.com": "2026-12-09",
-  "philips.com": "2026-12-12",
+  "philips.com": "2026-12-13",
   "intuitive.com": "2026-12-09",
   "bms.com": "2026-12-12",
   "amgen.com": "2026-12-09",
@@ -57,5 +57,5 @@
   "bd.com": "2026-12-11"
  },
  "imaging_backfill": "2026-12-09",
- "last_run": "2026-12-12"
+ "last_run": "2026-12-13"
 }
