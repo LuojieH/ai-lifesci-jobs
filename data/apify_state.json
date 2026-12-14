@@ -10,7 +10,7 @@
   "hologic.com": "2026-12-12",
   "gene.com": "2026-12-12",
   "dexcom.com": "2026-12-09",
-  "lilly.com": "2026-12-12",
+  "lilly.com": "2026-12-14",
   "gilead.com": "2026-12-12",
   "massgeneralbrigham.org": "2026-12-12",
   "hhmi.org": "2026-12-13",
@@ -57,5 +57,5 @@
   "bd.com": "2026-12-11"
  },
  "imaging_backfill": "2026-12-09",
- "last_run": "2026-12-13"
+ "last_run": "2026-12-14"
 }
