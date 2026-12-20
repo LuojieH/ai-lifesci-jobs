@@ -4,7 +4,7 @@
  ],
  "tracking_since": "2026-12-09",
  "domain_seen": {
-  "roche.com": "2026-12-19",
+  "roche.com": "2026-12-20",
   "gehealthcare.com": "2026-12-09",
   "merck.com": "2026-12-18",
   "hologic.com": "2026-12-19",
@@ -21,7 +21,7 @@
   "bms.com": "2026-12-19",
   "amgen.com": "2026-12-18",
   "tempus.com": "2026-12-15",
-  "sanofi.com": "2026-12-17",
+  "sanofi.com": "2026-12-20",
   "pfizer.com": "2026-12-17",
   "gsk.com": "2026-12-17",
   "astrazeneca.com": "2026-12-19",
@@ -60,5 +60,5 @@
   "mskcc.org": "2026-12-19"
  },
  "imaging_backfill": "2026-12-09",
- "last_run": "2026-12-19"
+ "last_run": "2026-12-20"
 }
