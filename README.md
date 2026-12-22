@@ -75,6 +75,10 @@ on Apify instead. It collects postings from company career sites (Workday and Ph
   the feed goes quiet).
 - Big tech (`"feed_query": "health"`: Microsoft, NVIDIA) gets its own small run that searches health and
   life-science titles (cap 30), since their AI postings are mostly not health-related and every job is billed.
+- Reposts: `data/req_history.json` remembers every requisition (company + requisition number from the job URL).
+  A repost of the same requisition keeps its original first-seen date and shows a "Reposted · first seen …" tag.
+- "Applied" checkboxes on the site are saved in your browser only (localStorage), keyed by company + requisition, so a
+  repost of a job you applied to shows as applied. "Hide applied" filters them out.
 - When a posting states no years of experience, the feed's own estimate is used and shown as "~0–2 yrs (est.)".
 
 ### Direct Workday scraping

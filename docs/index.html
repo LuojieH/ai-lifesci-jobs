@@ -64,6 +64,11 @@
   .tag.Intern, .tag.Postdoc { background: var(--intern-soft); color: var(--intern); }
   .tag.exp { background: var(--accent-soft); color: var(--accent); cursor: help; }
   .tag.exp.est { background: transparent; border: 1px dashed var(--accent); }
+  .tag.repost { background: transparent; border: 1px solid var(--line); cursor: help; }
+  .applied { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; font-size: .8rem; color: var(--muted); cursor: pointer; user-select: none; }
+  .applied input { width: 15px; height: 15px; accent-color: var(--accent); cursor: pointer; }
+  .job.is-applied { opacity: .55; }
+  .job.is-applied .applied { color: var(--accent); font-weight: 600; }
   .empty { text-align: center; color: var(--muted); padding: 48px 0; }
   footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
   footer a { color: var(--accent); }
@@ -107,6 +112,7 @@
       <button class="toggle" data-tag="Postdoc" aria-pressed="false">Postdocs</button>
       <button class="toggle" data-tag="Remote" aria-pressed="false">Remote</button>
       <button class="toggle" data-tag="new" aria-pressed="false">New this week</button>
+      <button class="toggle" data-tag="hideapplied" aria-pressed="false" title="Jobs you've ticked as Applied (saved in this browser)">Hide applied</button>
       <span class="spacer"></span>
       <select id="sort" style="flex:0 0 auto">
         <option value="date">Newest first</option>
@@ -136,6 +142,14 @@ const EXP = {
   none: j => j.exp_years == null,
 };
 let DATA = { jobs: [] };
+// Jobs ticked as applied, saved in this browser only. Keyed by company + requisition number, so a repost of a
+// requisition you already applied to shows as applied too.
+const APPLIED_KEY = "applied-v1";
+let applied = {};
+try { applied = JSON.parse(localStorage.getItem(APPLIED_KEY) || "{}") || {}; } catch (e) { applied = {}; }
+const saveApplied = () => { try { localStorage.setItem(APPLIED_KEY, JSON.stringify(applied)); } catch (e) {} };
+const jkey = j => j.key || j.id;
+const fmtDay = d => new Date(d + "T00:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" });
 const today = new Date();
 const daysAgo = d => d ? Math.floor((today - new Date(d + "T00:00:00")) / 864e5) : Infinity;
 const isNew = j => daysAgo(j.first_seen) <= 7 && daysAgo(j.posted) <= 14;
@@ -183,6 +197,7 @@ function render() {
     if (state.exp && !EXP[state.exp](j)) return false;
     if (state.days && daysAgo(j.posted || j.first_seen) > state.days) return false;
     for (const t of state.tags) {
+      if (t === "hideapplied") { if (applied[jkey(j)]) return false; continue; }
       if (t === "new" ? !isNew(j) : !j.tags.includes(t)) return false;
     }
     if (terms.length) {
@@ -195,7 +210,7 @@ function render() {
 
   $("#count").textContent = `${jobs.length} of ${DATA.jobs.length} jobs`;
   $("#list").innerHTML = jobs.length ? jobs.map(j => `
-    <li class="job">
+    <li class="job${applied[jkey(j)] ? " is-applied" : ""}">
       <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <span class="date" title="Posted ${esc(j.posted || "unknown")}">${rel(j.posted || j.first_seen)}</span>
       <div class="meta"><span class="co">${esc(j.company)}</span> · ${esc(j.location)}</div>
@@ -206,6 +221,8 @@ function render() {
           : `<span class="tag exp" title="${esc(j.exp_text)}">${j.exp_years === 0 ? "0 yrs OK" : j.exp_years + "+ yrs exp"}</span>`}
         <span class="tag">${esc(j.domain)}</span>
         ${j.tags.map(t => `<span class="tag ${esc(t)}">${t === "Intern" ? "Internship" : esc(t)}</span>`).join("")}
+        ${j.reposted_from ? `<span class="tag repost" title="Same requisition first seen on this site ${esc(j.reposted_from)}; current posting dated ${esc(j.posted || "")}">Reposted · first seen ${esc(fmtDay(j.reposted_from))}</span>` : ""}
+        <label class="applied" title="${applied[jkey(j)] ? "Marked applied " + esc(applied[jkey(j)]) : "Tick when you've applied (saved in this browser)"}"><input type="checkbox" data-key="${esc(jkey(j))}"${applied[jkey(j)] ? " checked" : ""}>${applied[jkey(j)] ? "Applied" : "Applied?"}</label>
       </div>
     </li>`).join("") : `<li class="empty">No jobs match these filters. Try widening the date range.</li>`;
   writeHash();
@@ -241,6 +258,13 @@ document.querySelectorAll(".toggle").forEach(b => b.addEventListener("click", ()
   state.tags.has(b.dataset.tag) ? state.tags.delete(b.dataset.tag) : state.tags.add(b.dataset.tag);
   syncControls(); render();
 }));
+
+$("#list").addEventListener("change", e => {
+  const k = e.target.dataset && e.target.dataset.key;
+  if (!k) return;
+  if (e.target.checked) applied[k] = new Date().toISOString().slice(0, 10); else delete applied[k];
+  saveApplied(); render();
+});
 
 fetch("jobs.json", { cache: "no-cache" }).then(r => r.json()).then(init)
   .catch(() => { $("#list").innerHTML = '<li class="empty">Could not load jobs.json. If opening locally, run <code>python3 -m http.server -d docs</code>.</li>'; });

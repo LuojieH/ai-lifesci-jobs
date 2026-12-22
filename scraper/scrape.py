@@ -156,6 +156,10 @@ def is_us(locations, countries, us_default):
 RUN_DEADLINE = time.monotonic() + float(os.environ.get("SCRAPE_MINUTES", "40")) * 60
 COMPANY_MINUTES = 12  # so one stubborn company can't hold the Workday queue for the whole run
 STATE = ROOT / "data" / "scrape_state.json"  # when each Workday company was last fully scraped
+# Every requisition the site has listed: first seen, first/last posting date. Lets a repost of the same requisition
+# keep its original first-seen date and get a "Reposted" tag instead of looking brand new.
+REQ_HISTORY = ROOT / "data" / "req_history.json"
+REPOST_DAYS = 3  # posting date moved forward by at least this much = reposted
 _local = threading.local()
 
 
@@ -864,6 +868,38 @@ def req_id(url):
     return m[-1].upper().replace("R-", "R") if m else None
 
 
+def job_key(job, group):
+    """Stable key for a posting across reposts: company (or dedupe group) + requisition number, else the job id."""
+    r = req_id(job["url"])
+    return f"{group.get(job['company'], job['company'])}|{r}" if r else job["id"]
+
+
+def apply_req_history(jobs, hist, group, today):
+    """Tag reposts and keep each requisition's original first-seen date. Updates hist in place."""
+    for j in jobs:
+        key = job_key(j, group)
+        j["key"] = key
+        if "|" not in key:
+            continue
+        h = hist.get(key)
+        if h:
+            first_posted = h.get("first_posted")
+            # Old Workday records (wd-) are no longer refreshed and their dates were sometimes estimated from
+            # "Posted 30+ Days Ago", so they can't show a repost.
+            if not j["id"].startswith("wd-") and j.get("posted") and first_posted and (
+                    datetime.strptime(j["posted"], "%Y-%m-%d") - datetime.strptime(first_posted, "%Y-%m-%d")).days >= REPOST_DAYS:
+                j["reposted_from"] = h["first_seen"]
+            j["first_seen"] = min(j["first_seen"], h["first_seen"])
+        else:
+            h = hist[key] = {"first_seen": j["first_seen"], "first_posted": j.get("posted")}
+        if j.get("posted"):
+            h["first_posted"] = min(filter(None, [h.get("first_posted"), j["posted"]]))
+            h["last_posted"] = max(filter(None, [h.get("last_posted"), j["posted"]]))
+        h["first_seen"] = min(h["first_seen"], j["first_seen"])
+        h["last_seen"] = today
+        h["title"] = j["title"]
+
+
 def same_posting(a, b):
     """Same company group and title, and the requisition numbers agree (or one is unknown)."""
     ra, rb = req_id(a["url"]), req_id(b["url"])
@@ -1010,6 +1046,13 @@ def main():
         else:
             best.setdefault(k, []).append(j)
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
+    req_hist = {}
+    if REQ_HISTORY.exists():
+        try:
+            req_hist = json.loads(REQ_HISTORY.read_text())
+        except Exception:
+            pass
+    apply_req_history(jobs, req_hist, group, today)
 
     # Coverage report for the manual-check page: feed companies with no results lately (maybe a wrong domain,
     # or just no AI openings), and days the daily run hit its cap.
@@ -1051,6 +1094,7 @@ def main():
         STATE.write_text(json.dumps(dict(sorted(state.items())), indent=0))
         if feed:
             APIFY_STATE.write_text(json.dumps(apify_state, indent=1))
+        REQ_HISTORY.write_text(json.dumps(dict(sorted(req_hist.items())), indent=0, ensure_ascii=False))
 
     # Forget cached Workday postings that haven't shown up in a month (closed or renamed).
     month_ago = datetime.fromtimestamp(time.time() - 30 * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
