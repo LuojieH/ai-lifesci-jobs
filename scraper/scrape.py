@@ -837,7 +837,7 @@ def apify_jobs(companies, token, state, today, backfill=None):
                 continue
             # The same posting often appears twice (Workday board and the company's Phenom site, or under both
             # gene.com and roche.com): keep one, preferring the Workday copy, then the company listed first.
-            key = (c.get("dedupe_group") or c["name"], norm_title(rec["title"]))
+            key = (c.get("dedupe_group") or c["name"], norm_title(rec["title"]), req_id(rec["url"]))
             rank = (it.get("source") != "workday", order[id(c)])
             if key in seen and seen[key][1] <= rank:
                 continue
@@ -851,6 +851,23 @@ def apify_jobs(companies, token, state, today, backfill=None):
 
 def norm_title(t):
     return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+
+
+# Requisition number in a posting URL: Workday "..._4965295-2" / "..._R-113768" / "..._202612-131352-1", Phenom
+# ".../job/202610-127660/..." or ".../job/R4047419/...". The same number appears in a company's Workday and Phenom
+# copies of one posting, while two openings that merely share a title have different numbers.
+_REQ = re.compile(r"(R-?\d{4,}|\d{6}-\d{6}|\d{5,})", re.I)
+
+
+def req_id(url):
+    m = _REQ.findall(url or "")
+    return m[-1].upper().replace("R-", "R") if m else None
+
+
+def same_posting(a, b):
+    """Same company group and title, and the requisition numbers agree (or one is unknown)."""
+    ra, rb = req_id(a["url"]), req_id(b["url"])
+    return ra is None or rb is None or ra == rb
 
 
 def main():
@@ -969,7 +986,7 @@ def main():
             prev_by_title.setdefault((group.get(j["company"], j["company"]), norm_title(j["title"])), []).append(j)
     replaced = set()
     for j in feed_jobs:
-        olds = prev_by_title.get((group[j["company"]], norm_title(j["title"])), [])
+        olds = [o for o in prev_by_title.get((group[j["company"]], norm_title(j["title"])), []) if same_posting(o, j)]
         j["first_seen"] = min([o["first_seen"] for o in olds] + [(previous.get(j["id"]) or {}).get("first_seen") or today])
         j["last_seen"] = today
         replaced |= {o["id"] for o in olds}
@@ -988,10 +1005,10 @@ def main():
         if g == j["company"]:
             continue
         k = (g, norm_title(j["title"]))
-        if k in best:
+        if any(same_posting(b, j) for b in best.get(k, [])):
             del uniq[j["id"]]
         else:
-            best[k] = j
+            best.setdefault(k, []).append(j)
     jobs = sorted(uniq.values(), key=lambda j: (j["posted"] or j["first_seen"], j["first_seen"]), reverse=True)
 
     # Coverage report for the manual-check page: feed companies with no results lately (maybe a wrong domain,

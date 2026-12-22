@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22T15:07Z",
- "count": 794,
+ "count": 803,
  "companies": [
   "10x Genomics",
   "AbbVie",
@@ -2211,6 +2211,20 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "fj-2519699270",
+   "title": "Senior Machine Learning Research Scientist",
+   "company": "Pfizer",
+   "domain": "Pharma",
+   "location": "San Diego, California, United States · Groton, Connecticut, United States · Cambridge, Massachusetts, United States · New York, New York, United States · Pearl River, New York, United States · Bothell, Washington, United States",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Washington--Bothell/Senior-Machine-Learning-Research-Scientist_4967518-1",
+   "posted": "2026-12-15",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…ferred A Master's degree with 2+ years of relevant industry or research experience",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "sf-1450988900",
    "title": "Senior Program Director, Digital Transformation & AI Strategy",
    "company": "Boston Scientific",
@@ -2505,6 +2519,24 @@
    "tags": [],
    "exp_years": 5,
    "exp_text": "…ars of experience or PhD with 5 years of experience in Statistics, Data Sciences, Real-World Data Sciences,",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "fj-2518578549",
+   "title": "2027 Summer Intern - AI Biology & Translation (AIBT)",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130835-1",
+   "posted": "2026-12-14",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
   },
@@ -3499,6 +3531,60 @@
    "last_seen": "2026-12-11"
   },
   {
+   "id": "fj-2513257647",
+   "title": "2027 Summer Co op Process and CMC Data Science Waltham MA",
+   "company": "Sanofi",
+   "domain": "Pharma",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2513936916",
+   "title": "2027 Summer Intern - Computational Biology & Medicine (CBM) Immunology",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine--CBM--Immunology_202611-129665",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fj-2512931030",
+   "title": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+   "company": "Roche",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-131178",
+   "posted": "2026-12-10",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "0–2",
+   "exp_est": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
    "id": "ph-R18669",
    "title": "Senior Manager, Applied AI & Automation Engineering – A Role Combining Hands-on Coding and Project Management",
    "company": "Genmab",
@@ -3826,6 +3912,20 @@
    "tags": [],
    "exp_years": 12,
    "exp_text": "…D, MD, MS, or MBA preferred). 12+ years of professional experience in biotech, pharma, or life sciences R&D, i",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "id": "fj-2510812861",
+   "title": "Computational Statistician (R2-R4)",
+   "company": "Eli Lilly",
+   "domain": "Pharma",
+   "location": "Indianapolis, Indiana, United States",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Computational-Statistician--R2-R4-_R-116903",
+   "posted": "2026-12-09",
+   "tags": [],
+   "exp_years": 1,
+   "exp_text": "…or related a STEM field, and 1 year of academic or employment experience with implementing statistical ana",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
@@ -5129,6 +5229,20 @@
    "last_seen": "2026-12-09"
   },
   {
+   "id": "fj-2503454580",
+   "title": "Sr. Bioinformatics Scientist",
+   "company": "Illumina",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Diego, California, United States",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Sr-Bioinformatics-Scientist_44070-JOB",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…pically requires a minimum of 5 years of related experience with a Bachelor’s degree",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-09"
+  },
+  {
    "id": "fj-2503705245",
    "title": "Agentic AI Senior Staff Engineer",
    "company": "Sanofi",
@@ -5181,6 +5295,20 @@
    "tags": [],
    "exp_years": 8,
    "exp_text": "…iel, or equivalent experience 8 years of experience in data engineering, specializing in complex challenges",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2504232007",
+   "title": "Principal Scientist, Computational Biology",
+   "company": "Bristol Myers Squibb",
+   "domain": "Pharma",
+   "location": "Stafford County, Virginia, United States",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Principal-Scientist--Computational-Biology_R1603662",
+   "posted": "2026-12-04",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…other related discipline and 5+ years of post-graduate experience",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-09"
   },
@@ -5722,6 +5850,25 @@
    "exp_text": "…hnical/scientific field. * 4+ years of experience developing production-grade algorithms, analytical",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09"
+  },
+  {
+   "id": "fj-2499730025",
+   "title": "PhD Co-op, Spatial and Multimodal Biomarker AI",
+   "company": "Bristol Myers Squibb",
+   "domain": "Pharma",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609074",
+   "posted": "2026-12-02",
+   "tags": [
+    "Imaging",
+    "Intern"
+   ],
+   "exp_years": 0,
+   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "exp_range": "0–2",
+   "exp_est": true
   },
   {
    "id": "gh-5498624008",
