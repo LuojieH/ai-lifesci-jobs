@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:06Z",
- "count": 825,
+ "updated": "2027-01-01T15:06Z",
+ "count": 821,
  "companies": [
   "10x Genomics",
   "AbbVie",
@@ -232,6 +232,18 @@
     "last": "2026-12-09"
    },
    {
+    "company": "Labcorp",
+    "sector": "Genomics / Diagnostics",
+    "careers": "https://labcorp.wd1.myworkdayjobs.com/External",
+    "last": "2026-12-17"
+   },
+   {
+    "company": "Agilent",
+    "sector": "Life Science Tools",
+    "careers": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
+    "last": "2026-12-17"
+   },
+   {
     "company": "Verily",
     "sector": "Bio Software / Data",
     "careers": "https://verily.wd1.myworkdayjobs.com/Verily_Careers",
@@ -298,6 +310,12 @@
     "last": "2026-12-09"
    },
    {
+    "company": "Boehringer Ingelheim",
+    "sector": "Pharma",
+    "careers": "https://www.boehringer-ingelheim.com/us/careers",
+    "last": "2026-12-17"
+   },
+   {
     "company": "Teva",
     "sector": "Pharma",
     "careers": "https://www.careers.teva/careers",
@@ -326,6 +344,22 @@
  },
  "jobs": [
   {
+   "id": "sf-1447870000",
+   "title": "Enterprise AI Standards Program Lead",
+   "company": "Boston Scientific",
+   "domain": "MedTech",
+   "location": "Marlborough, MA, US, 01752",
+   "url": "https://jobs.bostonscientific.com/job/Marlborough-Enterprise-AI-Standards-Program-Lead-MA-01752/1447870000/",
+   "posted": "2027-01-01",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…al experience. Minimum of 5 years' experience in AI governance, technology governance, program management",
+   "first_seen": "2026-11-05",
+   "last_seen": "2027-01-01",
+   "key": "Boston Scientific|1447870000",
+   "reposted_from": "2026-11-05"
+  },
+  {
    "id": "gh-6309965004",
    "title": "Scientific Data Engineer",
    "company": "NewLimit",
@@ -337,7 +371,7 @@
    "exp_years": 2,
    "exp_text": "…le rely on. We expect roughly 2+ years of relevant experience and welcome equivalent work in a research or re",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "NewLimit|6309965004"
   },
   {
@@ -411,7 +445,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6294451004"
   },
   {
@@ -480,7 +514,7 @@
    "exp_years": 1,
    "exp_text": "…ering, or a related field - 1+ years of professional experience in software engineering or a similar role",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-faeeff7f-b1f9-4db2-93ff-99da570f85b0"
   },
   {
@@ -497,7 +531,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|103702612528",
    "reposted_from": "2026-11-24"
   },
@@ -513,7 +547,7 @@
    "exp_years": 4,
    "exp_text": "…ering, or a related field - 4+ years of professional software development experience or a similar role",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Commure|61965",
    "reposted_from": "2026-10-23"
   },
@@ -552,6 +586,24 @@
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
    "key": "GSK|450982"
+  },
+  {
+   "id": "fj-2545573288",
+   "title": "Director, Data Science (Translational PK/PD)",
+   "company": "Merck (MSD)",
+   "domain": "Pharma",
+   "location": "South San Francisco, California, United States · Boston, Massachusetts, United States · Upper Gwynedd Township, Pennsylvania, United States",
+   "url": "https://jobs.merck.com/us/en/job/R432080/Director-Data-Science-Translational-PK-PD",
+   "posted": "2026-12-26",
+   "tags": [],
+   "exp_years": 10,
+   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
+   "exp_range": "10+",
+   "exp_est": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2027-01-01",
+   "key": "Merck (MSD)|R432080",
+   "reposted_from": "2026-12-18"
   },
   {
    "id": "fj-2544427412",
@@ -671,7 +723,7 @@
    "exp_years": 3,
    "exp_text": "…earch experience, or PhD with 3+ years of experience",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Iambic Therapeutics|2503622"
   },
   {
@@ -688,7 +740,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|104999079312"
   },
   {
@@ -852,7 +904,7 @@
    "exp_years": 5,
    "exp_text": "…mance. What You’ll Bring - 5+ years of experience in building and deploying machine learning models in pro",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|88056",
    "reposted_from": "2026-10-23"
   },
@@ -1091,7 +1143,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4562631009"
   },
   {
@@ -1222,7 +1274,7 @@
    "exp_years": 1,
    "exp_text": "…engineering experience<br/>- 1+ years of developing and operating large-scale data structures for business i",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10634516"
   },
   {
@@ -1237,7 +1289,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5345085008"
   },
   {
@@ -1528,7 +1580,7 @@
    "exp_years": 25,
    "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genmab|R19059"
   },
   {
@@ -1624,7 +1676,7 @@
    "exp_years": 3,
    "exp_text": "…Candidates with a PhD and 3+ years of relevant post-PhD experience may be considered at the Senior level",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "lv-5d735e31-a713-495d-94e6-2d48ea864b5f"
   },
   {
@@ -1639,7 +1691,7 @@
    "exp_years": 5,
    "exp_text": "…Required Qualifications 5+ years of experience developing software supporting machine learning, scienti",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "lv-df5d3187-c23d-44de-9cb6-8d44de04c560"
   },
   {
@@ -1654,7 +1706,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Apple (Health)|200701684"
   },
   {
@@ -1671,7 +1723,7 @@
    "exp_years": 11,
    "exp_text": "…or applied mathematics. 11+ years post-PhD experience applying computational techniques for biological d",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Freenome|8972952002"
   },
   {
@@ -1686,7 +1738,7 @@
    "exp_years": 8,
    "exp_text": "…ter's or PhD preferred. 8-12 years of relevant software engineering experience with demonstrated Staff-le",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "GRAIL|25201"
   },
   {
@@ -1701,7 +1753,7 @@
    "exp_years": 5,
    "exp_text": "…ty. WHAT YOU’LL BRING - 5+ years in growth, product, or general management, including leading growth fo",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|7534183"
   },
   {
@@ -1859,7 +1911,7 @@
    "exp_years": 5,
    "exp_text": "…ifications - Proven Tenure: 5+ years of professional software engineering experience building production sy",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-4a51fc33-8153-408e-aa48-05fef4afd7b2"
   },
   {
@@ -1876,7 +1928,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Element Biosciences|6293625004"
   },
   {
@@ -1925,7 +1977,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|882151",
    "reposted_from": "2026-10-23"
   },
@@ -1960,25 +2012,8 @@
    "exp_years": 25,
    "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genmab|R19038"
-  },
-  {
-   "id": "ph-R19037",
-   "title": "Computational Biology & Genomic Operations Intern",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R19037",
-   "posted": "2026-12-17",
-   "tags": [
-    "Intern"
-   ],
-   "exp_years": 25,
-   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
-   "key": "Genmab|R19037"
   },
   {
    "id": "gh-8991456002",
@@ -1992,7 +2027,7 @@
    "exp_years": 5,
    "exp_text": "…uencing portfolio decisions 5+ years’ experience managing a team of PhD-level scientists",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8991456002"
   },
   {
@@ -2007,7 +2042,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-9237ae3a-a25e-443b-b4f4-d40c40d6cb78"
   },
   {
@@ -2025,7 +2060,7 @@
    "exp_years": 25,
    "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genmab|R19041"
   },
   {
@@ -2093,23 +2128,6 @@
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "key": "Dexcom|R122476"
-  },
-  {
-   "id": "fj-2524392514",
-   "title": "Director, Data Science (Translational PK/PD)",
-   "company": "Merck (MSD)",
-   "domain": "Pharma",
-   "location": "South San Francisco, California, United States · Boston, Massachusetts, United States · Upper Gwynedd Township, Pennsylvania, United States",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---South-San-Francisco-Grand-Ave/Director--Data-Science--Translational-PK-PD-_R432080-1",
-   "posted": "2026-12-17",
-   "tags": [],
-   "exp_years": 10,
-   "exp_text": "Estimated by the job feed: 10+ years. The posting doesn't state years of experience in a sentence we could read.",
-   "exp_range": "10+",
-   "exp_est": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "key": "Merck (MSD)|R432080"
   },
   {
    "id": "fj-2523567310",
@@ -2243,7 +2261,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Boston Scientific|1451609900",
    "reposted_from": "2026-11-18"
   },
@@ -2259,7 +2277,7 @@
    "exp_years": 6,
    "exp_text": "…with 8+ years, Master’s with 6+ years experience or PhD in Data sciences or a related field",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|102797744944",
    "reposted_from": "2026-11-03"
   },
@@ -2275,7 +2293,7 @@
    "exp_years": 3,
    "exp_text": "…engineering or data science 3+ years experience related to data analytics and reporting",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Boston Scientific|1459175300"
   },
   {
@@ -2290,7 +2308,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5512426008"
   },
   {
@@ -2797,7 +2815,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|104324770304",
    "reposted_from": "2026-12-08"
   },
@@ -2813,7 +2831,7 @@
    "exp_years": 10,
    "exp_text": "…chnical field. Minimum of 10 years' experience in professional software engineering, including significant",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Boston Scientific|1451625600",
    "reposted_from": "2026-11-18"
   },
@@ -2888,21 +2906,6 @@
    "reposted_from": "2026-10-21"
   },
   {
-   "id": "ph-R18955",
-   "title": "Director, AI GxP, Digital Quality",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Princeton, New Jersey, United States of America · Copenhagen, Capital, Denmark",
-   "url": "https://careers.genmab.com/global/en/job/R18955",
-   "posted": "2026-12-15",
-   "tags": [],
-   "exp_years": 3,
-   "exp_text": "…tions and supplier audits. 3+ years leading people or matrix teams and influencing senior stakeholders acr",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
-   "key": "Genmab|R18955"
-  },
-  {
    "id": "ab-3c6c6e91-8ff6-49b7-8c16-a752f5a10495",
    "title": "Strategic AI Partnerships",
    "company": "Benchling",
@@ -2914,8 +2917,23 @@
    "exp_years": 7,
    "exp_text": "…sciences QUALIFICATIONS - 7+ years of experience in product, partnerships, business development, corporat",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Benchling|10495"
+  },
+  {
+   "id": "ph-R18955",
+   "title": "Director, AI GxP, Digital Quality",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America · Copenhagen, Capital, Denmark",
+   "url": "https://careers.genmab.com/global/en/job/R18955",
+   "posted": "2026-12-15",
+   "tags": [],
+   "exp_years": 3,
+   "exp_text": "…tions and supplier audits. 3+ years leading people or matrix teams and influencing senior stakeholders acr",
+   "first_seen": "2026-12-16",
+   "last_seen": "2027-01-01",
+   "key": "Genmab|R18955"
   },
   {
    "id": "ph-R18979",
@@ -2931,7 +2949,7 @@
    "exp_years": 25,
    "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genmab|R18979"
   },
   {
@@ -3244,7 +3262,7 @@
    "exp_years": 5,
    "exp_text": "…chnical field. Minimum of 5 years' experience in solution architecture, software architecture or AI/ML en",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Boston Scientific|1417644200",
    "reposted_from": "2026-10-23"
   },
@@ -3260,7 +3278,7 @@
    "exp_years": 5,
    "exp_text": "…technical communication, and 5+ years biotech or pharma experience in late discovery or clinical development",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Recursion|8477840"
   },
   {
@@ -3491,7 +3509,7 @@
    "exp_years": 10,
    "exp_text": "…alifications & Experience 10+ years of experience in enterprise technology operations, digital workplace,",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genmab|R18794"
   },
   {
@@ -3506,7 +3524,7 @@
    "exp_years": 5,
    "exp_text": "…in this role if you: - Have 5+ years of relevant experience in security architecture, technical consulting,",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|978558"
   },
   {
@@ -3521,7 +3539,7 @@
    "exp_years": 0,
    "exp_text": "…healthcare, or operations - 0-2 years' working experience",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-4b19b1ec-a7ee-43ba-9882-f75bed884b62"
   },
   {
@@ -3669,7 +3687,7 @@
    "exp_years": 3,
    "exp_text": "…another physical science with 3+ years of experience or commensurate degree and job experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Iambic Therapeutics|32600",
    "reposted_from": "2026-10-21"
   },
@@ -3687,7 +3705,7 @@
    "exp_years": 5,
    "exp_text": "…hnical & coding proficiency: 5+ years of experience coding in Python, with comfort operating at the command",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Noetik|4512849009"
   },
   {
@@ -3704,7 +3722,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Truveta|6290567004"
   },
   {
@@ -3721,7 +3739,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8233125003"
   },
   {
@@ -3736,7 +3754,7 @@
    "exp_years": 4,
    "exp_text": "…ated quantitative field, plus 4 years of experience in applied data science within life sciences, pharmaceut",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|104489014208"
   },
   {
@@ -4135,21 +4153,6 @@
    "reposted_from": "2026-10-21"
   },
   {
-   "id": "ph-R18669",
-   "title": "Senior Manager, Applied AI & Automation Engineering – A Role Combining Hands-on Coding and Project Management",
-   "company": "Genmab",
-   "domain": "Pharma",
-   "location": "Copenhagen, Capital, Denmark · Princeton, New Jersey, United States of America",
-   "url": "https://careers.genmab.com/global/en/job/R18669",
-   "posted": "2026-12-10",
-   "tags": [],
-   "exp_years": 5,
-   "exp_text": "…Requirements Minimum 5 years experience building and implementing software, automation, or AI/ML so",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
-   "key": "Genmab|R18669"
-  },
-  {
    "id": "ab-fdd0379c-fd5a-4222-99ca-3fe827285c15",
    "title": "Staff Software Engineer, Agentic Platform",
    "company": "Overjet",
@@ -4163,7 +4166,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Overjet|827285"
   },
   {
@@ -4178,7 +4181,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|8119229"
   },
   {
@@ -4193,7 +4196,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-402b4466-0318-4e4e-ae0e-16c12dc4d982"
   },
   {
@@ -4208,7 +4211,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|92427"
   },
   {
@@ -4223,7 +4226,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-b8e2e1ba-90b6-4d59-a145-69a3f9f6808a"
   },
   {
@@ -4238,7 +4241,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-537d8432-d351-4bc8-9243-d9c7a47e707c"
   },
   {
@@ -4253,7 +4256,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-fd8dadd2-64c9-4465-8868-dc32cdc8271d"
   },
   {
@@ -4268,7 +4271,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|09018"
   },
   {
@@ -4283,7 +4286,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|14581"
   },
   {
@@ -4586,6 +4589,21 @@
    "key": "Roche/Genentech|202612-131178"
   },
   {
+   "id": "ph-R18669",
+   "title": "Senior Manager, Applied AI & Automation Engineering – A Role Combining Hands-on Coding and Project Management",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Copenhagen, Capital, Denmark · Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18669",
+   "posted": "2026-12-10",
+   "tags": [],
+   "exp_years": 5,
+   "exp_text": "…Requirements Minimum 5 years experience building and implementing software, automation, or AI/ML so",
+   "first_seen": "2026-12-10",
+   "last_seen": "2027-01-01",
+   "key": "Genmab|R18669"
+  },
+  {
    "id": "az-10625207",
    "title": "Senior Machine Learning and Computational Biologist, Healthtech",
    "company": "Amazon / AWS (Health & Life Sciences)",
@@ -4597,7 +4615,7 @@
    "exp_years": 3,
    "exp_text": "- 3+ years of building machine learning models for business application experienc",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10625207"
   },
   {
@@ -4612,7 +4630,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5506988008"
   },
   {
@@ -4696,7 +4714,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-3ed7e254-22e2-4cbb-89e3-ea299dc23b21"
   },
   {
@@ -4711,7 +4729,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4477310009"
   },
   {
@@ -5068,7 +5086,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|83323"
   },
   {
@@ -5646,7 +5664,7 @@
    "exp_years": 0,
    "exp_text": "…tional Biology, Physics) with 0-3 years of experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|6282855004"
   },
   {
@@ -5663,7 +5681,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Noetik|4470256009"
   },
   {
@@ -5678,7 +5696,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f"
   },
   {
@@ -5693,7 +5711,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-5b686c75-410b-4a3d-be8a-a3772ea70ca5"
   },
   {
@@ -6337,7 +6355,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Achira|498866"
   },
   {
@@ -6574,7 +6592,7 @@
    "exp_years": 5,
    "exp_text": "…titative field, with at least 5 years of relevant experience after the degree",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|104154241568"
   },
   {
@@ -6619,7 +6637,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|984559"
   },
   {
@@ -6634,7 +6652,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-445b8437-ce19-4344-8cd8-fafab39dda80"
   },
   {
@@ -6675,22 +6693,6 @@
    "exp_est": true,
    "key": "Labcorp|2638415",
    "reposted_from": "2026-11-19"
-  },
-  {
-   "id": "sf-1447870000",
-   "title": "Enterprise AI Standards Program Lead",
-   "company": "Boston Scientific",
-   "domain": "MedTech",
-   "location": "Marlborough, MA, US, 01752",
-   "url": "https://jobs.bostonscientific.com/job/Marlborough-Enterprise-AI-Standards-Program-Lead-MA-01752/1447870000/",
-   "posted": "2026-12-03",
-   "tags": [],
-   "exp_years": 5,
-   "exp_text": "…al experience. Minimum of 5 years' experience in AI governance, technology governance, program management",
-   "first_seen": "2026-11-05",
-   "last_seen": "2026-12-31",
-   "key": "Boston Scientific|1447870000",
-   "reposted_from": "2026-11-05"
   },
   {
    "id": "fj-2500778821",
@@ -6913,7 +6915,7 @@
    "exp_years": 3,
    "exp_text": "…research programs. Minimum 3 years of experience leading and developing research scientists and technical",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|104108977296"
   },
   {
@@ -6928,7 +6930,7 @@
    "exp_years": 6,
    "exp_text": "…good fit if you have: 6+ years of experience in Customer Success, Technical Account Management, or So",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5498624008"
   },
   {
@@ -7111,7 +7113,7 @@
    "exp_years": 2,
    "exp_text": "…ant scientific discipline. 2+ years hands-on academic/industry experience operating cryogenic electron mic",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "UCB|94799"
   },
   {
@@ -7156,7 +7158,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4505107009"
   },
   {
@@ -7173,7 +7175,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8967953002"
   },
   {
@@ -7191,7 +7193,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8967959002"
   },
   {
@@ -7208,7 +7210,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8967962002"
   },
   {
@@ -7223,7 +7225,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5495262008"
   },
   {
@@ -7637,7 +7639,7 @@
    "exp_years": 2,
    "exp_text": "…r a related field, plus about 2 to 4 years of post-PhD experience, or equivalent",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4477297009"
   },
   {
@@ -7652,7 +7654,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4477299009"
   },
   {
@@ -7667,7 +7669,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-f6252f64-3984-4c8b-a1fb-7fb156ec646c"
   },
   {
@@ -7714,7 +7716,7 @@
    "exp_years": 5,
    "exp_text": "…f AI. What You'll Bring: - 5+ years of experience in Revenue Operations, GTM/Business Systems, Sales or Cu",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-1bff8d14-d779-4e7b-9e11-01a57e0979c4"
   },
   {
@@ -7846,7 +7848,7 @@
    "exp_years": 7,
    "exp_text": "…ent experience considered). 7+ years in bioinformatics, including 3+ years leading scientists and working a",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6268558004"
   },
   {
@@ -7861,7 +7863,7 @@
    "exp_years": 7,
    "exp_text": "…ent experience considered). 7+ years in bioinformatics, including 3+ years leading scientists and working a",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6270547004"
   },
   {
@@ -7878,7 +7880,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arcadia Science|4521909009"
   },
   {
@@ -7893,7 +7895,7 @@
    "exp_years": 5,
    "exp_text": "…scientific qualification. 5+ years of pharmaceutical Medical Affairs experience in regional or global rol",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "UCB|94253"
   },
   {
@@ -7923,7 +7925,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5490502008"
   },
   {
@@ -8023,7 +8025,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4472546009"
   },
   {
@@ -8038,7 +8040,7 @@
    "exp_years": 10,
    "exp_text": "…ience, or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|103720307632"
   },
   {
@@ -8053,7 +8055,7 @@
    "exp_years": 5,
    "exp_text": "…duct Manager experience<br/>- 5+ years of technical (software development, network development, IT, other rel",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10611598"
   },
   {
@@ -8068,7 +8070,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|128838"
   },
   {
@@ -8083,7 +8085,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-aebf12fb-4c3e-44db-aed3-259c1c7d2ce7"
   },
   {
@@ -8098,7 +8100,7 @@
    "exp_years": 7,
    "exp_text": "…nd a bias to action. - Have 7+ years of experience in project management, with a focus on software deployme",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-b1289a98-b348-48bd-a1ac-c49a3a9beee1"
   },
   {
@@ -8177,7 +8179,7 @@
    "exp_years": 3,
    "exp_text": "…a related technical field. 3 years of experience in a technical leadership role leading project teams and",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Google / DeepMind (Health & Bio)|132412173463757510"
   },
   {
@@ -8268,7 +8270,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|83664948"
   },
   {
@@ -8285,7 +8287,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|8400682"
   },
   {
@@ -8300,7 +8302,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Benchling|04531"
   },
   {
@@ -8317,7 +8319,7 @@
    "exp_years": 4,
    "exp_text": "…or similar technical field. 4+ years related experience in Computer Vision, Image Analysis, Multi-modal Dee",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6263386004"
   },
   {
@@ -8364,7 +8366,7 @@
    "exp_years": 6,
    "exp_text": "- PhD, or Master's degree and 6+ years of applied research experience<br/>- Experience programming in Java, C",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10609976"
   },
   {
@@ -8446,7 +8448,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6266918004"
   },
   {
@@ -8463,7 +8465,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6266917004"
   },
   {
@@ -8478,7 +8480,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4215959009"
   },
   {
@@ -8549,6 +8551,23 @@
    "reposted_from": "2026-11-13"
   },
   {
+   "id": "ph-R18522",
+   "title": "Omnichannel AI Portfolio Management Intern",
+   "company": "Genmab",
+   "domain": "Pharma",
+   "location": "Princeton, New Jersey, United States of America",
+   "url": "https://careers.genmab.com/global/en/job/R18522",
+   "posted": "2026-11-17",
+   "tags": [
+    "Intern"
+   ],
+   "exp_years": 25,
+   "exp_text": "…ed antibody therapeutics. For 25 years, its hard-working, innovative and collaborative team has invented nex",
+   "first_seen": "2026-11-17",
+   "last_seen": "2027-01-01",
+   "key": "Genmab|R18522"
+  },
+  {
    "id": "ab-19598f60-fead-402a-b41e-b8bd9a2ff05d",
    "title": "Engineering Leader, GenAI",
    "company": "Abridge",
@@ -8560,7 +8579,7 @@
    "exp_years": 1,
    "exp_text": "…oday?” What You’ll Bring - 1–2+ years of experience managing or leading engineers, with a track record of bu",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|19598"
   },
   {
@@ -8638,7 +8657,7 @@
    "exp_years": 5,
    "exp_text": "…rning, or a related field - 5+ years industry experience with biomedical signal processing and machine lear",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-cc29fd7e-b3e5-4f74-af31-076cbb2d5093"
   },
   {
@@ -8653,7 +8672,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Generate:Biomedicines|4729921006"
   },
   {
@@ -8730,7 +8749,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|670494",
    "reposted_from": "2026-10-23"
   },
@@ -8763,7 +8782,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-d863f326-49c9-41fb-84bb-bb1ddb72ef12"
   },
   {
@@ -8780,7 +8799,7 @@
    "exp_years": 2,
    "exp_text": "…tomer-facing engineering. - 2+ years managing engineers, including hiring, performance management, and care",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-b4e5aa10-058a-4f3f-8163-897abc5b31b2"
   },
   {
@@ -8813,7 +8832,7 @@
    "exp_years": 5,
    "exp_text": "…rpreting data - Experience: 5+ years of product management in B2B SaaS or data-heavy products, ideally at a",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-aad8bd69-ade0-4b87-a5bd-a36d3dee936f"
   },
   {
@@ -8828,7 +8847,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5481980008"
   },
   {
@@ -8843,7 +8862,7 @@
    "exp_years": 5,
    "exp_text": "…formance, and craft. - Have 5+ years of experience building and shipping production software",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-cc1ea124-47ad-4b81-9e4e-0c69e525b62a"
   },
   {
@@ -8858,7 +8877,7 @@
    "exp_years": 5,
    "exp_text": "…tability. WHAT YOU BRING - 5+ years of product management experience, including end-to-end ownership of us",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|91807960"
   },
   {
@@ -8873,7 +8892,7 @@
    "exp_years": 7,
    "exp_text": "…rm bets. WHAT YOU BRING - 7+ years of product-management or closely related experience, including substan",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|16656",
    "reposted_from": "2026-10-23"
   },
@@ -8923,7 +8942,7 @@
    "exp_years": 1,
    "exp_text": "…er, Prefect, or similar). 1-2 years of practical background building with LLM frameworks (LangChain, LangG",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6255111004"
   },
   {
@@ -8938,7 +8957,7 @@
    "exp_years": 5,
    "exp_text": "…es. QUALIFICATIONS - 5+ years of product management experience building technical or platform produc",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-bafdc1eb-9742-4769-9d93-13f59d0af75d"
   },
   {
@@ -8968,7 +8987,7 @@
    "exp_years": 10,
    "exp_text": "…can use. WHAT YOU HAVE - 10+ years of professional software development experience building and operating",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-1aecff61-dbce-4ad1-9f95-a1c369de340d"
   },
   {
@@ -8983,7 +9002,7 @@
    "exp_years": 5,
    "exp_text": "…can use. WHAT YOU HAVE - 5+ years of professional software development experience building and operating",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Commure|89199"
   },
   {
@@ -9064,7 +9083,7 @@
    "exp_years": 1,
    "exp_text": "…usions from noisy results - 1+ years of post-grad experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-bfaa5763-233c-46a8-87bf-0df3cb462f58"
   },
   {
@@ -9160,7 +9179,7 @@
    "exp_years": 1,
    "exp_text": "…a relevant research area and 1+ years work experience",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4455701009"
   },
   {
@@ -9175,7 +9194,7 @@
    "exp_years": 2,
    "exp_text": "…elated quantitative field and two years of industry experience",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4462270009"
   },
   {
@@ -9190,7 +9209,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4472554009"
   },
   {
@@ -9205,7 +9224,7 @@
    "exp_years": 8,
    "exp_text": "…t. About you: - You have 8+ years building production data systems (5+ for Senior), and you've owned a d",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-477de901-d839-4bbd-b32e-01eaaf093dd8"
   },
   {
@@ -9222,7 +9241,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6251442004"
   },
   {
@@ -9237,7 +9256,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6255037004"
   },
   {
@@ -9254,7 +9273,7 @@
    "exp_years": 6,
    "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6250768004"
   },
   {
@@ -9269,7 +9288,7 @@
    "exp_years": 6,
    "exp_text": "…hrough work counts fully. 6+ years of hands-on experience in machine learning and data analysis on biolog",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6254068004"
   },
   {
@@ -9286,7 +9305,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genesis Therapeutics|706343"
   },
   {
@@ -9301,7 +9320,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4465079009"
   },
   {
@@ -10171,7 +10190,7 @@
    "exp_years": 5,
    "exp_text": "…e field; PhD preferred. Five or more years of experience in scientific data analysis, including at least three ye",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "lv-b3c6cee2-e931-49b7-b18c-be3e06a0ac29"
   },
   {
@@ -10186,7 +10205,7 @@
    "exp_years": 7,
    "exp_text": "…ng QUALIFICATIONS: 7+ years of experience in data science in biotechnology, life sciences, or oper",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6239189004"
   },
   {
@@ -10201,7 +10220,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|4892367"
   },
   {
@@ -10216,7 +10235,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-218c0b55-53bd-4df6-805d-321a8c2e7db7"
   },
   {
@@ -10263,7 +10282,7 @@
    "exp_years": 4,
    "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6233380004"
   },
   {
@@ -10278,7 +10297,7 @@
    "exp_years": 4,
    "exp_text": "…ated quantitative field, with 4 to 8+ years of post-PhD experience",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6236212004"
   },
   {
@@ -10293,7 +10312,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Benchling|74767"
   },
   {
@@ -10323,7 +10342,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Apple (Health)|200662966",
    "reposted_from": "2026-10-23"
   },
@@ -10339,7 +10358,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Apple (Health)|200659977",
    "reposted_from": "2026-10-23"
   },
@@ -10373,7 +10392,7 @@
    "exp_years": 2,
    "exp_text": "…related quantitative field. 2-3+ years of industry experience (for Sr",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Freenome|8920182002"
   },
   {
@@ -10388,7 +10407,7 @@
    "exp_years": 4,
    "exp_text": "…is on cancer epi/genomics and 4 to 8+ years of experience post-PhD",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6250248004"
   },
   {
@@ -10405,7 +10424,7 @@
    "exp_years": 4,
    "exp_text": "…is on cancer epi/genomics and 4 to 8+ years of experience post-PhD",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6239427004"
   },
   {
@@ -10420,7 +10439,7 @@
    "exp_years": 6,
    "exp_text": "…ou should have: At least six years of infrastructure, platform, or SRE experience",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8042252003"
   },
   {
@@ -10486,7 +10505,7 @@
    "exp_years": 3,
    "exp_text": "…r a related field. At least three years of research experience and demonstrated impact in experimental molecul",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|8351080"
   },
   {
@@ -10501,7 +10520,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5471361008"
   },
   {
@@ -10536,7 +10555,7 @@
    "exp_years": 5,
    "exp_text": "…rning, or a related field, or 5+ years of equivalent applied ML research experience",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "insitro|064637"
   },
   {
@@ -10551,7 +10570,7 @@
    "exp_years": 12,
    "exp_text": "…What You'll Bring 12+ years of experience building reliable, operable data systems at petabyte sca",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|7793394"
   },
   {
@@ -10583,7 +10602,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "UCB|94553"
   },
   {
@@ -10598,7 +10617,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Apple (Health)|200691732"
   },
   {
@@ -10613,7 +10632,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5467690008"
   },
   {
@@ -10645,7 +10664,7 @@
    "exp_years": 10,
    "exp_text": "…riting communication skills 10+ years of frontier AI research experience",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Recursion|8334716"
   },
   {
@@ -10660,7 +10679,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8086902003"
   },
   {
@@ -10675,7 +10694,7 @@
    "exp_years": 3,
    "exp_text": "…periodic DFT code At least three years of experience modeling surface reactivity, such as gas-surface interac",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8086074003"
   },
   {
@@ -10690,7 +10709,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of therapeutic antibody experience beyond the PhD",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5467092008"
   },
   {
@@ -10705,7 +10724,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of biologics process development experience beyond the PhD",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5467099008"
   },
   {
@@ -10720,7 +10739,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5467083008"
   },
   {
@@ -10758,21 +10777,6 @@
    "key": "Regeneron|R48148"
   },
   {
-   "id": "gh-6237859004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "domain": "Genomics / Diagnostics",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
-   "posted": "2026-10-28",
-   "tags": [],
-   "exp_years": 2,
-   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-31",
-   "key": "Natera|6237859004"
-  },
-  {
    "id": "gh-6230402004",
    "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
@@ -10786,8 +10790,23 @@
    "exp_years": 2,
    "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6230402004"
+  },
+  {
+   "id": "gh-6237859004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
+   "company": "Natera",
+   "domain": "Genomics / Diagnostics",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
+   "posted": "2026-10-28",
+   "tags": [],
+   "exp_years": 2,
+   "exp_text": "…h a Master's Degree. Minimal 2 years of relevant industry experience for candidates with a Doctorate degree",
+   "first_seen": "2026-10-29",
+   "last_seen": "2027-01-01",
+   "key": "Natera|6237859004"
   },
   {
    "id": "ab-b8d40cf3-3bde-4aec-a2a9-ded988ab128f",
@@ -10801,7 +10820,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-b8d40cf3-3bde-4aec-a2a9-ded988ab128f"
   },
   {
@@ -10848,7 +10867,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8045317003"
   },
   {
@@ -10863,7 +10882,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-8cfdd6c5-081e-4c10-9b43-effdc91cbda6"
   },
   {
@@ -10895,7 +10914,7 @@
    "exp_years": 4,
    "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-f6d8bdb1-75e5-4abe-94ea-285a7c2aa359"
   },
   {
@@ -10910,7 +10929,7 @@
    "exp_years": 4,
    "exp_text": "…erial discovery with at least 4+ years of experience delivering these solutions in industry or an equivalent",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "SandboxAQ (Bio & Medical)|8579117"
   },
   {
@@ -10925,7 +10944,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "SandboxAQ (Bio & Medical)|33383"
   },
   {
@@ -10940,23 +10959,8 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-2ecf82f8-6bab-48d5-b34a-e1c745b7fc60"
-  },
-  {
-   "id": "ph-94188",
-   "title": "AI and Data Literacy Lead (US)",
-   "company": "UCB",
-   "domain": "Pharma",
-   "location": "Atlanta, Georgia, United States",
-   "url": "https://careers.ucb.com/global/en/job/94188",
-   "posted": "2026-10-26",
-   "tags": [],
-   "exp_years": 6,
-   "exp_text": "…qualification is preferred. 6+ years of experience in data, analytics, digital transformation, learning, ch",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-12-31",
-   "key": "UCB|94188"
   },
   {
    "id": "gh-8282217",
@@ -10972,23 +10976,8 @@
    "exp_years": 2,
    "exp_text": "…iology, or related field with 2+ years biotech/commercial experience in the field of Genomics",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Twist Bioscience|8282217"
-  },
-  {
-   "id": "ph-94499",
-   "title": "Senior Manager, Go-to-Market Data Science",
-   "company": "UCB",
-   "domain": "Pharma",
-   "location": "Atlanta, Georgia, United States",
-   "url": "https://careers.ucb.com/global/en/job/94499",
-   "posted": "2026-10-26",
-   "tags": [],
-   "exp_years": 6,
-   "exp_text": "…ntitative area Minimum of 6-8+ years experience applying predictive modeling techniques such as ML, decisio",
-   "first_seen": "2026-10-27",
-   "last_seen": "2026-12-31",
-   "key": "UCB|94499"
   },
   {
    "id": "ab-b239a6b5-40f2-41fd-93e6-3b7ca2c7eac7",
@@ -11004,7 +10993,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-b239a6b5-40f2-41fd-93e6-3b7ca2c7eac7"
   },
   {
@@ -11019,7 +11008,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5461863008"
   },
   {
@@ -11066,7 +11055,7 @@
    "exp_years": 8,
    "exp_text": "…cience, or a related field 8+ years extensive experience in Digital Technology or IT leadership roles with",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "UCB|94411"
   },
   {
@@ -11081,7 +11070,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423488009"
   },
   {
@@ -11096,7 +11085,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423494009"
   },
   {
@@ -11111,7 +11100,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423496009"
   },
   {
@@ -11126,7 +11115,7 @@
    "exp_years": 3,
    "exp_text": "…ng discipline, with at least three years of industry experience following completion of the PhD, and a demonstr",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Generate:Biomedicines|4723326006"
   },
   {
@@ -11173,7 +11162,7 @@
    "exp_years": 10,
    "exp_text": "…related quantitative field. 10+ years of post-PhD experience in industry or academic research, including 5+",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6226991004"
   },
   {
@@ -11205,7 +11194,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423490009"
   },
   {
@@ -11220,7 +11209,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423492009"
   },
   {
@@ -11235,7 +11224,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4429015009"
   },
   {
@@ -11250,7 +11239,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423484009"
   },
   {
@@ -11267,7 +11256,7 @@
    "exp_years": 12,
    "exp_text": "…lution. Skills Needed 12+ years of experience in medical devices and/or regulated imaging products, wi",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6227786004"
   },
   {
@@ -11398,7 +11387,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10577588"
   },
   {
@@ -11413,7 +11402,7 @@
    "exp_years": 5,
    "exp_text": "…product. WHAT YOU BRING - 5+ years of product management experience, with meaningful time spent building",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Abridge|407579"
   },
   {
@@ -11447,7 +11436,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-ad8dd3de-8139-4385-8c5a-566a359e9be0"
   },
   {
@@ -11462,7 +11451,7 @@
    "exp_years": 6,
    "exp_text": "…ence, or Master’s degree with 6 years of relevant experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|6222681004"
   },
   {
@@ -11480,7 +11469,7 @@
    "exp_years": 5,
    "exp_text": "…Who We’re Looking For: - 5+ years relevant experience in data engineering",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Rad AI|728938"
   },
   {
@@ -11528,7 +11517,7 @@
    "exp_years": 1,
    "exp_text": "…in biology or medicine. 1+ years building deep learning models (we use PyTorch), in industry or in subs",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "lv-e69fa8b3-ecad-4f6a-b8b6-77d6542dfbe1"
   },
   {
@@ -11543,7 +11532,7 @@
    "exp_years": 2,
    "exp_text": "…Need to Succeed Minimum 2-3 years of hands-on post-training experience (SFT, RL methods such as DPO/PPO/",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4400744009"
   },
   {
@@ -11560,7 +11549,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Neuralink|8014659003"
   },
   {
@@ -11592,7 +11581,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|49075"
   },
   {
@@ -11607,7 +11596,7 @@
    "exp_years": 8,
    "exp_text": "…hitecture. What You Have - 8+ years of professional backend or infrastructure engineering experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-2b2ad41e-8946-4c69-b3ed-abdf54ca92cc"
   },
   {
@@ -11637,7 +11626,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4423500009"
   },
   {
@@ -11652,7 +11641,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8012015003"
   },
   {
@@ -11667,43 +11656,8 @@
    "exp_years": 6,
    "exp_text": "…+ years, Master’s degree with 6+ years, or Bachelor’s degree with 8+ years of relevant experience in bioinfo",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Twist Bioscience|8241320"
-  },
-  {
-   "id": "fj-2402549351",
-   "title": "2027 Co-op Imaging Sciences",
-   "company": "Regeneron",
-   "domain": "Pharma",
-   "location": "Tarrytown, Georgia, United States",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Co-op-Imaging-Sciences_R51083",
-   "posted": "2026-10-02",
-   "tags": [
-    "Imaging",
-    "Intern"
-   ],
-   "exp_years": 0,
-   "exp_text": "Estimated by the job feed: 0–2 years. The posting doesn't state years of experience in a sentence we could read.",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
-   "exp_range": "0–2",
-   "exp_est": true,
-   "key": "Regeneron|R51083"
-  },
-  {
-   "id": "wd-danaher-R1320340",
-   "title": "Principal Engineer, Algorithm - ECG",
-   "company": "Danaher",
-   "domain": "Life Science Tools",
-   "location": "Irvine, California, United States",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Irvine-California-United-States/Principal-Engineer--Algorithm---ECG_R1320340",
-   "posted": "2026-10-02",
-   "tags": [],
-   "exp_years": 12,
-   "exp_text": "…ering, or a related field. 12+ years of relevant experience in ECG algorithm development, signal processing",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
-   "key": "Danaher|R1320340"
   },
   {
    "id": "gh-4403714009",
@@ -11717,7 +11671,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4403714009"
   },
   {
@@ -11732,7 +11686,7 @@
    "exp_years": 3,
    "exp_text": "…lated field Between one and three years of production-level software development experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|8008663003"
   },
   {
@@ -11747,7 +11701,7 @@
    "exp_years": 6,
    "exp_text": "…scipline (or equivalent) with 6+ years relevant experience, or MS with 12+ years relevant experience, or BS w",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|101335793760"
   },
   {
@@ -11762,7 +11716,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-ef59b5ca-8c20-47c0-b44a-2bea5eb5017a"
   },
   {
@@ -11777,7 +11731,7 @@
    "exp_years": 8,
    "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|101300358672"
   },
   {
@@ -11792,7 +11746,7 @@
    "exp_years": 8,
    "exp_text": "…d technical/scientific field; 8+ years of progressively responsible experience in software product ownership,",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|101292861024"
   },
   {
@@ -11807,7 +11761,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5437172008"
   },
   {
@@ -11822,7 +11776,7 @@
    "exp_years": 3,
    "exp_text": "…CANDIDATE QUALIFICATIONS - 3–5 years of experience in data engineering, with a strong track record of build",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Tennr|98569937"
   },
   {
@@ -11839,7 +11793,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Bunkerhill Health|7705567"
   },
   {
@@ -11854,7 +11808,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-dd8bf1b0-be34-42ba-94f7-76e6ebe204f6"
   },
   {
@@ -11869,7 +11823,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-d7d1bd40-d9d5-466b-9d21-39b9b423db40"
   },
   {
@@ -11887,7 +11841,7 @@
    "exp_years": 7,
    "exp_text": "…/scientific field. You have 7+ years of experience in product management, with a track record of launching",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "PathAI|8807767002"
   },
   {
@@ -11904,7 +11858,7 @@
    "exp_years": 5,
    "exp_text": "…tative field. Experience: 5+ years (or 3+ with a PhD) of industry experience in Data Science, Machine Lea",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "HeartFlow|6204391004"
   },
   {
@@ -11919,7 +11873,7 @@
    "exp_years": 5,
    "exp_text": "…ics, or a related field, plus 5+ years of experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-1253d6c7-f9ce-4bda-ab08-2abe1a9fbfd0"
   },
   {
@@ -11937,7 +11891,7 @@
    "exp_years": 5,
    "exp_text": "…r biomarker development. 5+ years of industry experience building deep learning systems (we use PyTorch)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Artera|00201"
   },
   {
@@ -11952,7 +11906,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|68741"
   },
   {
@@ -11969,7 +11923,7 @@
    "exp_years": 5,
    "exp_text": "…What We’re Looking For 5+ years of experience and proven track record in product management or solutio",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Qventus|4408106009"
   },
   {
@@ -11984,7 +11938,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4395729009"
   },
   {
@@ -11999,7 +11953,7 @@
    "exp_years": 5,
    "exp_text": "…production systems. - Have 5+ years of experience writing maintainable, production-quality software",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "OpenAI (Health & Life Sciences)|81455"
   },
   {
@@ -12014,7 +11968,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10538102"
   },
   {
@@ -12032,7 +11986,7 @@
    "exp_years": 5,
    "exp_text": "…ly related field. You have 5+ years of software engineering experience for Senior or 8+ years for Staff ,",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "PathAI|8769653002"
   },
   {
@@ -12064,7 +12018,7 @@
    "exp_years": 3,
    "exp_text": "…riting communication skills 3+ years of frontier AI research experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Recursion|8188707"
   },
   {
@@ -12079,7 +12033,7 @@
    "exp_years": 10,
    "exp_text": "…covery or related field, with 10+ years of progressively responsible experience in pharmaceutical or biotech R",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|100377630720"
   },
   {
@@ -12097,7 +12051,7 @@
    "exp_years": 3,
    "exp_text": "…sely related discipline) with 3 or more years of experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "PathAI|8786343002"
   },
   {
@@ -12112,7 +12066,7 @@
    "exp_years": 5,
    "exp_text": "…WHAT WE'RE LOOKING FOR - 5+ years building products for operators who own business outcomes, including a",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-3a7e2f4e-6570-4101-92a3-9731eadc23ad"
   },
   {
@@ -12157,7 +12111,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Ginkgo Bioworks|5228742007"
   },
   {
@@ -12172,7 +12126,7 @@
    "exp_years": 5,
    "exp_text": "…g to the team Minimum of 5 years of industry experience with a PhD",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Twist Bioscience|8167799"
   },
   {
@@ -12202,7 +12156,7 @@
    "exp_years": 4,
    "exp_text": "…d equivalent experience. 4+ years of experience with bioinformatics infrastructure, automation, and soft",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Freenome|8752452002"
   },
   {
@@ -12217,7 +12171,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-9cc94a28-cac9-48a4-a44c-685a870b6288"
   },
   {
@@ -12232,7 +12186,7 @@
    "exp_years": 3,
    "exp_text": "…or a related discipline, with 3+ years of working experience post-graduation",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-ec4a278a-dd78-4e9c-a203-87e3e2f59e60"
   },
   {
@@ -12247,7 +12201,7 @@
    "exp_years": 10,
    "exp_text": "…lent industrial experience. 10+ years of professional industry experience across computational drug design,",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Isomorphic Labs|6140838004"
   },
   {
@@ -12262,7 +12216,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-50be2fab-54c1-4310-8cec-3fe6123b8a8f"
   },
   {
@@ -12280,7 +12234,7 @@
    "exp_years": 4,
    "exp_text": "…nical partners. - Typically 4+ years of relevant applied ML research or engineering experience, or equivale",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Rad AI|7510994"
   },
   {
@@ -12295,7 +12249,7 @@
    "exp_years": 2,
    "exp_text": "…or related disciplines, with 2+ years of experience in pharmaceutical or biotech setting",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|99383973056"
   },
   {
@@ -12310,7 +12264,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Takeda|97161652544"
   },
   {
@@ -12327,7 +12281,7 @@
    "exp_years": 6,
    "exp_text": "…- Senior/ Staff experience: 6+ years of professional experience building and operating production-grade sof",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-ff6605ae-4961-4a06-b656-6d7dc665d990"
   },
   {
@@ -12342,7 +12296,7 @@
    "exp_years": 3,
    "exp_text": "…ated quantitative field, plus 3 years of relevant industry or postdoctoral experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Ginkgo Bioworks|5220505007"
   },
   {
@@ -12357,7 +12311,7 @@
    "exp_years": 3,
    "exp_text": "…r pre-sales technical role. 3+ years of technical pre-sales management experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5390890008"
   },
   {
@@ -12372,7 +12326,7 @@
    "exp_years": 4,
    "exp_text": "…ck record, with a minimum of 4–5 years of experience, in people management",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Altos Labs|6147881004"
   },
   {
@@ -12387,7 +12341,7 @@
    "exp_years": 4,
    "exp_text": "…tecture. What You Have - 4+ years of professional backend or infrastructure engineering experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-fe3e0991-d9e7-4948-ac30-c0caf8d7bae5"
   },
   {
@@ -12404,7 +12358,7 @@
    "exp_years": 5,
    "exp_text": "…Basic qualifications 5+ years professional experience building software for machine learning",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Dyno Therapeutics|7893982003"
   },
   {
@@ -12419,7 +12373,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred qualifications 5+ years of experience in your area of chemistry beyond the PhD",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5387564008"
   },
   {
@@ -12436,7 +12390,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-548ba6a6-b90f-462b-9f89-0f50de4557fe"
   },
   {
@@ -12454,7 +12408,7 @@
    "exp_years": 0,
    "exp_text": "…sely related discipline) with 0–2 years of experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "PathAI|8696752002"
   },
   {
@@ -12469,7 +12423,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of non-internship professional software development experience<br/>- 5",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10497769"
   },
   {
@@ -12486,7 +12440,7 @@
    "exp_years": 2,
    "exp_text": "…or MS (or equivalent) with 2+ years of applied experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Hyperfine|6135538004"
   },
   {
@@ -12501,7 +12455,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10493145"
   },
   {
@@ -12518,7 +12472,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Freenome|8658848002"
   },
   {
@@ -12535,7 +12489,7 @@
    "exp_years": 10,
    "exp_text": "…a related field At least 10 years of relevant experience",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6128396004"
   },
   {
@@ -12550,7 +12504,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10491056"
   },
   {
@@ -12565,7 +12519,7 @@
    "exp_years": 1,
    "exp_text": "…ting systems experience<br/>- 1+ years of software development engineer or related occupational experience<br",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10490705"
   },
   {
@@ -12580,7 +12534,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4286513009"
   },
   {
@@ -12595,7 +12549,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Profluent|5375801008"
   },
   {
@@ -12610,7 +12564,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10485451"
   },
   {
@@ -12625,7 +12579,7 @@
    "exp_years": 5,
    "exp_text": "- 5+ years of working as a Technical Product Manager experience<br/>- Experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10485452"
   },
   {
@@ -12640,7 +12594,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4324886009"
   },
   {
@@ -12657,7 +12611,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6115022004"
   },
   {
@@ -12674,7 +12628,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6115020004"
   },
   {
@@ -12689,7 +12643,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5357739008"
   },
   {
@@ -12704,7 +12658,7 @@
    "exp_years": 3,
    "exp_text": "…eferred technical skills 3+ years of post-PhD experience in computational biology, biostatistics, machin",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Inceptive|5182395007"
   },
   {
@@ -12719,7 +12673,7 @@
    "exp_years": 3,
    "exp_text": "…eferred technical skills 3+ years of post-PhD experience in computational biology, biostatistics, or a r",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Inceptive|5182394007"
   },
   {
@@ -12737,7 +12691,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|8056433"
   },
   {
@@ -12752,7 +12706,7 @@
    "exp_years": 4,
    "exp_text": "…/MS with 7+ years or PhD with 4+ years of relevant software engineering, DevSecOps, or Cloud architecture exp",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8635675002"
   },
   {
@@ -12784,7 +12738,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5285248008"
   },
   {
@@ -12799,7 +12753,7 @@
    "exp_years": 8,
    "exp_text": "…Preferred Qualifications 8+ years of machine learning experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5265365008"
   },
   {
@@ -12814,7 +12768,7 @@
    "exp_years": 2,
    "exp_text": "…development experience<br/>- 2+ years of non-internship design or architecture (design patterns, reliability",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Amazon / AWS (Health & Life Sciences)|10463836"
   },
   {
@@ -12829,7 +12783,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-083f473d-0204-4822-a62b-ea2dcfab50d4"
   },
   {
@@ -12844,7 +12798,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-fd1bf203-29bc-454a-9140-378a21bbc173"
   },
   {
@@ -12859,7 +12813,7 @@
    "exp_years": 5,
    "exp_text": "…tability. What You Bring - 5+ years of product management experience with significant ownership of ML powe",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-9c7ba6c3-7744-48b8-a5b3-dab55c22e4b3"
   },
   {
@@ -12874,7 +12828,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Schrödinger|7776872003"
   },
   {
@@ -12889,7 +12843,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-3adb42ca-6695-48ce-96a3-b288fd1ac145"
   },
   {
@@ -12904,7 +12858,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genesis Therapeutics|7838626"
   },
   {
@@ -12936,7 +12890,7 @@
    "exp_years": 5,
    "exp_text": "…Preferred Qualifications 5+ years of experience applying ML and software engineering to biological probl",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5239733008"
   },
   {
@@ -12951,7 +12905,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Profluent|5238462008"
   },
   {
@@ -12966,7 +12920,7 @@
    "exp_years": 8,
    "exp_text": "…iences, or a related field. 8+ years of program or project management experience in the technology or life",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4259557009"
   },
   {
@@ -12983,7 +12937,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|6004385004"
   },
   {
@@ -13000,7 +12954,7 @@
    "exp_years": 5,
    "exp_text": "…ated quantitative field, with 5 years of experience developing and applying ML methods, including at least 3",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Valo Health|8550220002"
   },
   {
@@ -13017,7 +12971,7 @@
    "exp_years": 3,
    "exp_text": "…Pharma/Biostats Exposure 3+ years of hands-on AI/ML engineering experience, including building and deplo",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "BridgeBio|5136136007"
   },
   {
@@ -13034,7 +12988,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|5994712004"
   },
   {
@@ -13051,7 +13005,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|5994696004"
   },
   {
@@ -13066,7 +13020,7 @@
    "exp_years": 4,
    "exp_text": "…/MS with 7+ years or PhD with 4+ years of relevant experience",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Calico|8457339002"
   },
   {
@@ -13081,7 +13035,7 @@
    "exp_years": 5,
    "exp_text": "…d Qualifications PhD, or 5+ years of equivalent industry experience in computational biology, bioinforma",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Manifold Bio|5127570007"
   },
   {
@@ -13096,7 +13050,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Manifold Bio|5127283007"
   },
   {
@@ -13113,7 +13067,7 @@
    "exp_years": 2,
    "exp_text": "…OU - Engineer with at least two years professional experience in GPU optimization",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-f7893ad8-8da1-4ae3-b56b-151feb17d324"
   },
   {
@@ -13128,7 +13082,7 @@
    "exp_years": 2,
    "exp_text": "…m. ABOUT YOU - At least two years relevant industry experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Achira|85254"
   },
   {
@@ -13143,7 +13097,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-08b9b6bd-9f8f-4a7d-9fdd-48bb19affe20"
   },
   {
@@ -13158,7 +13112,7 @@
    "exp_years": 5,
    "exp_text": "…a related field. Minimum of 5 years of experience working in/with machine learning, well versed in framewo",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|5982590004"
   },
   {
@@ -13175,7 +13129,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Truveta|5978375004"
   },
   {
@@ -13190,7 +13144,7 @@
    "exp_years": 2,
    "exp_text": "…l Biology, or related field 2+ years of hands-on experience with PyTorch and/or JAX for deep learning appli",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Manifold Bio|5106191007"
   },
   {
@@ -13205,23 +13159,8 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Latent Labs|18775"
-  },
-  {
-   "id": "gh-7747517",
-   "title": "Research Engineer, AI",
-   "company": "CZ Biohub",
-   "domain": "Research Institute",
-   "location": "New York, NY (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
-   "posted": "2026-04-08",
-   "tags": [],
-   "exp_years": null,
-   "exp_text": "",
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
-   "key": "CZ Biohub|7747517"
   },
   {
    "id": "gh-7793665",
@@ -13235,8 +13174,23 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|7793665"
+  },
+  {
+   "id": "gh-7747517",
+   "title": "Research Engineer, AI",
+   "company": "CZ Biohub",
+   "domain": "Research Institute",
+   "location": "New York, NY (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
+   "posted": "2026-04-08",
+   "tags": [],
+   "exp_years": null,
+   "exp_text": "",
+   "first_seen": "2026-10-21",
+   "last_seen": "2027-01-01",
+   "key": "CZ Biohub|7747517"
   },
   {
    "id": "gh-7793644",
@@ -13250,7 +13204,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|7793644"
   },
   {
@@ -13265,7 +13219,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "CZ Biohub|7747518"
   },
   {
@@ -13282,7 +13236,7 @@
    "exp_years": 1,
    "exp_text": "…ster, Prefect, or similar). 1-2 years of practical background building with LLM frameworks (LangChain, LangG",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|5830803004"
   },
   {
@@ -13297,7 +13251,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Ambience Healthcare|467004"
   },
   {
@@ -13314,7 +13268,7 @@
    "exp_years": 1,
    "exp_text": "…ata-driven discovery; minimum 1 years’ experience in software engineering and data engineering teams",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Valo Health|8443273002"
   },
   {
@@ -13331,7 +13285,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Arc Institute|5828375004"
   },
   {
@@ -13346,7 +13300,7 @@
    "exp_years": 3,
    "exp_text": "…e; a PhD is not required. - 3+ years of research experience within clinical environments or through sustain",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-03a3231f-8361-405e-87a6-192d710ca912"
   },
   {
@@ -13363,7 +13317,7 @@
    "exp_years": 2,
    "exp_text": "…(e.g., a Master's degree and 2+ years of relevant industry experience)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-2cbd914b-7156-494d-8e15-772ed63d88d3"
   },
   {
@@ -13378,7 +13332,7 @@
    "exp_years": 5,
    "exp_text": "…milar quantitative field with 5+ years of relevant work experience in academic or industry settings",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Altos Labs|5803102004"
   },
   {
@@ -13395,7 +13349,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Natera|5766365004"
   },
   {
@@ -13410,7 +13364,7 @@
    "exp_years": 8,
    "exp_text": "…of ML systems Have at least 8 years of hands-on experience in life sciences, with deep expertise in areas",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Anthropic (Life Sciences & Health)|5066977008"
   },
   {
@@ -13425,7 +13379,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Pathos AI|75626"
   },
   {
@@ -13442,7 +13396,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-388e7964-e9a3-4620-89ae-ff21fe6444cc"
   },
   {
@@ -13459,7 +13413,7 @@
    "exp_years": 2,
    "exp_text": "…solutions. REQUIREMENTS - 2+ years of full-time software engineering experience",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-8e4b579f-374a-4983-abd2-57b3d68d2ce2"
   },
   {
@@ -13474,7 +13428,7 @@
    "exp_years": 3,
    "exp_text": "…priate Qualifications 3+ years of hands-on experience developing ML models",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Inceptive|4961579007"
   },
   {
@@ -13489,7 +13443,7 @@
    "exp_years": 3,
    "exp_text": "…or related technical fields 3+ years of work experience post-PhD in an industrial setting or equivalent aca",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Xaira Therapeutics|4957313007"
   },
   {
@@ -13504,7 +13458,7 @@
    "exp_years": 4,
    "exp_text": "…Qualifications PhD and 4+ years of post-PhD experience (e",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Inceptive|4951550007"
   },
   {
@@ -13522,7 +13476,7 @@
    "exp_years": 5,
    "exp_text": "…research experience (or PhD + 5 years, or equivalent evidence of Staff-level impact)",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Rad AI|53316"
   },
   {
@@ -13537,7 +13491,7 @@
    "exp_years": 7,
    "exp_text": "…Backend & Data Expertise: 7+ years of professional experience building and scaling production systems, in",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Lila Sciences|4031455009"
   },
   {
@@ -13552,7 +13506,7 @@
    "exp_years": 8,
    "exp_text": "…tion Qualifications 8+ years of software engineering experience, including 3+ years managing or lea",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Profluent|4905081008"
   },
   {
@@ -13569,7 +13523,7 @@
    "exp_years": 2,
    "exp_text": "…or MS (or equivalent) with 2+ years of applied experience",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Hyperfine|5629439004"
   },
   {
@@ -13584,7 +13538,7 @@
    "exp_years": 2,
    "exp_text": "…ps. Who You Are - 2+ years industry experience of building complex ML systems",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-fbca4380-dc17-4b90-acf3-cf4b105cbc0d"
   },
   {
@@ -13601,7 +13555,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Genesis Therapeutics|28895"
   },
   {
@@ -13618,7 +13572,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Neuralink|6594261003"
   },
   {
@@ -13633,7 +13587,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Apple (Health)|200602168"
   },
   {
@@ -13648,7 +13602,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "ab-64fcb54e-d008-4551-858a-5c0f3b48f270"
   },
   {
@@ -13663,7 +13617,7 @@
    "exp_years": null,
    "exp_text": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "key": "Neuralink|5663271003"
   }
  ]
